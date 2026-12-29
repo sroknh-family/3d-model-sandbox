@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Kahoot Street Cat</title>
+  <defs>
+    <clipPath id="badgeClip">
+      <circle cx="128" cy="128" r="109.5"/>
+    </clipPath>
+    <clipPath id="catBeanClip">
+      <path d="M128 76 C164 76 186 98 187 136 C188 176 176 212 128 212 C80 212 68 176 69 136 C70 98 92 76 128 76 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Bright soft pastel circular badge -->
+  <circle cx="128" cy="128" r="112" fill="#E6EEF9" stroke="#1D202A" stroke-width="5.5"/>
+  <path d="M16 178 A112 112 0 0 0 240 178 L240 246 L16 246 Z" fill="#D5E2F2" clip-path="url(#badgeClip)"/>
+
+  <!-- Subtle grounded shadow -->
+  <ellipse cx="128" cy="222" rx="58" ry="10" fill="#BCCCE2"/>
+
+  <!-- Sleek curved tail with crisp white tip -->
+  <path d="M174 190 C206 186 222 162 212 132 C209 122 197 125 199 136 C206 156 196 172 174 176 Z" fill="#52627A" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M212 132 C209 122 197 125 199 136 C200 139 201 143 202 146 L215 143 C214 139 213 135 212 132 Z" fill="#F6F7FA" stroke="#1D202A" stroke-width="4.5" stroke-linejoin="round"/>
+
+  <!-- Stubby grounded white-tipped feet -->
+  <path d="M90 202 C86 218 92 225 106 225 C119 225 123 218 121 202 Z" fill="#F6F7FA" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M135 202 C133 218 137 225 150 225 C164 225 170 218 166 202 Z" fill="#F6F7FA" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M150 225 C164 225 170 218 166 202 L156 202 C158 214 156 221 150 225 Z" fill="#E1E5ED"/>
+
+  <!-- Crisp rounded-triangle cupped cat ears -->
+  <path d="M76 108 L70 48 C69 41 78 37 84 42 L114 78 Z" fill="#52627A" stroke="#1D202A" stroke-width="5.8" stroke-linejoin="round"/>
+  <path d="M82 96 L79 60 L102 82 Z" fill="#F2B8A2" stroke="#1D202A" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M180 108 L186 48 C187 41 178 37 172 42 L142 78 Z" fill="#3D4A5E" stroke="#1D202A" stroke-width="5.8" stroke-linejoin="round"/>
+  <path d="M174 96 L177 60 L154 82 Z" fill="#D99B84" stroke="#1D202A" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- Cute stubby arms with white paw tips -->
+  <path d="M72 150 C54 156 48 172 54 185 C58 193 70 192 75 182 L80 164 Z" fill="#52627A" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M51 174 C51 179 52 182 54 185 C58 193 70 192 75 182 L75 178 C67 180 58 178 51 174 Z" fill="#F6F7FA" stroke="#1D202A" stroke-width="4" stroke-linejoin="round"/>
+
+  <path d="M184 150 C202 156 208 172 202 185 C198 193 186 192 181 182 L176 164 Z" fill="#3D4A5E" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M205 174 C205 179 204 182 202 185 C198 193 186 192 181 182 L181 178 C189 180 198 178 205 174 Z" fill="#E1E5ED" stroke="#1D202A" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Unified upright Kahoot! pill-bean body+head with crisp 2-tone cel shading -->
+  <g clip-path="url(#catBeanClip)">
+    <path d="M128 76 C164 76 186 98 187 136 C188 176 176 212 128 212 C80 212 68 176 69 136 C70 98 92 76 128 76 Z" fill="#52627A"/>
+    <!-- Right side 2-tone cel shadow -->
+    <path d="M150 72 C174 92 178 134 172 176 C168 198 152 212 126 214 L196 214 L196 72 Z" fill="#3D4A5E"/>
+    <!-- Soft plump white belly oval -->
+    <ellipse cx="128" cy="191" rx="34" ry="26" fill="#F6F7FA"/>
+    <path d="M138 167 C154 172 163 184 161 198 C156 210 144 215 128 215 C144 210 152 196 149 179 Z" fill="#E1E5ED"/>
+    <!-- Bold Kahoot red collar band -->
+    <path d="M62 154 Q128 170 194 154 L194 167 Q128 183 62 167 Z" fill="#E21B3C" stroke="#1D202A" stroke-width="5"/>
+    <path d="M140 162 L194 154 L194 167 L140 175 Z" fill="#B5142F"/>
+    <!-- Clean flush white rounded-oval muzzle patch -->
+    <ellipse cx="128" cy="144" rx="26" ry="16" fill="#F6F7FA"/>
+  </g>
+  <path d="M128 76 C164 76 186 98 187 136 C188 176 176 212 128 212 C80 212 68 176 69 136 C70 98 92 76 128 76 Z" fill="none" stroke="#1D202A" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Shiny gold bell -->
+  <circle cx="128" cy="180" r="10.5" fill="#F2B705" stroke="#1D202A" stroke-width="4.5"/>
+  <path d="M128 170 A10 10 0 0 1 136 186 A8.5 8.5 0 0 0 128 170 Z" fill="#C99502"/>
+  <circle cx="128" cy="183.5" r="2.2" fill="#1D202A"/>
+
+  <!-- Iconic clean Kahoot! solid glossy dark oval eyes + 1 tiny crisp white glint dot -->
+  <ellipse cx="106" cy="122" rx="9.5" ry="11.8" fill="#151822"/>
+  <circle cx="102.8" cy="117.2" r="2.8" fill="#FFFFFF"/>
+
+  <ellipse cx="150" cy="122" rx="9.5" ry="11.8" fill="#151822"/>
+  <circle cx="146.8" cy="117.2" r="2.8" fill="#FFFFFF"/>
+
+  <!-- Tiny rounded-triangle dark nose -->
+  <path d="M122.5 137.5 C122.5 135 133.5 135 133.5 137.5 C133.5 140 130 142.8 128 142.8 C126 142.8 122.5 140 122.5 137.5 Z" fill="#1D202A"/>
+
+  <!-- Minimal happy closed smile -->
+  <path d="M119.5 148 Q128 154.5 136.5 148" fill="none" stroke="#1D202A" stroke-width="3.6" stroke-linecap="round"/>
+</svg>

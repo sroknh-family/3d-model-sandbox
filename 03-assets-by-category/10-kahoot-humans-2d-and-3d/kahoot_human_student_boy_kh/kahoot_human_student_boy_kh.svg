@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="badge-boy"><circle cx="128" cy="128" r="110"/></clipPath>
+    <clipPath id="head-boy"><ellipse cx="128" cy="108" rx="48" ry="44"/></clipPath>
+    <clipPath id="torso-boy"><rect x="92" y="148" width="72" height="46" rx="22"/></clipPath>
+  </defs>
+
+  <!-- Pastel circular badge -->
+  <circle cx="128" cy="128" r="110" fill="#DCEEFF"/>
+  <circle cx="128" cy="128" r="98" fill="none" stroke="#C5E1FC" stroke-width="4"/>
+
+  <g clip-path="url(#badge-boy)">
+    <!-- Soft ground shadow -->
+    <ellipse cx="128" cy="222" rx="46" ry="8" fill="#B9D6F2"/>
+
+    <!-- Subtle backpack peeking behind shoulders -->
+    <rect x="82" y="148" width="92" height="48" rx="16" fill="#36455E" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+    <!-- Legs & grounded white shoes -->
+    <rect x="103" y="186" width="20" height="26" rx="9" fill="#1E3056" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <rect x="133" y="186" width="20" height="26" rx="9" fill="#1E3056" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <ellipse cx="112" cy="214" rx="16" ry="9.5" fill="#F4F5F8" stroke="#1D202A" stroke-width="5.5"/>
+    <ellipse cx="144" cy="214" rx="16" ry="9.5" fill="#F4F5F8" stroke="#1D202A" stroke-width="5.5"/>
+    <path d="M100 216 Q112 221 125 216" fill="none" stroke="#D2D8E4" stroke-width="3" stroke-linecap="round"/>
+    <path d="M131 216 Q144 221 157 216" fill="none" stroke="#D2D8E4" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Navy shorts/hips -->
+    <path d="M95 174 H161 C163 189 156 196 142 196 H114 C100 196 93 189 95 174 Z" fill="#1E3056" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M132 175 H160 C161 188 155 194 143 194 H132 Z" fill="#152340" opacity="0.55"/>
+
+    <!-- Arms & hands -->
+    <g>
+      <path d="M96 158 C82 162 76 172 78 184" fill="none" stroke="#1D202A" stroke-width="23" stroke-linecap="round"/>
+      <path d="M96 158 C82 162 76 172 78 184" fill="none" stroke="#F6F7FA" stroke-width="12" stroke-linecap="round"/>
+      <circle cx="78" cy="186" r="9.5" fill="#F2C9A4" stroke="#1D202A" stroke-width="5.5"/>
+    </g>
+    <g>
+      <path d="M160 158 C174 162 180 172 178 184" fill="none" stroke="#1D202A" stroke-width="23" stroke-linecap="round"/>
+      <path d="M160 158 C174 162 180 172 178 184" fill="none" stroke="#F6F7FA" stroke-width="12" stroke-linecap="round"/>
+      <circle cx="178" cy="186" r="9.5" fill="#F2C9A4" stroke="#1D202A" stroke-width="5.5"/>
+    </g>
+
+    <!-- White shirt torso -->
+    <rect x="92" y="148" width="72" height="34" rx="16" fill="#F6F7FA"/>
+    <path d="M136 148 H164 V182 H136 C143 173 143 157 136 148 Z" fill="#DDE3EE" clip-path="url(#torso-boy)"/>
+    <rect x="92" y="148" width="72" height="34" rx="16" fill="none" stroke="#1D202A" stroke-width="5.5"/>
+
+    <!-- Backpack shoulder straps -->
+    <path d="M104 148 C101 160 100 170 102 180" fill="none" stroke="#36455E" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M152 148 C155 160 156 170 154 180" fill="none" stroke="#36455E" stroke-width="7.5" stroke-linecap="round"/>
+
+    <!-- Folded shirt collar -->
+    <path d="M112 148 L128 158 L119 166 L104 152 Z" fill="#FFFFFF" stroke="#1D202A" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M144 148 L128 158 L137 166 L152 152 Z" fill="#E4E9F2" stroke="#1D202A" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Gold belt buckle -->
+    <rect x="120" y="176" width="16" height="9" rx="3" fill="#F2B705" stroke="#1D202A" stroke-width="3.2"/>
+
+    <!-- Navy pocket badge + tiny red lapel pin dot (viewer right = character left) -->
+    <rect x="137" y="160" width="13" height="12" rx="3" fill="#1E3056" stroke="#1D202A" stroke-width="2.6"/>
+    <circle cx="143.5" cy="164" r="3" fill="#E21B3C"/>
+
+    <!-- Neck -->
+    <rect x="116" y="138" width="24" height="14" rx="6" fill="#F2C9A4"/>
+
+    <!-- Ears -->
+    <ellipse cx="81" cy="112" rx="9" ry="12" fill="#F2C9A4" stroke="#1D202A" stroke-width="5.5"/>
+    <ellipse cx="175" cy="112" rx="9" ry="12" fill="#E3B38B" stroke="#1D202A" stroke-width="5.5"/>
+
+    <!-- Head with 2-tone cel shading -->
+    <ellipse cx="128" cy="108" rx="48" ry="44" fill="#F2C9A4"/>
+    <path d="M150 64 A48 44 0 0 1 176 108 A48 44 0 0 1 118 152 C144 144 162 126 160 100 C159 83 155 72 150 64 Z" fill="#E3B38B" clip-path="url(#head-boy)"/>
+    <ellipse cx="128" cy="108" rx="48" ry="44" fill="none" stroke="#1D202A" stroke-width="5.5"/>
+
+    <!-- Short swept glossy black hair strictly ABOVE eyes -->
+    <path d="M79 102 C77 69 98 52 129 52 C159 52 179 70 177 102 C173 91 168 85 162 82 C151 74 134 73 116 79 C104 83 94 82 88 80 C84 87 81 95 79 102 Z" fill="#1C1F2A" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <!-- Swept top bang crest -->
+    <path d="M98 63 C112 48 143 49 156 66 C142 62 124 63 108 72 C100 72 96 67 98 63 Z" fill="#1C1F2A" stroke="#1D202A" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- Crisp hair gloss highlight -->
+    <path d="M104 64 C118 57 136 57 148 63" fill="none" stroke="#3E445A" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Clean Kahoot! face: glossy dark oval eyes + 1 tiny glint dot, subtle nose, gentle smile -->
+    <ellipse cx="110" cy="109" rx="7.2" ry="9.2" fill="#151822"/>
+    <circle cx="107.6" cy="105.4" r="2.5" fill="#FFFFFF"/>
+
+    <ellipse cx="146" cy="109" rx="7.2" ry="9.2" fill="#151822"/>
+    <circle cx="143.6" cy="105.4" r="2.5" fill="#FFFFFF"/>
+
+    <ellipse cx="128" cy="117" rx="3.4" ry="2.4" fill="#DCAA82"/>
+    <path d="M119 125 Q128 132 137 125" fill="none" stroke="#261F24" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+</svg>

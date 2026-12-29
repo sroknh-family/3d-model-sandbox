@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="hb-badge">
+      <circle cx="128" cy="128" r="112"/>
+    </clipPath>
+    <clipPath id="hb-head">
+      <ellipse cx="128" cy="108" rx="51" ry="47"/>
+    </clipPath>
+    <clipPath id="hb-torso">
+      <rect x="86" y="152" width="84" height="58" rx="28"/>
+    </clipPath>
+    <clipPath id="hb-hair">
+      <path d="M77,104 C74,73 95,55 128,55 C161,55 182,73 179,104 C174,89 162,82 146,82 C134,82 124,84 110,83 C95,82 83,89 77,104 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Pastel circular badge -->
+  <circle cx="128" cy="128" r="112" fill="#EDE4FB"/>
+  <g clip-path="url(#hb-badge)">
+    <circle cx="128" cy="128" r="102" fill="none" stroke="#DFCEF7" stroke-width="5"/>
+    <ellipse cx="128" cy="233" rx="46" ry="9" fill="#CBB3EC" opacity="0.72"/>
+  </g>
+
+  <!-- Back rounded hood resting behind neck -->
+  <ellipse cx="128" cy="156" rx="34" ry="18" fill="#35106E" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+  <!-- Legs (charcoal pants) -->
+  <rect x="97" y="196" width="24" height="26" rx="10" fill="#2A2F3D" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <rect x="135" y="196" width="24" height="26" rx="10" fill="#2A2F3D" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+  <!-- White sneakers with purple accent toe caps -->
+  <g>
+    <path d="M87,225 C87,216 97,213 111,213 C121,213 125,219 125,225 C125,230 121,233 111,233 L95,233 C89,233 87,230 87,225 Z" fill="#F4F5F8" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M87,226 C87,221 91,217 98,216 C100,221 101,227 101,232 L95,232 C89,232 87,230 87,226 Z" fill="#46178F"/>
+    <path d="M131,225 C131,216 141,213 155,213 C165,213 169,219 169,225 C169,230 165,233 155,233 L139,233 C133,233 131,230 131,225 Z" fill="#F4F5F8" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M158,216 C165,217 169,221 169,226 C169,230 166,232 160,232 L155,232 C155,227 156,221 158,216 Z" fill="#46178F"/>
+  </g>
+
+  <!-- Arms & peach hands -->
+  <g>
+    <path d="M90,162 C78,167 72,179 71,192 C71,198 76,202 82,202 C88,202 92,197 93,190 L98,174 Z" fill="#46178F" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <circle cx="79" cy="201" r="10" fill="#F6D2B8" stroke="#1D202A" stroke-width="5.5"/>
+    <path d="M166,162 C178,167 184,179 185,192 C185,198 180,202 174,202 C168,202 164,197 163,190 L158,174 Z" fill="#46178F" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <circle cx="177" cy="201" r="10" fill="#E8BE9F" stroke="#1D202A" stroke-width="5.5"/>
+  </g>
+
+  <!-- Purple hoodie torso (2-tone cel shaded) -->
+  <rect x="86" y="152" width="84" height="58" rx="28" fill="#46178F"/>
+  <g clip-path="url(#hb-torso)">
+    <path d="M142,148 L176,148 L176,214 L134,214 C146,196 149,172 142,148 Z" fill="#35106E"/>
+    <rect x="86" y="198" width="84" height="14" fill="#35106E" opacity="0.45"/>
+    <!-- Front kangaroo pocket -->
+    <rect x="104" y="184" width="48" height="20" rx="8" fill="#3B1379" stroke="#260A52" stroke-width="3.2"/>
+  </g>
+  <rect x="86" y="152" width="84" height="58" rx="28" fill="none" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+  <!-- Plump sculpted hoodie collar -->
+  <path d="M97,151 C97,140 160,140 159,151 C159,165 144,170 128,170 C112,170 97,165 97,151 Z" fill="#5620AC" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M128,169 C145,169 158,163 158,151 C158,149 157,147 155,146 C152,157 141,163 128,163 Z" fill="#3B1379" opacity="0.65"/>
+
+  <!-- Twin crisp white drawstrings -->
+  <g stroke-linecap="round">
+    <path d="M117,163 L116,184" fill="none" stroke="#1D202A" stroke-width="7.5"/>
+    <path d="M117,163 L116,184" fill="none" stroke="#F6F7FA" stroke-width="3.8"/>
+    <path d="M139,163 L140,184" fill="none" stroke="#1D202A" stroke-width="7.5"/>
+    <path d="M139,163 L140,184" fill="none" stroke="#F6F7FA" stroke-width="3.8"/>
+  </g>
+
+  <!-- Ears -->
+  <ellipse cx="77" cy="112" rx="9" ry="12" fill="#F6D2B8" stroke="#1D202A" stroke-width="5.5"/>
+  <ellipse cx="179" cy="112" rx="9" ry="12" fill="#E8BE9F" stroke="#1D202A" stroke-width="5.5"/>
+
+  <!-- Head (2-tone cel shaded) -->
+  <ellipse cx="128" cy="108" rx="51" ry="47" fill="#F6D2B8"/>
+  <g clip-path="url(#hb-head)">
+    <path d="M148,58 L186,58 L186,162 L134,162 C154,142 162,102 148,58 Z" fill="#E8BE9F"/>
+  </g>
+  <ellipse cx="128" cy="108" rx="51" ry="47" fill="none" stroke="#1D202A" stroke-width="5.5"/>
+
+  <!-- Tousled dark brown hair cap + 3 swept crown tufts strictly above eyes -->
+  <path d="M77,104 C74,73 95,55 128,55 C161,55 182,73 179,104 C174,89 162,82 146,82 C134,82 124,84 110,83 C95,82 83,89 77,104 Z" fill="#432D22"/>
+  <g clip-path="url(#hb-hair)">
+    <path d="M144,50 L186,50 L186,112 L136,112 C148,96 154,70 144,50 Z" fill="#2F1F17"/>
+    <path d="M92,70 C105,60 124,59 138,63" fill="none" stroke="#5E4032" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <path d="M77,104 C74,73 95,55 128,55 C161,55 182,73 179,104 C174,89 162,82 146,82 C134,82 124,84 110,83 C95,82 83,89 77,104 Z" fill="none" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <!-- 3 swept crown tufts -->
+  <path d="M114,57 C116,42 128,36 142,40 C138,48 140,56 140,58 Z" fill="#432D22" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M92,66 C87,52 94,43 108,45 C106,52 108,58 112,60 Z" fill="#432D22" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M146,60 C152,47 166,46 172,54 C166,58 164,65 162,68 Z" fill="#2F1F17" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+  <!-- Clean Kahoot! face: solid glossy dark oval eyes + 1 tiny glint dot, subtle nose, gentle smile -->
+  <ellipse cx="109" cy="112" rx="6.6" ry="8.4" fill="#151822"/>
+  <circle cx="107.2" cy="109" r="2.0" fill="#FFFFFF"/>
+  <ellipse cx="147" cy="112" rx="6.6" ry="8.4" fill="#151822"/>
+  <circle cx="145.2" cy="109" r="2.0" fill="#FFFFFF"/>
+  <ellipse cx="128" cy="122" rx="4.2" ry="3.2" fill="#E3B594"/>
+  <path d="M119,132 Q128,139 137,132" fill="none" stroke="#261F24" stroke-width="3.6" stroke-linecap="round"/>
+</svg>

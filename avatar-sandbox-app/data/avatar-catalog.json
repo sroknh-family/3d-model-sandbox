@@ -1,0 +1,1021 @@
+[
+  {
+    "id": "base_human_form",
+    "name": "Human · Classic",
+    "nameKm": "មនុស្ស · ក្លាសិក",
+    "slot": "base",
+    "form": "human-form",
+    "file": "/avatars/bases/base_human_form.glb",
+    "preview": "/avatars/previews/base_human_form.png",
+    "price": 0,
+    "isFree": true,
+    "isActive": true
+  },
+  {
+    "id": "base_human_form_soft",
+    "name": "Human · Soft",
+    "nameKm": "មនុស្ស · សុភាព",
+    "slot": "base",
+    "form": "human-form",
+    "file": "/avatars/bases/base_human_form_soft.glb",
+    "preview": "/avatars/previews/base_human_form_soft.png",
+    "price": 0,
+    "isFree": true,
+    "isActive": true
+  },
+  {
+    "id": "hair_form_short",
+    "name": "Short Taper",
+    "nameKm": "សក់ខ្លី",
+    "slot": "hair",
+    "form": "human-form",
+    "file": "/avatars/hair/hair_form_short.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_default_hair"
+    ]
+  },
+  {
+    "id": "hair_form_bob",
+    "name": "Layered Bob",
+    "nameKm": "សក់ខ្លីស្មា",
+    "slot": "hair",
+    "form": "human-form",
+    "file": "/avatars/hair/hair_form_bob.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_default_hair"
+    ]
+  },
+  {
+    "id": "hair_form_long",
+    "name": "Long Waves",
+    "nameKm": "សក់វែង",
+    "slot": "hair",
+    "form": "human-form",
+    "file": "/avatars/hair/hair_form_long.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_default_hair"
+    ]
+  },
+  {
+    "id": "hair_form_ponytail",
+    "name": "High Ponytail",
+    "nameKm": "សក់ចងខ្ពស់",
+    "slot": "hair",
+    "form": "human-form",
+    "file": "/avatars/hair/hair_form_ponytail.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_default_hair"
+    ]
+  },
+  {
+    "id": "glasses_form_round",
+    "name": "Round Glasses",
+    "nameKm": "វ៉ែនតាមូល",
+    "slot": "glasses",
+    "form": "human-form",
+    "file": "/avatars/glasses/glasses_form_round.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true
+  },
+  {
+    "id": "shirt_form_school",
+    "name": "School Shirt",
+    "nameKm": "អាវសិស្ស",
+    "slot": "shirt",
+    "form": "human-form",
+    "file": "/avatars/clothes/shirt_form_school.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_torso",
+      "region_upper_arms"
+    ],
+    "tintable": true
+  },
+  {
+    "id": "shirt_form_tee",
+    "name": "Crew-Neck Tee",
+    "nameKm": "អាវយឺត",
+    "slot": "shirt",
+    "form": "human-form",
+    "file": "/avatars/clothes/shirt_form_tee.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_torso",
+      "region_upper_arms"
+    ],
+    "tintable": true
+  },
+  {
+    "id": "shirt_form_hoodie",
+    "name": "Casual Hoodie",
+    "nameKm": "អាវក្រៅមួក",
+    "slot": "shirt",
+    "form": "human-form",
+    "file": "/avatars/clothes/shirt_form_hoodie.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_torso",
+      "region_upper_arms"
+    ],
+    "tintable": true
+  },
+  {
+    "id": "pants_form_trousers",
+    "name": "Tailored Trousers",
+    "nameKm": "ខោជើងវែង",
+    "slot": "pants",
+    "form": "human-form",
+    "file": "/avatars/clothes/pants_form_trousers.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_pelvis",
+      "region_thighs",
+      "region_shins"
+    ],
+    "tintable": true
+  },
+  {
+    "id": "pants_form_skirt",
+    "name": "Pleated Skirt",
+    "nameKm": "សំពត់សិស្ស",
+    "slot": "pants",
+    "form": "human-form",
+    "file": "/avatars/clothes/pants_form_skirt.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_pelvis",
+      "region_thighs"
+    ],
+    "tintable": true
+  },
+  {
+    "id": "pants_form_shorts",
+    "name": "Tailored Shorts",
+    "nameKm": "ខោខ្លី",
+    "slot": "pants",
+    "form": "human-form",
+    "file": "/avatars/clothes/pants_form_shorts.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_pelvis",
+      "region_thighs"
+    ],
+    "tintable": true
+  },
+  {
+    "id": "shoes_form_loafers",
+    "name": "School Loafers",
+    "nameKm": "ស្បែកជើងសាលា",
+    "slot": "shoes",
+    "form": "human-form",
+    "file": "/avatars/shoes/shoes_form_loafers.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_feet"
+    ]
+  },
+  {
+    "id": "shoes_form_sneakers",
+    "name": "Low Sneakers",
+    "nameKm": "ស្បែកជើងកីឡា",
+    "slot": "shoes",
+    "form": "human-form",
+    "file": "/avatars/shoes/shoes_form_sneakers.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_feet"
+    ]
+  },
+  {
+    "id": "base_roblox_noob",
+    "name": "Classic Noob",
+    "nameKm": "រ៉ូប្លុក នូប",
+    "slot": "base",
+    "file": "/avatars/bases/base_roblox_noob.glb",
+    "preview": "/avatars/previews/base_roblox_noob.png",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "form": "roblox"
+  },
+  {
+    "id": "base_roblox_student",
+    "name": "Blox Student",
+    "nameKm": "សិស្សរ៉ូប្លុក",
+    "slot": "base",
+    "file": "/avatars/bases/base_roblox_student.glb",
+    "preview": "/avatars/previews/base_roblox_student.png",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "form": "roblox"
+  },
+  {
+    "id": "base_roblox_bacon",
+    "name": "Bacon Pro",
+    "nameKm": "បេខុន ប្រូ",
+    "slot": "base",
+    "file": "/avatars/bases/base_roblox_bacon.glb",
+    "preview": "/avatars/previews/base_roblox_bacon.png",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "form": "roblox"
+  },
+  {
+    "id": "base_roblox_cat",
+    "name": "Blox Cat",
+    "nameKm": "ឆ្មារ៉ូប្លុក",
+    "slot": "base",
+    "file": "/avatars/bases/base_roblox_cat.glb",
+    "preview": "/avatars/previews/base_roblox_cat.png",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hasAnimalEars": true,
+    "form": "roblox"
+  },
+  {
+    "id": "base_roblox_axolotl",
+    "name": "Blox Axolotl",
+    "nameKm": "អាក់សូឡូតរ៉ូប្លុក",
+    "slot": "base",
+    "file": "/avatars/bases/base_roblox_axolotl.glb",
+    "preview": "/avatars/previews/base_roblox_axolotl.png",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hasAnimalEars": true,
+    "form": "roblox"
+  },
+  {
+    "id": "hair_roblox_bacon",
+    "name": "Bacon Pal Hair",
+    "nameKm": "សក់បេខុន",
+    "slot": "hair",
+    "file": "/avatars/hair/hair_roblox_bacon.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_default_hair"
+    ],
+    "form": "roblox"
+  },
+  {
+    "id": "hair_roblox_messy",
+    "name": "Messy UGC Hair",
+    "nameKm": "សក់បះទាន់សម័យ",
+    "slot": "hair",
+    "file": "/avatars/hair/hair_roblox_messy.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_default_hair"
+    ],
+    "form": "roblox"
+  },
+  {
+    "id": "hair_roblox_twin",
+    "name": "Pastel Twin Buns",
+    "nameKm": "សក់ដុំពីរពណ៌ស្វាយ",
+    "slot": "hair",
+    "file": "/avatars/hair/hair_roblox_twin.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_default_hair"
+    ],
+    "form": "roblox"
+  },
+  {
+    "id": "face_roblox_wink",
+    "name": "Blox Star Blush",
+    "nameKm": "ស្ទីគ័រផ្កាយរ៉ូប្លុក",
+    "slot": "face",
+    "file": "/avatars/face/face_roblox_wink.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "form": "roblox"
+  },
+  {
+    "id": "glasses_roblox_shades",
+    "name": "Cool Blocky Shades",
+    "nameKm": "វ៉ែនតាខ្មៅរ៉ូប្លុក",
+    "slot": "glasses",
+    "file": "/avatars/glasses/glasses_roblox_shades.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "form": "roblox"
+  },
+  {
+    "id": "shirt_roblox_hoodie",
+    "name": "Blox Hoodie",
+    "nameKm": "អាវក្រៅមួករ៉ូប្លុក",
+    "slot": "shirt",
+    "file": "/avatars/clothes/shirt_roblox_hoodie.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_torso",
+      "region_upper_arms"
+    ],
+    "tintable": true,
+    "form": "roblox"
+  },
+  {
+    "id": "shirt_roblox_uniform",
+    "name": "Blox Academy Blazer",
+    "nameKm": "អាវសិស្សរ៉ូប្លុក",
+    "slot": "shirt",
+    "file": "/avatars/clothes/shirt_roblox_uniform.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_torso",
+      "region_upper_arms"
+    ],
+    "tintable": true,
+    "form": "roblox"
+  },
+  {
+    "id": "pants_roblox_cargo",
+    "name": "Blox Cargo Pants",
+    "nameKm": "ខោខាកូរ៉ូប្លុក (ប្រហោងកន្ទុយ)",
+    "slot": "pants",
+    "file": "/avatars/clothes/pants_roblox_cargo.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_pelvis",
+      "region_thighs",
+      "region_shins"
+    ],
+    "tintable": true,
+    "form": "roblox"
+  },
+  {
+    "id": "shoes_roblox_kicks",
+    "name": "UGC High-Tops",
+    "nameKm": "ស្បែកជើងកីឡារ៉ូប្លុក",
+    "slot": "shoes",
+    "file": "/avatars/shoes/shoes_roblox_kicks.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_feet"
+    ],
+    "form": "roblox"
+  },
+  {
+    "id": "hat_roblox_dominus",
+    "name": "Dominus Hood",
+    "nameKm": "មួកដូមីណឹស",
+    "slot": "hat",
+    "file": "/avatars/hat/hat_roblox_dominus.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "animalEarOffset": [
+      0,
+      0.03,
+      0
+    ],
+    "form": "roblox"
+  },
+  {
+    "id": "hat_roblox_valk",
+    "name": "Violet Valkyrie",
+    "nameKm": "មកុដស្លាបវ៉ាល់គីរី",
+    "slot": "hat",
+    "file": "/avatars/hat/hat_roblox_valk.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "animalEarOffset": [
+      0,
+      0.036,
+      0
+    ],
+    "form": "roblox"
+  },
+  {
+    "id": "hat_roblox_cap",
+    "name": "Red Blox Cap",
+    "nameKm": "មួកក្រហម R",
+    "slot": "hat",
+    "file": "/avatars/hat/hat_roblox_cap.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "animalEarOffset": [
+      0,
+      0.044,
+      0.01
+    ],
+    "form": "roblox"
+  },
+  {
+    "id": "base_human",
+    "name": "Student (Person)",
+    "nameKm": "សិស្ស",
+    "slot": "base",
+    "file": "/avatars/bases/base_human.glb",
+    "preview": "/avatars/previews/base_human.png",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "form": "stylized"
+  },
+  {
+    "id": "base_cat",
+    "name": "Cat Student",
+    "nameKm": "ឆ្មាសិស្ស",
+    "slot": "base",
+    "file": "/avatars/bases/base_cat.glb",
+    "preview": "/avatars/previews/base_cat.png",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hasAnimalEars": true,
+    "form": "stylized"
+  },
+  {
+    "id": "base_shiba",
+    "name": "Shiba Puppy",
+    "nameKm": "ឆ្កែស៊ីបា",
+    "slot": "base",
+    "file": "/avatars/bases/base_shiba.glb",
+    "preview": "/avatars/previews/base_shiba.png",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hasAnimalEars": true,
+    "form": "stylized"
+  },
+  {
+    "id": "base_bunny",
+    "name": "Cream Bunny",
+    "nameKm": "ទន្សាយ",
+    "slot": "base",
+    "file": "/avatars/bases/base_bunny.glb",
+    "preview": "/avatars/previews/base_bunny.png",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hasAnimalEars": true,
+    "form": "stylized"
+  },
+  {
+    "id": "base_frog",
+    "name": "Mint Frog",
+    "nameKm": "កង្កែប",
+    "slot": "base",
+    "file": "/avatars/bases/base_frog.glb",
+    "preview": "/avatars/previews/base_frog.png",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hasAnimalEars": true,
+    "form": "stylized"
+  },
+  {
+    "id": "hair_bob",
+    "name": "School Bob",
+    "nameKm": "សក់ខ្លីសាលា",
+    "slot": "hair",
+    "file": "/avatars/hair/hair_bob.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_default_hair"
+    ],
+    "form": "stylized"
+  },
+  {
+    "id": "hair_spiky",
+    "name": "Anime Spiky",
+    "nameKm": "សក់បះអានីមេ",
+    "slot": "hair",
+    "file": "/avatars/hair/hair_spiky.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_default_hair"
+    ],
+    "form": "stylized"
+  },
+  {
+    "id": "hair_pigtails",
+    "name": "Twin Puffs",
+    "nameKm": "សក់ដុំពីរ",
+    "slot": "hair",
+    "file": "/avatars/hair/hair_pigtails.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_default_hair"
+    ],
+    "form": "stylized"
+  },
+  {
+    "id": "face_blush",
+    "name": "Rosy Cheeks",
+    "nameKm": "ថ្ពាល់ផ្កាឈូក",
+    "slot": "face",
+    "file": "/avatars/face/face_blush.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "form": "stylized"
+  },
+  {
+    "id": "face_stars",
+    "name": "Star Stickers",
+    "nameKm": "ស្ទីគ័រផ្កាយ",
+    "slot": "face",
+    "file": "/avatars/face/face_stars.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "form": "stylized"
+  },
+  {
+    "id": "face_bandaid",
+    "name": "Sport Band-Aid",
+    "nameKm": "បង់បិទមុខ",
+    "slot": "face",
+    "file": "/avatars/face/face_bandaid.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "form": "stylized"
+  },
+  {
+    "id": "glasses_round",
+    "name": "Round Scholar",
+    "nameKm": "វ៉ែនតាមូល",
+    "slot": "glasses",
+    "file": "/avatars/glasses/glasses_round.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "form": "stylized"
+  },
+  {
+    "id": "glasses_shades",
+    "name": "Cool Shades",
+    "nameKm": "វ៉ែនតាខ្មៅ",
+    "slot": "glasses",
+    "file": "/avatars/glasses/glasses_shades.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "form": "stylized"
+  },
+  {
+    "id": "shirt_school_white",
+    "name": "School Shirt",
+    "nameKm": "អាវសិស្ស",
+    "slot": "shirt",
+    "file": "/avatars/clothes/shirt_school_white.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_torso",
+      "region_upper_arms"
+    ],
+    "tintable": true,
+    "form": "stylized"
+  },
+  {
+    "id": "shirt_hoodie",
+    "name": "Cozy Hoodie",
+    "nameKm": "អាវក្រៅមួក",
+    "slot": "shirt",
+    "file": "/avatars/clothes/shirt_hoodie.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_torso",
+      "region_upper_arms"
+    ],
+    "tintable": true,
+    "form": "stylized"
+  },
+  {
+    "id": "shirt_jacket",
+    "name": "Varsity Jacket",
+    "nameKm": "អាវក្រៅកីឡា",
+    "slot": "shirt",
+    "file": "/avatars/clothes/shirt_jacket.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_torso",
+      "region_upper_arms"
+    ],
+    "tintable": true,
+    "form": "stylized"
+  },
+  {
+    "id": "pants_school_navy",
+    "name": "School Pants",
+    "nameKm": "ខោជើងវែង (ប្រហោងកន្ទុយ)",
+    "slot": "pants",
+    "file": "/avatars/clothes/pants_school_navy.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_pelvis",
+      "region_thighs",
+      "region_shins"
+    ],
+    "tintable": true,
+    "form": "stylized"
+  },
+  {
+    "id": "pants_shorts",
+    "name": "Sport Shorts",
+    "nameKm": "ខោខ្លីកីឡា (ប្រហោងកន្ទុយ)",
+    "slot": "pants",
+    "file": "/avatars/clothes/pants_shorts.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_pelvis",
+      "region_thighs"
+    ],
+    "tintable": true,
+    "form": "stylized"
+  },
+  {
+    "id": "shoes_sneakers",
+    "name": "High-Top Sneakers",
+    "nameKm": "ស្បែកជើងកីឡា",
+    "slot": "shoes",
+    "file": "/avatars/shoes/shoes_sneakers.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_feet"
+    ],
+    "form": "stylized"
+  },
+  {
+    "id": "shoes_loafers",
+    "name": "School Loafers",
+    "nameKm": "ស្បែកជើងសាលា",
+    "slot": "shoes",
+    "file": "/avatars/shoes/shoes_loafers.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_feet"
+    ],
+    "form": "stylized"
+  },
+  {
+    "id": "hat_cap",
+    "name": "Baseball Cap",
+    "nameKm": "មួកកីឡា",
+    "slot": "hat",
+    "file": "/avatars/hat/hat_cap.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "animalEarOffset": [
+      0,
+      0.05,
+      0.014
+    ],
+    "form": "stylized"
+  },
+  {
+    "id": "hat_grad",
+    "name": "Grad Cap",
+    "nameKm": "មួកបញ្ចប់ការសិក្សា",
+    "slot": "hat",
+    "file": "/avatars/hat/hat_grad.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "animalEarOffset": [
+      0,
+      0.056,
+      0
+    ],
+    "form": "stylized"
+  },
+  {
+    "id": "hat_crown",
+    "name": "Mini Star Crown",
+    "nameKm": "មកុដផ្កាយ",
+    "slot": "hat",
+    "file": "/avatars/hat/hat_crown.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "animalEarOffset": [
+      0,
+      0.032,
+      0
+    ],
+    "form": "stylized"
+  },
+  {
+    "id": "base_knight",
+    "name": "Dark Knight",
+    "nameKm": "អ្នកចម្បាំងងងឹត",
+    "slot": "base",
+    "file": "/avatars/bases/base_knight.glb",
+    "preview": "/avatars/previews/base_knight.png",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "form": "stylized"
+  },
+  {
+    "id": "hat_knight_helm",
+    "name": "Knight Barbute Helm",
+    "nameKm": "មួកដែកអ្នកចម្បាំង",
+    "slot": "hat",
+    "file": "/avatars/hat/hat_knight_helm.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_default_hair",
+      "region_head"
+    ],
+    "form": "stylized"
+  },
+  {
+    "id": "shirt_knight_armor",
+    "name": "Knight Plate & Cape",
+    "nameKm": "អាវក្រោះ និង ដាវ",
+    "slot": "shirt",
+    "file": "/avatars/clothes/shirt_knight_armor.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_torso",
+      "region_upper_arms",
+      "region_forearms"
+    ],
+    "tintable": false,
+    "form": "stylized"
+  },
+  {
+    "id": "pants_knight_armor",
+    "name": "Knight Greaves & Belt",
+    "nameKm": "ខោក្រោះជើង",
+    "slot": "pants",
+    "file": "/avatars/clothes/pants_knight_armor.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_pelvis",
+      "region_thighs",
+      "region_shins"
+    ],
+    "tintable": false,
+    "form": "stylized"
+  },
+  {
+    "id": "shoes_knight_boots",
+    "name": "Knight Sabatons",
+    "nameKm": "ស្បែកជើងដែក",
+    "slot": "shoes",
+    "file": "/avatars/shoes/shoes_knight_boots.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_feet"
+    ],
+    "form": "stylized"
+  },
+  {
+    "id": "base_astro",
+    "name": "Astro Bot",
+    "nameKm": "មនុស្សយន្តអាវកាស",
+    "slot": "base",
+    "file": "/avatars/bases/base_astro.glb",
+    "preview": "/avatars/previews/base_astro.png",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hasAnimalEars": true,
+    "form": "stylized"
+  },
+  {
+    "id": "base_axolotl",
+    "name": "Sakura Axolotl",
+    "nameKm": "អាក់សូឡូតផ្កាឈូក",
+    "slot": "base",
+    "file": "/avatars/bases/base_axolotl.glb",
+    "preview": "/avatars/previews/base_axolotl.png",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hasAnimalEars": true,
+    "form": "stylized"
+  },
+  {
+    "id": "hair_cloud_bun",
+    "name": "Cloud Buns",
+    "nameKm": "សក់ពពក",
+    "slot": "hair",
+    "file": "/avatars/hair/hair_cloud_bun.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_default_hair"
+    ],
+    "form": "stylized"
+  },
+  {
+    "id": "face_cyber_cheek",
+    "name": "Heart & Sparkles",
+    "nameKm": "ស្ទីគ័របេះដូង",
+    "slot": "face",
+    "file": "/avatars/face/face_cyber_cheek.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "form": "stylized"
+  },
+  {
+    "id": "glasses_star_visor",
+    "name": "Cyan Star Visor",
+    "nameKm": "វ៉ែនតាអនាគត",
+    "slot": "glasses",
+    "file": "/avatars/glasses/glasses_star_visor.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "form": "stylized"
+  },
+  {
+    "id": "shirt_astro_pack",
+    "name": "Astro Jetpack",
+    "nameKm": "អាវយន្តហោះអវកាស",
+    "slot": "shirt",
+    "file": "/avatars/clothes/shirt_astro_pack.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_torso",
+      "region_upper_arms"
+    ],
+    "tintable": true,
+    "form": "stylized"
+  },
+  {
+    "id": "shirt_mage_robe",
+    "name": "Starlight Capelet",
+    "nameKm": "អាវវេទមន្តផ្កាយ",
+    "slot": "shirt",
+    "file": "/avatars/clothes/shirt_mage_robe.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_torso",
+      "region_upper_arms"
+    ],
+    "tintable": true,
+    "form": "stylized"
+  },
+  {
+    "id": "pants_mage_skirt",
+    "name": "Pleated Star Skirt",
+    "nameKm": "សំពត់វេទមន្ត (ប្រហោងកន្ទុយ)",
+    "slot": "pants",
+    "file": "/avatars/clothes/pants_mage_skirt.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_pelvis",
+      "region_thighs",
+      "region_shins"
+    ],
+    "tintable": true,
+    "form": "stylized"
+  },
+  {
+    "id": "shoes_hover_kicks",
+    "name": "Hover Kicks",
+    "nameKm": "ស្បែកជើងហោះ",
+    "slot": "shoes",
+    "file": "/avatars/shoes/shoes_hover_kicks.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "hides": [
+      "region_feet"
+    ],
+    "form": "stylized"
+  },
+  {
+    "id": "hat_astro_helm",
+    "name": "Orbit Halo",
+    "nameKm": "រង្វង់ផ្កាយអវកាស",
+    "slot": "hat",
+    "file": "/avatars/hat/hat_astro_helm.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "animalEarOffset": [
+      0,
+      0.036,
+      0
+    ],
+    "form": "stylized"
+  },
+  {
+    "id": "hat_sprout",
+    "name": "Leaf Sprout",
+    "nameKm": "ពន្លកស្លឹក",
+    "slot": "hat",
+    "file": "/avatars/hat/hat_sprout.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "animalEarOffset": [
+      0,
+      0.02,
+      0
+    ],
+    "form": "stylized"
+  },
+  {
+    "id": "hat_wizard",
+    "name": "Starlight Wizard Hat",
+    "nameKm": "មួកវេទមន្ត",
+    "slot": "hat",
+    "file": "/avatars/hat/hat_wizard.glb",
+    "price": 0,
+    "isFree": true,
+    "isActive": true,
+    "animalEarOffset": [
+      0,
+      0.048,
+      0.01
+    ],
+    "form": "stylized"
+  }
+]

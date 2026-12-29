@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="st-badge">
+      <circle cx="128" cy="128" r="112"/>
+    </clipPath>
+    <clipPath id="st-head">
+      <ellipse cx="128" cy="112" rx="51" ry="47"/>
+    </clipPath>
+    <clipPath id="st-torso">
+      <rect x="86" y="156" width="84" height="54" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <!-- Pastel circular badge -->
+  <circle cx="128" cy="128" r="112" fill="#FFF4D4"/>
+  <g clip-path="url(#st-badge)">
+    <circle cx="128" cy="128" r="102" fill="none" stroke="#F8E4AE" stroke-width="5"/>
+    <ellipse cx="128" cy="233" rx="46" ry="9" fill="#E8D299" opacity="0.72"/>
+  </g>
+
+  <!-- Legs (navy uniform pants) -->
+  <rect x="97" y="196" width="24" height="26" rx="10" fill="#1E3056" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <rect x="135" y="196" width="24" height="26" rx="10" fill="#1E3056" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+  <!-- Dark shoes -->
+  <g>
+    <path d="M87,225 C87,216 97,213 111,213 C121,213 125,219 125,225 C125,230 121,233 111,233 L95,233 C89,233 87,230 87,225 Z" fill="#1E222D" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M131,225 C131,216 141,213 155,213 C165,213 169,219 169,225 C169,230 165,233 155,233 L139,233 C133,233 131,230 131,225 Z" fill="#1E222D" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M95,220 C102,217 110,217 116,219" fill="none" stroke="#3D4559" stroke-width="3" stroke-linecap="round"/>
+    <path d="M139,220 C146,217 154,217 160,219" fill="none" stroke="#3D4559" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Crisp white shirt sleeves peeking under mustard vest + peach hands -->
+  <g>
+    <path d="M90,166 C78,171 72,182 71,195 C71,201 76,204 82,204 C88,204 92,200 93,193 L98,178 Z" fill="#F6F7FA" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <circle cx="79" cy="202" r="10" fill="#F6D2B8" stroke="#1D202A" stroke-width="5.5"/>
+
+    <path d="M166,166 C178,171 184,182 185,195 C185,201 180,204 174,204 C168,204 164,200 163,193 L158,178 Z" fill="#E3E8F0" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <circle cx="177" cy="202" r="10" fill="#E8BE9F" stroke="#1D202A" stroke-width="5.5"/>
+  </g>
+
+  <!-- Mustard sweater vest torso (2-tone cel shaded) -->
+  <rect x="86" y="156" width="84" height="54" rx="28" fill="#F2B705"/>
+  <g clip-path="url(#st-torso)">
+    <path d="M142,150 L176,150 L176,214 L134,214 C146,196 149,172 142,150 Z" fill="#D49B00"/>
+    <!-- Crisp tiny white shirt V-triangle peeking above vest neckline -->
+    <path d="M111,154 L145,154 L128,180 Z" fill="#F6F7FA" stroke="#1D202A" stroke-width="4.5" stroke-linejoin="round"/>
+  </g>
+  <rect x="86" y="156" width="84" height="54" rx="28" fill="none" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+  <!-- Crisp white shirt collar torus peeking above vest neckline -->
+  <path d="M104,155 C106,145 150,145 152,155 C150,164 140,168 128,168 C116,168 106,164 104,155 Z" fill="#F6F7FA" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+  <!-- Ears -->
+  <ellipse cx="77" cy="116" rx="9" ry="12" fill="#F6D2B8" stroke="#1D202A" stroke-width="5.5"/>
+  <ellipse cx="179" cy="116" rx="9" ry="12" fill="#E8BE9F" stroke="#1D202A" stroke-width="5.5"/>
+
+  <!-- Head (2-tone cel shaded) -->
+  <ellipse cx="128" cy="112" rx="51" ry="47" fill="#F6D2B8"/>
+  <g clip-path="url(#st-head)">
+    <path d="M148,62 L186,62 L186,164 L134,164 C154,144 162,104 148,62 Z" fill="#E8BE9F"/>
+  </g>
+  <ellipse cx="128" cy="112" rx="51" ry="47" fill="none" stroke="#1D202A" stroke-width="5.5"/>
+
+  <!-- Fluffy curly dark brown hair puffs strictly above eyes -->
+  <g fill="#432D22" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round">
+    <circle cx="84" cy="90" r="15"/>
+    <circle cx="172" cy="90" r="15" fill="#2F1F17"/>
+    <circle cx="96" cy="70" r="18"/>
+    <circle cx="160" cy="70" r="18" fill="#2F1F17"/>
+    <circle cx="128" cy="60" r="22"/>
+    <circle cx="110" cy="70" r="16"/>
+    <circle cx="146" cy="70" r="16"/>
+  </g>
+  <!-- Soft interior blend so curls read as one plush sculpted hair mass -->
+  <path d="M84,96 C82,73 102,52 128,52 C154,52 174,73 172,96 C165,86 152,82 128,82 C104,82 91,86 84,96 Z" fill="#432D22"/>
+  <path d="M140,54 C158,58 172,72 172,94 C166,87 156,82 142,82 C148,72 147,62 140,54 Z" fill="#2F1F17"/>
+  <path d="M110,64 C118,56 128,55 138,57" fill="none" stroke="#5E4032" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Clean Kahoot! face: solid glossy dark oval eyes + 1 tiny glint dot, subtle nose, gentle smile -->
+  <ellipse cx="109" cy="116" rx="6.6" ry="8.4" fill="#151822"/>
+  <circle cx="107.2" cy="113" r="2.0" fill="#FFFFFF"/>
+  <ellipse cx="147" cy="116" rx="6.6" ry="8.4" fill="#151822"/>
+  <circle cx="145.2" cy="113" r="2.0" fill="#FFFFFF"/>
+  <ellipse cx="128" cy="126" rx="4.2" ry="3.2" fill="#E3B594"/>
+  <path d="M119,136 Q128,143 137,136" fill="none" stroke="#261F24" stroke-width="3.6" stroke-linecap="round"/>
+
+  <!-- Sleek open round wireframe glasses framing eyes cleanly -->
+  <g fill="none" stroke="#202430" stroke-width="4.5" stroke-linecap="round">
+    <circle cx="109" cy="116" r="15.5"/>
+    <circle cx="147" cy="116" r="15.5"/>
+    <path d="M124.5,115 Q128,112 131.5,115"/>
+    <path d="M93.5,114 L78,112"/>
+    <path d="M162.5,114 L178,112"/>
+  </g>
+</svg>

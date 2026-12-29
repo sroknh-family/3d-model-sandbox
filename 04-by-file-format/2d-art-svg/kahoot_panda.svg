@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Kahoot Vinyl Panda</title>
+  <defs>
+    <clipPath id="badgeClip">
+      <circle cx="128" cy="128" r="109.5"/>
+    </clipPath>
+    <clipPath id="pandaBeanClip">
+      <path d="M128 76 C165 76 188 98 189 136 C190 176 177 212 128 212 C79 212 66 176 67 136 C68 98 91 76 128 76 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Bright soft pastel circular badge -->
+  <circle cx="128" cy="128" r="112" fill="#E3F2E9" stroke="#1D202A" stroke-width="5.5"/>
+  <path d="M16 178 A112 112 0 0 0 240 178 L240 246 L16 246 Z" fill="#CDE7D8" clip-path="url(#badgeClip)"/>
+
+  <!-- Subtle grounded shadow -->
+  <ellipse cx="128" cy="222" rx="60" ry="10" fill="#B3D5C1"/>
+
+  <!-- Round cupped charcoal panda ears -->
+  <circle cx="80" cy="80" r="22.5" fill="#2F3443" stroke="#1D202A" stroke-width="5.8"/>
+  <circle cx="176" cy="80" r="22.5" fill="#1D202A" stroke="#1D202A" stroke-width="5.8"/>
+
+  <!-- Stubby grounded charcoal feet -->
+  <path d="M89 202 C85 218 91 225 105 225 C119 225 123 218 121 202 Z" fill="#1D202A" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M135 202 C133 218 137 225 151 225 C165 225 171 218 167 202 Z" fill="#1D202A" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+  <!-- Cute stubby charcoal arms -->
+  <path d="M71 150 C52 156 46 172 52 185 C56 193 68 192 73 182 L79 164 Z" fill="#2F3443" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M185 150 C204 156 210 172 204 185 C200 193 188 192 183 182 L177 164 Z" fill="#1D202A" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+  <!-- Unified upright Kahoot! pill-bean body+head with crisp 2-tone cel shading -->
+  <g clip-path="url(#pandaBeanClip)">
+    <path d="M128 76 C165 76 188 98 189 136 C190 176 177 212 128 212 C79 212 66 176 67 136 C68 98 91 76 128 76 Z" fill="#F6F7FA"/>
+    <!-- Right side 2-tone cel shadow -->
+    <path d="M151 72 C176 92 180 134 174 176 C170 198 153 212 126 214 L198 214 L198 72 Z" fill="#DCE1EA"/>
+    <!-- Clean smooth charcoal chest/shoulder band wrapping seamlessly into arms -->
+    <path d="M62 152 Q128 164 194 152 L194 182 Q128 190 62 182 Z" fill="#2F3443"/>
+    <path d="M142 157 L194 152 L194 182 L142 186 Z" fill="#1D202A"/>
+  </g>
+  <path d="M128 76 C165 76 188 98 189 136 C190 176 177 212 128 212 C79 212 66 176 67 136 C68 98 91 76 128 76 Z" fill="none" stroke="#1D202A" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Two clean tilted smooth charcoal oval eye patches -->
+  <ellipse cx="104" cy="123" rx="18" ry="20.5" fill="#1D202A" transform="rotate(-16 104 123)"/>
+  <ellipse cx="152" cy="123" rx="18" ry="20.5" fill="#1D202A" transform="rotate(16 152 123)"/>
+
+  <!-- Iconic clean Kahoot! solid glossy dark oval eyes with thin clean #EDF1F7 rim + 1 tiny crisp white glint dot -->
+  <ellipse cx="105" cy="122" rx="11.6" ry="13.8" fill="#EDF1F7"/>
+  <ellipse cx="105" cy="122" rx="9.4" ry="11.6" fill="#151822"/>
+  <circle cx="101.8" cy="117.3" r="2.7" fill="#FFFFFF"/>
+
+  <ellipse cx="151" cy="122" rx="11.6" ry="13.8" fill="#EDF1F7"/>
+  <ellipse cx="151" cy="122" rx="9.4" ry="11.6" fill="#151822"/>
+  <circle cx="147.8" cy="117.3" r="2.7" fill="#FFFFFF"/>
+
+  <!-- Tiny rounded-triangle dark nose -->
+  <path d="M122.5 138.5 C122.5 135.7 133.5 135.7 133.5 138.5 C133.5 141 130 143.7 128 143.7 C126 143.7 122.5 141 122.5 138.5 Z" fill="#1D202A"/>
+
+  <!-- Minimal happy closed smile -->
+  <path d="M119.5 148.5 Q128 154.5 136.5 148.5" fill="none" stroke="#1D202A" stroke-width="3.6" stroke-linecap="round"/>
+</svg>

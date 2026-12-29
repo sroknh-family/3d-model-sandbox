@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Kahoot Shiba Mascot</title>
+  <defs>
+    <clipPath id="badgeClip">
+      <circle cx="128" cy="128" r="109.5"/>
+    </clipPath>
+    <clipPath id="shibaBeanClip">
+      <path d="M128 76 C165 76 188 98 189 136 C190 176 177 212 128 212 C79 212 66 176 67 136 C68 98 91 76 128 76 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Bright soft pastel circular badge -->
+  <circle cx="128" cy="128" r="112" fill="#E3F2F1" stroke="#1D202A" stroke-width="5.5"/>
+  <path d="M16 178 A112 112 0 0 0 240 178 L240 246 L16 246 Z" fill="#CFE7E5" clip-path="url(#badgeClip)"/>
+
+  <!-- Subtle grounded shadow -->
+  <ellipse cx="128" cy="222" rx="60" ry="10" fill="#B5D7D4"/>
+
+  <!-- Thick cute curled donut tail with cream tip -->
+  <path d="M174 190 C212 186 226 156 214 132 C204 114 178 120 176 142 C174 156 188 158 192 148 C196 138 188 134 184 140" fill="#ED9635" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="192" cy="128" r="10" fill="#FCF6E8" stroke="#1D202A" stroke-width="4.5"/>
+
+  <!-- Stubby grounded cream-tipped feet -->
+  <path d="M89 202 C85 218 91 225 105 225 C119 225 123 218 121 202 Z" fill="#FCF6E8" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M135 202 C133 218 137 225 151 225 C165 225 171 218 167 202 Z" fill="#FCF6E8" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M151 225 C165 225 171 218 167 202 L157 202 C159 214 157 221 151 225 Z" fill="#E8DFCA"/>
+
+  <!-- Crisp rounded-triangle Shiba ears -->
+  <path d="M74 108 L68 48 C67 41 76 37 82 42 L114 78 Z" fill="#ED9635" stroke="#1D202A" stroke-width="5.8" stroke-linejoin="round"/>
+  <path d="M81 96 L78 60 L102 82 Z" fill="#FCF6E8" stroke="#1D202A" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M182 108 L188 48 C189 41 180 37 174 42 L142 78 Z" fill="#CE7B20" stroke="#1D202A" stroke-width="5.8" stroke-linejoin="round"/>
+  <path d="M175 96 L178 60 L154 82 Z" fill="#E8DFCA" stroke="#1D202A" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- Cute stubby arms with cream paw tips -->
+  <path d="M71 150 C52 156 46 172 52 185 C56 193 68 192 73 182 L79 164 Z" fill="#ED9635" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M49 174 C49 179 50 182 52 185 C56 193 68 192 73 182 L73 178 C65 180 56 178 49 174 Z" fill="#FCF6E8" stroke="#1D202A" stroke-width="4" stroke-linejoin="round"/>
+
+  <path d="M185 150 C204 156 210 172 204 185 C200 193 188 192 183 182 L177 164 Z" fill="#CE7B20" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M207 174 C207 179 206 182 204 185 C200 193 188 192 183 182 L183 178 C191 180 200 178 207 174 Z" fill="#E8DFCA" stroke="#1D202A" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Unified upright Kahoot! pill-bean body+head with crisp 2-tone cel shading -->
+  <g clip-path="url(#shibaBeanClip)">
+    <path d="M128 76 C165 76 188 98 189 136 C190 176 177 212 128 212 C79 212 66 176 67 136 C68 98 91 76 128 76 Z" fill="#ED9635"/>
+    <!-- Right side 2-tone cel shadow -->
+    <path d="M151 72 C176 92 180 134 174 176 C170 198 153 212 126 214 L198 214 L198 72 Z" fill="#CE7B20"/>
+    <!-- Clean smooth flush cream lower-face mask -->
+    <path d="M62 134 C82 126 98 134 112 140 C120 128 136 128 144 140 C158 134 174 126 194 134 L194 168 L62 168 Z" fill="#FCF6E8"/>
+    <path d="M152 134 C166 129 180 129 194 134 L194 168 L142 168 C154 156 158 144 152 134 Z" fill="#E8DFCA"/>
+    <!-- Cozy flush cream belly oval -->
+    <ellipse cx="128" cy="191" rx="36" ry="26" fill="#FCF6E8"/>
+    <path d="M140 167 C156 172 165 184 163 198 C158 210 145 215 128 215 C145 210 154 196 151 179 Z" fill="#E8DFCA"/>
+    <!-- Crisp Kahoot teal collar band -->
+    <path d="M62 154 Q128 170 194 154 L194 167 Q128 183 62 167 Z" fill="#0FA3A3" stroke="#1D202A" stroke-width="5"/>
+    <path d="M140 162 L194 154 L194 167 L140 175 Z" fill="#0A7C7C"/>
+  </g>
+  <path d="M128 76 C165 76 188 98 189 136 C190 176 177 212 128 212 C79 212 66 176 67 136 C68 98 91 76 128 76 Z" fill="none" stroke="#1D202A" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Iconic clean Kahoot! solid glossy dark oval eyes + 1 tiny crisp white glint dot -->
+  <ellipse cx="105" cy="122" rx="9.5" ry="11.8" fill="#151822"/>
+  <circle cx="101.8" cy="117.2" r="2.8" fill="#FFFFFF"/>
+
+  <ellipse cx="151" cy="122" rx="9.5" ry="11.8" fill="#151822"/>
+  <circle cx="147.8" cy="117.2" r="2.8" fill="#FFFFFF"/>
+
+  <!-- Tiny rounded-triangle dark nose -->
+  <path d="M122 138 C122 135.2 134 135.2 134 138 C134 140.5 130.2 143.2 128 143.2 C125.8 143.2 122 140.5 122 138 Z" fill="#1D202A"/>
+
+  <!-- Minimal happy closed smile -->
+  <path d="M119 148.5 Q128 155.5 137 148.5" fill="none" stroke="#1D202A" stroke-width="3.6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="peng-bean-clip">
+      <path d="M128 36 C78 36 58 76 58 134 C58 192 82 218 128 218 C174 218 198 192 198 134 C198 76 178 36 128 36 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Soft pastel badge backdrop -->
+  <circle cx="128" cy="128" r="118" fill="#E8F0FA"/>
+
+  <!-- Ground shadow -->
+  <ellipse cx="128" cy="230" rx="60" ry="10" fill="#1D202A" opacity="0.14"/>
+
+  <!-- Stubby grounded orange feet -->
+  <g stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="96" cy="218" rx="22" ry="11" transform="rotate(-6 96 218)" fill="#FF7A14"/>
+    <ellipse cx="160" cy="218" rx="22" ry="11" transform="rotate(6 160 218)" fill="#DC5F08"/>
+  </g>
+
+  <!-- Stubby rounded flipper arms -->
+  <g stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M62 128 C38 140 32 168 46 184 C54 192 66 184 68 164 Z" fill="#1A4FA8"/>
+    <path d="M194 128 C218 140 224 168 210 184 C202 192 190 184 188 164 Z" fill="#12397D"/>
+  </g>
+
+  <!-- Unified upright rounded pill-bean body+head -->
+  <path d="M128 36 C78 36 58 76 58 134 C58 192 82 218 128 218 C174 218 198 192 198 134 C198 76 178 36 128 36 Z" fill="#1A4FA8"/>
+  <g clip-path="url(#peng-bean-clip)">
+    <!-- Clean 2-tone cel shadow -->
+    <ellipse cx="164" cy="142" rx="64" ry="96" fill="#12397D" opacity="0.72"/>
+    <!-- Subtle top-left crown sheen -->
+    <path d="M84 68 Q104 46 132 48" fill="none" stroke="#3872D4" stroke-width="7" stroke-linecap="round" opacity="0.6"/>
+
+    <!-- Smooth white belly mask -->
+    <ellipse cx="128" cy="182" rx="46" ry="44" fill="#F6F7FA"/>
+    <path d="M148 140 C172 158 176 196 150 224 L188 224 L188 140 Z" fill="#DEE4EE"/>
+
+    <!-- Clean white heart / widow's-peak face mask -->
+    <path d="M128 76 C116 58 82 60 76 92 C70 120 96 142 128 142 C160 142 186 120 180 92 C174 60 140 58 128 76 Z" fill="#F6F7FA"/>
+    <path d="M150 64 C174 74 184 108 156 142 L192 142 L192 64 Z" fill="#DEE4EE"/>
+  </g>
+  <!-- Bold outer bean ink stroke -->
+  <path d="M128 36 C78 36 58 76 58 134 C58 192 82 218 128 218 C174 218 198 192 198 134 C198 76 178 36 128 36 Z" fill="none" stroke="#1D202A" stroke-width="6"/>
+
+  <!-- Clean Kahoot yellow scarf wrap + knot + short draped tail -->
+  <g stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M60 128 Q128 154 196 128 Q200 146 190 152 Q128 176 66 152 Q56 146 60 128 Z" fill="#FFA602"/>
+    <path d="M142 142 Q170 138 196 128 Q200 146 190 152 Q166 162 142 162 Z" fill="#D98600" stroke="none"/>
+    <path d="M60 128 Q128 154 196 128 Q200 146 190 152 Q128 176 66 152 Q56 146 60 128 Z" fill="none" stroke="#1D202A" stroke-width="5.5"/>
+    <!-- Short draped tail -->
+    <path d="M138 148 C142 166 146 180 144 194 Q156 198 166 192 C164 178 158 164 154 146 Z" fill="#FFA602"/>
+    <!-- Knot -->
+    <ellipse cx="148" cy="146" rx="13" ry="11" fill="#FFA602"/>
+  </g>
+
+  <!-- Iconic clean solid dark oval Kahoot eyes + ONE crisp white glint dot -->
+  <g>
+    <ellipse cx="104" cy="96" rx="9.5" ry="12.5" fill="#151822"/>
+    <circle cx="101" cy="91.5" r="2.8" fill="#FFFFFF"/>
+
+    <ellipse cx="152" cy="96" rx="9.5" ry="12.5" fill="#151822"/>
+    <circle cx="149" cy="91.5" r="2.8" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Crisp rounded triangular orange beak -->
+  <g stroke="#1D202A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M112 114 Q128 128 144 114 Z" fill="#DC5F08"/>
+    <path d="M108 111 C116 99 140 99 148 111 Q128 124 108 111 Z" fill="#FF7A14"/>
+  </g>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="frog-bean-clip">
+      <path d="M128 60 C72 60 52 94 52 142 C52 192 78 218 128 218 C178 218 204 192 204 142 C204 94 184 60 128 60 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Soft pastel badge backdrop -->
+  <circle cx="128" cy="128" r="118" fill="#E5F7E9"/>
+
+  <!-- Ground shadow -->
+  <ellipse cx="128" cy="230" rx="68" ry="10" fill="#1D202A" opacity="0.14"/>
+
+  <!-- Stubby grounded webbed feet -->
+  <g stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M62 222 C62 210 88 206 106 214 C110 220 104 228 84 228 C68 228 62 226 62 222 Z" fill="#2BC44D"/>
+    <path d="M194 222 C194 210 168 206 150 214 C146 220 152 228 172 228 C188 228 194 226 194 222 Z" fill="#1D9939"/>
+  </g>
+
+  <!-- Stubby rounded side arms -->
+  <g stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M58 144 C36 152 30 176 42 190 C50 198 62 190 62 172 Z" fill="#2BC44D"/>
+    <path d="M198 144 C220 152 226 176 214 190 C206 198 194 190 194 172 Z" fill="#1D9939"/>
+  </g>
+
+  <!-- Twin clean round top-mounted frog eye domes (NO headband, NO eyelids!) -->
+  <g stroke="#1D202A" stroke-width="6" stroke-linejoin="round">
+    <circle cx="88" cy="68" r="30" fill="#2BC44D"/>
+    <circle cx="168" cy="68" r="30" fill="#1D9939"/>
+  </g>
+
+  <!-- Unified upright fresh-green pill-bean body+head -->
+  <path d="M128 60 C72 60 52 94 52 142 C52 192 78 218 128 218 C178 218 204 192 204 142 C204 94 184 60 128 60 Z" fill="#2BC44D"/>
+  <g clip-path="url(#frog-bean-clip)">
+    <!-- Clean 2-tone cel shadow -->
+    <ellipse cx="170" cy="150" rx="68" ry="88" fill="#1D9939" opacity="0.7"/>
+    <!-- Subtle top-left gloss -->
+    <path d="M80 86 Q104 68 134 70" fill="none" stroke="#59DD74" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+
+    <!-- Smooth light lime-cream belly oval -->
+    <ellipse cx="128" cy="184" rx="48" ry="40" fill="#BCEB9E"/>
+    <path d="M148 148 C174 166 178 198 152 224 L190 224 L190 148 Z" fill="#9AD47A"/>
+  </g>
+  <!-- Bold outer bean ink stroke -->
+  <path d="M128 60 C72 60 52 94 52 142 C52 192 78 218 128 218 C178 218 204 192 204 142 C204 94 184 60 128 60 Z" fill="none" stroke="#1D202A" stroke-width="6"/>
+
+  <!-- Seamless green blends over eye dome lower arcs -->
+  <ellipse cx="88" cy="80" rx="26" ry="18" fill="#2BC44D"/>
+  <ellipse cx="168" cy="80" rx="26" ry="18" fill="#1D9939"/>
+
+  <!-- Iconic frog dome eyes: crisp white sclera + LARGE solid dark pupils (~72%) + ONE glint dot -->
+  <g>
+    <circle cx="88" cy="68" r="19" fill="#F9FAFC" stroke="#1D202A" stroke-width="3.5"/>
+    <circle cx="89" cy="68" r="13.5" fill="#151822"/>
+    <circle cx="84.5" cy="63" r="3.4" fill="#FFFFFF"/>
+
+    <circle cx="168" cy="68" r="19" fill="#F9FAFC" stroke="#1D202A" stroke-width="3.5"/>
+    <circle cx="167" cy="68" r="13.5" fill="#151822"/>
+    <circle cx="162.5" cy="63" r="3.4" fill="#FFFFFF"/>
+  </g>
+
+  <!-- 2 tiny dark nostril dots -->
+  <circle cx="118" cy="108" r="2.8" fill="#1D202A"/>
+  <circle cx="138" cy="108" r="2.8" fill="#1D202A"/>
+
+  <!-- Wide friendly clean curved smile -->
+  <path d="M88 124 Q128 146 168 124" fill="none" stroke="#232028" stroke-width="5.5" stroke-linecap="round"/>
+</svg>

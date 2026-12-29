@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="ar-badge">
+      <circle cx="128" cy="128" r="112"/>
+    </clipPath>
+    <clipPath id="ar-head">
+      <ellipse cx="128" cy="112" rx="51" ry="47"/>
+    </clipPath>
+    <clipPath id="ar-torso">
+      <rect x="86" y="156" width="84" height="54" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <!-- Pastel circular badge -->
+  <circle cx="128" cy="128" r="112" fill="#FFEBE2"/>
+  <g clip-path="url(#ar-badge)">
+    <circle cx="128" cy="128" r="102" fill="none" stroke="#FCD6C6" stroke-width="5"/>
+    <ellipse cx="128" cy="233" rx="46" ry="9" fill="#E8BEAC" opacity="0.72"/>
+  </g>
+
+  <!-- Back wavy chestnut bob framing lower cheeks/neck -->
+  <path d="M74,106 C70,132 76,154 94,158 L162,158 C180,154 186,132 182,106 Z" fill="#522E1C" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+  <!-- Legs (denim blue pants) -->
+  <rect x="97" y="196" width="24" height="26" rx="10" fill="#355C8C" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <rect x="135" y="196" width="24" height="26" rx="10" fill="#355C8C" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+  <!-- White sneakers with coral accent toe caps -->
+  <g>
+    <path d="M87,225 C87,216 97,213 111,213 C121,213 125,219 125,225 C125,230 121,233 111,233 L95,233 C89,233 87,230 87,225 Z" fill="#F4F5F8" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M87,226 C87,221 91,217 98,216 C100,221 101,227 101,232 L95,232 C89,232 87,230 87,226 Z" fill="#F25C19"/>
+    <path d="M131,225 C131,216 141,213 155,213 C165,213 169,219 169,225 C169,230 165,233 155,233 L139,233 C133,233 131,230 131,225 Z" fill="#F4F5F8" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M158,216 C165,217 169,221 169,226 C169,230 166,232 160,232 L155,232 C155,227 156,221 158,216 Z" fill="#F25C19"/>
+  </g>
+
+  <!-- Coral sweater arms + cozy cream wrist cuffs + light skin hands -->
+  <g>
+    <path d="M90,166 C78,171 72,182 71,195 C71,201 76,204 82,204 C88,204 92,200 93,193 L98,178 Z" fill="#F25C19" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M72,188 L93,192" fill="none" stroke="#FCF6E8" stroke-width="6.5"/>
+    <circle cx="79" cy="202" r="10" fill="#F2C9A4" stroke="#1D202A" stroke-width="5.5"/>
+
+    <path d="M166,166 C178,171 184,182 185,195 C185,201 180,204 174,204 C168,204 164,200 163,193 L158,178 Z" fill="#D1490D" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M184,188 L163,192" fill="none" stroke="#EFE6D3" stroke-width="6.5"/>
+    <circle cx="177" cy="202" r="10" fill="#E3B68F" stroke="#1D202A" stroke-width="5.5"/>
+  </g>
+
+  <!-- Coral sweater torso with cream hem stripe (2-tone cel shaded) -->
+  <rect x="86" y="156" width="84" height="54" rx="28" fill="#F25C19"/>
+  <g clip-path="url(#ar-torso)">
+    <path d="M142,150 L176,150 L176,214 L134,214 C146,196 149,172 142,150 Z" fill="#D1490D"/>
+    <rect x="84" y="196" width="88" height="16" fill="#FCF6E8" stroke="#1D202A" stroke-width="4.5"/>
+  </g>
+  <rect x="86" y="156" width="84" height="54" rx="28" fill="none" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+  <!-- Cozy cream ribbed collar -->
+  <path d="M98,154 C98,144 158,144 158,154 C156,167 143,171 128,171 C113,171 100,167 98,154 Z" fill="#FCF6E8" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+  <!-- Ears -->
+  <ellipse cx="77" cy="116" rx="9" ry="12" fill="#F2C9A4" stroke="#1D202A" stroke-width="5.5"/>
+  <ellipse cx="179" cy="116" rx="9" ry="12" fill="#E3B68F" stroke="#1D202A" stroke-width="5.5"/>
+
+  <!-- Head (2-tone cel shaded) -->
+  <ellipse cx="128" cy="112" rx="51" ry="47" fill="#F2C9A4"/>
+  <g clip-path="url(#ar-head)">
+    <path d="M148,62 L186,62 L186,164 L134,164 C154,144 162,104 148,62 Z" fill="#E3B68F"/>
+  </g>
+  <ellipse cx="128" cy="112" rx="51" ry="47" fill="none" stroke="#1D202A" stroke-width="5.5"/>
+
+  <!-- Smooth wavy chestnut hair cap + cheek side waves keeping eyes 100% open -->
+  <path d="M77,108 C72,77 95,58 128,58 C161,58 184,77 179,108 C176,120 175,134 169,144 C168,128 168,110 164,98 C156,88 143,84 128,84 C113,84 100,88 92,98 C88,110 88,128 87,144 C81,134 80,120 77,108 Z" fill="#693D26" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M98,74 C110,66 128,65 144,68" fill="none" stroke="#855136" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Jaunty tilted red artist beret sitting cleanly above forehead & eyes -->
+  <g transform="rotate(11 132 62)">
+    <ellipse cx="132" cy="40" rx="5.5" ry="7.5" fill="#E21B3C" stroke="#1D202A" stroke-width="5"/>
+    <ellipse cx="132" cy="56" rx="52" ry="15" fill="#E21B3C" stroke="#1D202A" stroke-width="5.5"/>
+    <path d="M98,52 C112,44 146,43 162,50" fill="none" stroke="#FF5B76" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M142,41 C166,43 184,48 184,56 C184,64 162,71 132,71 C146,66 154,54 142,41 Z" fill="#BA1430" opacity="0.58"/>
+    <ellipse cx="132" cy="56" rx="52" ry="15" fill="none" stroke="#1D202A" stroke-width="5.5"/>
+  </g>
+
+  <!-- Clean Kahoot! face: solid glossy dark oval eyes + 1 tiny glint dot, subtle nose, gentle smile -->
+  <ellipse cx="109" cy="116" rx="6.6" ry="8.4" fill="#151822"/>
+  <circle cx="107.2" cy="113" r="2.0" fill="#FFFFFF"/>
+  <ellipse cx="147" cy="116" rx="6.6" ry="8.4" fill="#151822"/>
+  <circle cx="145.2" cy="113" r="2.0" fill="#FFFFFF"/>
+  <ellipse cx="128" cy="126" rx="4.2" ry="3.2" fill="#DEAC84"/>
+  <path d="M119,136 Q128,143 137,136" fill="none" stroke="#261F24" stroke-width="3.6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "profiles": {
+    "stu-me": {
+      "studentId": "stu-me",
+      "studentName": "Sokha",
+      "loadout": {
+        "base": "base_human_form",
+        "hair": "hair_roblox_twin",
+        "face": "face_blush",
+        "glasses": "glasses_form_round",
+        "shirt": "shirt_mage_robe",
+        "pants": "pants_knight_armor",
+        "shoes": "shoes_hover_kicks",
+        "hat": "hat_sprout"
+      },
+      "shirtColor": "#F4F6FA",
+      "pantsColor": "#1F3258",
+      "skinColor": "#F4C8AA",
+      "hairColor": "#342724",
+      "eyeColor": "#2B5BB5",
+      "updatedAt": "2026-12-29T06:49:51.448Z"
+    }
+  }
+}

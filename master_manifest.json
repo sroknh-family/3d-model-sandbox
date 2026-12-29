@@ -1,0 +1,3603 @@
+{
+  "name": "Classroom Sandbox 3D Studio — Master 3D & 2D Asset Library",
+  "version": "3.0.0",
+  "root": "/Users/asuna/Documents/eKYC/fun-thing/classroom-sandbox-3d-studio",
+  "totalAssets": 82,
+  "categoryCounts": {
+    "01-tables-cambodia": 6,
+    "02-tables-modern-and-labs": 8,
+    "03-chairs-and-benches": 10,
+    "04-tiles-doors-windows-walls": 12,
+    "05-boards-storage-decor": 8,
+    "06-equipment-and-props": 8,
+    "07-avatars-rigged": 2,
+    "08-anime-animals-rigged": 12,
+    "09-kahoot-anime-mascots-2d-and-3d": 8,
+    "10-kahoot-humans-2d-and-3d": 8
+  },
+  "art2d": {
+    "animalsCastPng": "04-by-file-format/2d-art-png/cast_concept_2d.png",
+    "animalsActionPng": "04-by-file-format/2d-art-png/actions_turnaround_2d.png",
+    "animalsSvgSheetPng": "04-by-file-format/2d-art-png/svg_2d_icons_sheet.png",
+    "humansCastPng": "04-by-file-format/2d-art-png/humans_cast_2d.png",
+    "humansActionPng": "04-by-file-format/2d-art-png/humans_actions_2d.png",
+    "humansSvgSheetPng": "04-by-file-format/2d-art-png/humans_svg_icons_sheet.png",
+    "svgs": [
+      "04-by-file-format/2d-art-svg/kahoot_cat.svg",
+      "04-by-file-format/2d-art-svg/kahoot_shiba.svg",
+      "04-by-file-format/2d-art-svg/kahoot_fox.svg",
+      "04-by-file-format/2d-art-svg/kahoot_panda.svg",
+      "04-by-file-format/2d-art-svg/kahoot_penguin.svg",
+      "04-by-file-format/2d-art-svg/kahoot_duck.svg",
+      "04-by-file-format/2d-art-svg/kahoot_frog.svg",
+      "04-by-file-format/2d-art-svg/kahoot_elephant.svg",
+      "04-by-file-format/2d-art-svg/kahoot_human_student_boy_kh.svg",
+      "04-by-file-format/2d-art-svg/kahoot_human_student_girl_kh.svg",
+      "04-by-file-format/2d-art-svg/kahoot_human_teacher_man_kh.svg",
+      "04-by-file-format/2d-art-svg/kahoot_human_teacher_woman_kh.svg",
+      "04-by-file-format/2d-art-svg/kahoot_human_hoodie_boy.svg",
+      "04-by-file-format/2d-art-svg/kahoot_human_sporty_girl.svg",
+      "04-by-file-format/2d-art-svg/kahoot_human_stem_student.svg",
+      "04-by-file-format/2d-art-svg/kahoot_human_art_student.svg"
+    ]
+  },
+  "quickLookScenes": [
+    "02-quicklook-3d-scenes/cambodia_classroom_demo.usdz",
+    "02-quicklook-3d-scenes/modern_stem_classroom_demo.usdz",
+    "02-quicklook-3d-scenes/classroom_demo.usdz",
+    "02-quicklook-3d-scenes/tables_showcase.usdz",
+    "02-quicklook-3d-scenes/animals_showcase.usdz",
+    "02-quicklook-3d-scenes/kahoot_showcase.usdz",
+    "02-quicklook-3d-scenes/kahoot_humans_showcase.usdz",
+    "02-quicklook-3d-scenes/avatar_student_kh.usdz",
+    "02-quicklook-3d-scenes/avatar_teacher_kh.usdz",
+    "02-quicklook-3d-scenes/school_table.usdz"
+  ],
+  "galleryImages": [
+    "01-preview-gallery/01_classroom_core_catalog.png",
+    "01-preview-gallery/02_tables_catalog.png",
+    "01-preview-gallery/03_chairs_catalog.png",
+    "01-preview-gallery/04_tiles_doors_windows_catalog.png",
+    "01-preview-gallery/05_equipment_and_props_catalog.png",
+    "01-preview-gallery/06_anime_animals_catalog.png",
+    "01-preview-gallery/07_classroom_demo_overview.png",
+    "01-preview-gallery/08_classroom_demo_front.png",
+    "01-preview-gallery/09_tables_14_showroom.png",
+    "01-preview-gallery/10_cambodia_classroom_showcase.png",
+    "01-preview-gallery/11_modern_stem_classroom_showcase.png",
+    "01-preview-gallery/12_avatars_showcase.png",
+    "01-preview-gallery/13_avatars_walk_cycle.png",
+    "01-preview-gallery/14_avatars_sit_sequence.png",
+    "01-preview-gallery/15_anime_animals_showcase.png",
+    "01-preview-gallery/16_anime_animals_animations.png",
+    "01-preview-gallery/17_kahoot_2d_cast_concept.png",
+    "01-preview-gallery/18_kahoot_2d_action_sheet.png",
+    "01-preview-gallery/19_kahoot_2d_svg_icons.png",
+    "01-preview-gallery/20_kahoot_3d_catalog.png",
+    "01-preview-gallery/21_kahoot_3d_showcase.png",
+    "01-preview-gallery/22_kahoot_3d_animations.png",
+    "01-preview-gallery/23_kahoot_humans_2d_cast.png",
+    "01-preview-gallery/24_kahoot_humans_2d_actions.png",
+    "01-preview-gallery/25_kahoot_humans_2d_svg_icons.png",
+    "01-preview-gallery/26_kahoot_humans_3d_catalog.png",
+    "01-preview-gallery/27_kahoot_humans_3d_showcase.png",
+    "01-preview-gallery/28_kahoot_humans_3d_animations.png"
+  ],
+  "avatarController": {
+    "conditions": "05-sandbox-code/avatar_controller/avatar_conditions.json",
+    "module": "05-sandbox-code/avatar_controller/avatar_state_machine.js",
+    "tests": "05-sandbox-code/avatar_controller/test_avatar_state_machine.mjs"
+  },
+  "assets": [
+    {
+      "id": "student_table",
+      "name": "Student Table",
+      "category": "seating",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.2,
+        "depth": 0.65,
+        "height": 0.75
+      },
+      "files": {
+        "glb": "03-assets-by-category/02-tables-modern-and-labs/student_table/student_table.glb",
+        "usdz": "03-assets-by-category/02-tables-modern-and-labs/student_table/student_table.usdz",
+        "obj": "03-assets-by-category/02-tables-modern-and-labs/student_table/student_table.obj",
+        "mtl": "03-assets-by-category/02-tables-modern-and-labs/student_table/student_table.mtl",
+        "stl": "03-assets-by-category/02-tables-modern-and-labs/student_table/student_table.stl",
+        "preview": "03-assets-by-category/02-tables-modern-and-labs/student_table/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "02-tables-modern-and-labs",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/student_table.glb",
+        "usdz": "04-by-file-format/usdz/student_table.usdz",
+        "obj": "04-by-file-format/obj/student_table.obj",
+        "mtl": "04-by-file-format/obj/student_table.mtl",
+        "stl": "04-by-file-format/stl/student_table.stl",
+        "preview": "04-by-file-format/previews/student_table.png"
+      }
+    },
+    {
+      "id": "student_chair",
+      "name": "Student Chair",
+      "category": "seating",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 0.42,
+        "depth": 0.453,
+        "height": 0.788
+      },
+      "files": {
+        "glb": "03-assets-by-category/03-chairs-and-benches/student_chair/student_chair.glb",
+        "usdz": "03-assets-by-category/03-chairs-and-benches/student_chair/student_chair.usdz",
+        "obj": "03-assets-by-category/03-chairs-and-benches/student_chair/student_chair.obj",
+        "mtl": "03-assets-by-category/03-chairs-and-benches/student_chair/student_chair.mtl",
+        "stl": "03-assets-by-category/03-chairs-and-benches/student_chair/student_chair.stl",
+        "preview": "03-assets-by-category/03-chairs-and-benches/student_chair/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "03-chairs-and-benches",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/student_chair.glb",
+        "usdz": "04-by-file-format/usdz/student_chair.usdz",
+        "obj": "04-by-file-format/obj/student_chair.obj",
+        "mtl": "04-by-file-format/obj/student_chair.mtl",
+        "stl": "04-by-file-format/stl/student_chair.stl",
+        "preview": "04-by-file-format/previews/student_chair.png"
+      }
+    },
+    {
+      "id": "teacher_desk",
+      "name": "Teacher Desk",
+      "category": "teaching",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.5,
+        "depth": 0.75,
+        "height": 0.752
+      },
+      "files": {
+        "glb": "03-assets-by-category/02-tables-modern-and-labs/teacher_desk/teacher_desk.glb",
+        "usdz": "03-assets-by-category/02-tables-modern-and-labs/teacher_desk/teacher_desk.usdz",
+        "obj": "03-assets-by-category/02-tables-modern-and-labs/teacher_desk/teacher_desk.obj",
+        "mtl": "03-assets-by-category/02-tables-modern-and-labs/teacher_desk/teacher_desk.mtl",
+        "stl": "03-assets-by-category/02-tables-modern-and-labs/teacher_desk/teacher_desk.stl",
+        "preview": "03-assets-by-category/02-tables-modern-and-labs/teacher_desk/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "02-tables-modern-and-labs",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/teacher_desk.glb",
+        "usdz": "04-by-file-format/usdz/teacher_desk.usdz",
+        "obj": "04-by-file-format/obj/teacher_desk.obj",
+        "mtl": "04-by-file-format/obj/teacher_desk.mtl",
+        "stl": "04-by-file-format/stl/teacher_desk.stl",
+        "preview": "04-by-file-format/previews/teacher_desk.png"
+      }
+    },
+    {
+      "id": "teacher_chair",
+      "name": "Teacher Swivel Chair",
+      "category": "teaching",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 0.612,
+        "depth": 0.538,
+        "height": 0.956
+      },
+      "files": {
+        "glb": "03-assets-by-category/03-chairs-and-benches/teacher_chair/teacher_chair.glb",
+        "usdz": "03-assets-by-category/03-chairs-and-benches/teacher_chair/teacher_chair.usdz",
+        "obj": "03-assets-by-category/03-chairs-and-benches/teacher_chair/teacher_chair.obj",
+        "mtl": "03-assets-by-category/03-chairs-and-benches/teacher_chair/teacher_chair.mtl",
+        "stl": "03-assets-by-category/03-chairs-and-benches/teacher_chair/teacher_chair.stl",
+        "preview": "03-assets-by-category/03-chairs-and-benches/teacher_chair/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "03-chairs-and-benches",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/teacher_chair.glb",
+        "usdz": "04-by-file-format/usdz/teacher_chair.usdz",
+        "obj": "04-by-file-format/obj/teacher_chair.obj",
+        "mtl": "04-by-file-format/obj/teacher_chair.mtl",
+        "stl": "04-by-file-format/stl/teacher_chair.stl",
+        "preview": "04-by-file-format/previews/teacher_chair.png"
+      }
+    },
+    {
+      "id": "whiteboard",
+      "name": "Whiteboard",
+      "category": "boards",
+      "placement": "wall",
+      "defaultMountHeightM": 0.95,
+      "dimensionsM": {
+        "width": 2.402,
+        "depth": 0.08,
+        "height": 1.202
+      },
+      "files": {
+        "glb": "03-assets-by-category/05-boards-storage-decor/whiteboard/whiteboard.glb",
+        "usdz": "03-assets-by-category/05-boards-storage-decor/whiteboard/whiteboard.usdz",
+        "obj": "03-assets-by-category/05-boards-storage-decor/whiteboard/whiteboard.obj",
+        "mtl": "03-assets-by-category/05-boards-storage-decor/whiteboard/whiteboard.mtl",
+        "stl": "03-assets-by-category/05-boards-storage-decor/whiteboard/whiteboard.stl",
+        "preview": "03-assets-by-category/05-boards-storage-decor/whiteboard/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "05-boards-storage-decor",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/whiteboard.glb",
+        "usdz": "04-by-file-format/usdz/whiteboard.usdz",
+        "obj": "04-by-file-format/obj/whiteboard.obj",
+        "mtl": "04-by-file-format/obj/whiteboard.mtl",
+        "stl": "04-by-file-format/stl/whiteboard.stl",
+        "preview": "04-by-file-format/previews/whiteboard.png"
+      }
+    },
+    {
+      "id": "chalkboard",
+      "name": "Chalkboard",
+      "category": "boards",
+      "placement": "wall",
+      "defaultMountHeightM": 0.95,
+      "dimensionsM": {
+        "width": 2.4,
+        "depth": 0.09,
+        "height": 1.2
+      },
+      "files": {
+        "glb": "03-assets-by-category/05-boards-storage-decor/chalkboard/chalkboard.glb",
+        "usdz": "03-assets-by-category/05-boards-storage-decor/chalkboard/chalkboard.usdz",
+        "obj": "03-assets-by-category/05-boards-storage-decor/chalkboard/chalkboard.obj",
+        "mtl": "03-assets-by-category/05-boards-storage-decor/chalkboard/chalkboard.mtl",
+        "stl": "03-assets-by-category/05-boards-storage-decor/chalkboard/chalkboard.stl",
+        "preview": "03-assets-by-category/05-boards-storage-decor/chalkboard/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "05-boards-storage-decor",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/chalkboard.glb",
+        "usdz": "04-by-file-format/usdz/chalkboard.usdz",
+        "obj": "04-by-file-format/obj/chalkboard.obj",
+        "mtl": "04-by-file-format/obj/chalkboard.mtl",
+        "stl": "04-by-file-format/stl/chalkboard.stl",
+        "preview": "04-by-file-format/previews/chalkboard.png"
+      }
+    },
+    {
+      "id": "bulletin_board",
+      "name": "Cork Bulletin Board",
+      "category": "boards",
+      "placement": "wall",
+      "defaultMountHeightM": 1.05,
+      "dimensionsM": {
+        "width": 1.2,
+        "depth": 0.036,
+        "height": 0.9
+      },
+      "files": {
+        "glb": "03-assets-by-category/05-boards-storage-decor/bulletin_board/bulletin_board.glb",
+        "usdz": "03-assets-by-category/05-boards-storage-decor/bulletin_board/bulletin_board.usdz",
+        "obj": "03-assets-by-category/05-boards-storage-decor/bulletin_board/bulletin_board.obj",
+        "mtl": "03-assets-by-category/05-boards-storage-decor/bulletin_board/bulletin_board.mtl",
+        "stl": "03-assets-by-category/05-boards-storage-decor/bulletin_board/bulletin_board.stl",
+        "preview": "03-assets-by-category/05-boards-storage-decor/bulletin_board/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "05-boards-storage-decor",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/bulletin_board.glb",
+        "usdz": "04-by-file-format/usdz/bulletin_board.usdz",
+        "obj": "04-by-file-format/obj/bulletin_board.obj",
+        "mtl": "04-by-file-format/obj/bulletin_board.mtl",
+        "stl": "04-by-file-format/stl/bulletin_board.stl",
+        "preview": "04-by-file-format/previews/bulletin_board.png"
+      }
+    },
+    {
+      "id": "wall_clock",
+      "name": "Wall Clock",
+      "category": "decor",
+      "placement": "wall",
+      "defaultMountHeightM": 2.35,
+      "dimensionsM": {
+        "width": 0.32,
+        "depth": 0.052,
+        "height": 0.32
+      },
+      "files": {
+        "glb": "03-assets-by-category/05-boards-storage-decor/wall_clock/wall_clock.glb",
+        "usdz": "03-assets-by-category/05-boards-storage-decor/wall_clock/wall_clock.usdz",
+        "obj": "03-assets-by-category/05-boards-storage-decor/wall_clock/wall_clock.obj",
+        "mtl": "03-assets-by-category/05-boards-storage-decor/wall_clock/wall_clock.mtl",
+        "stl": "03-assets-by-category/05-boards-storage-decor/wall_clock/wall_clock.stl",
+        "preview": "03-assets-by-category/05-boards-storage-decor/wall_clock/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "05-boards-storage-decor",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/wall_clock.glb",
+        "usdz": "04-by-file-format/usdz/wall_clock.usdz",
+        "obj": "04-by-file-format/obj/wall_clock.obj",
+        "mtl": "04-by-file-format/obj/wall_clock.mtl",
+        "stl": "04-by-file-format/stl/wall_clock.stl",
+        "preview": "04-by-file-format/previews/wall_clock.png"
+      }
+    },
+    {
+      "id": "bookshelf",
+      "name": "Classroom Bookshelf",
+      "category": "storage",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 0.906,
+        "depth": 0.346,
+        "height": 1.65
+      },
+      "files": {
+        "glb": "03-assets-by-category/05-boards-storage-decor/bookshelf/bookshelf.glb",
+        "usdz": "03-assets-by-category/05-boards-storage-decor/bookshelf/bookshelf.usdz",
+        "obj": "03-assets-by-category/05-boards-storage-decor/bookshelf/bookshelf.obj",
+        "mtl": "03-assets-by-category/05-boards-storage-decor/bookshelf/bookshelf.mtl",
+        "stl": "03-assets-by-category/05-boards-storage-decor/bookshelf/bookshelf.stl",
+        "preview": "03-assets-by-category/05-boards-storage-decor/bookshelf/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "05-boards-storage-decor",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/bookshelf.glb",
+        "usdz": "04-by-file-format/usdz/bookshelf.usdz",
+        "obj": "04-by-file-format/obj/bookshelf.obj",
+        "mtl": "04-by-file-format/obj/bookshelf.mtl",
+        "stl": "04-by-file-format/stl/bookshelf.stl",
+        "preview": "04-by-file-format/previews/bookshelf.png"
+      }
+    },
+    {
+      "id": "storage_cabinet",
+      "name": "Tall Storage Cabinet",
+      "category": "storage",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 0.9,
+        "depth": 0.484,
+        "height": 1.8
+      },
+      "files": {
+        "glb": "03-assets-by-category/05-boards-storage-decor/storage_cabinet/storage_cabinet.glb",
+        "usdz": "03-assets-by-category/05-boards-storage-decor/storage_cabinet/storage_cabinet.usdz",
+        "obj": "03-assets-by-category/05-boards-storage-decor/storage_cabinet/storage_cabinet.obj",
+        "mtl": "03-assets-by-category/05-boards-storage-decor/storage_cabinet/storage_cabinet.mtl",
+        "stl": "03-assets-by-category/05-boards-storage-decor/storage_cabinet/storage_cabinet.stl",
+        "preview": "03-assets-by-category/05-boards-storage-decor/storage_cabinet/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "05-boards-storage-decor",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/storage_cabinet.glb",
+        "usdz": "04-by-file-format/usdz/storage_cabinet.usdz",
+        "obj": "04-by-file-format/obj/storage_cabinet.obj",
+        "mtl": "04-by-file-format/obj/storage_cabinet.mtl",
+        "stl": "04-by-file-format/stl/storage_cabinet.stl",
+        "preview": "04-by-file-format/previews/storage_cabinet.png"
+      }
+    },
+    {
+      "id": "podium",
+      "name": "Speaker Podium",
+      "category": "teaching",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 0.65,
+        "depth": 0.472,
+        "height": 1.162
+      },
+      "files": {
+        "glb": "03-assets-by-category/05-boards-storage-decor/podium/podium.glb",
+        "usdz": "03-assets-by-category/05-boards-storage-decor/podium/podium.usdz",
+        "obj": "03-assets-by-category/05-boards-storage-decor/podium/podium.obj",
+        "mtl": "03-assets-by-category/05-boards-storage-decor/podium/podium.mtl",
+        "stl": "03-assets-by-category/05-boards-storage-decor/podium/podium.stl",
+        "preview": "03-assets-by-category/05-boards-storage-decor/podium/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "05-boards-storage-decor",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/podium.glb",
+        "usdz": "04-by-file-format/usdz/podium.usdz",
+        "obj": "04-by-file-format/obj/podium.obj",
+        "mtl": "04-by-file-format/obj/podium.mtl",
+        "stl": "04-by-file-format/stl/podium.stl",
+        "preview": "04-by-file-format/previews/podium.png"
+      }
+    },
+    {
+      "id": "trash_bin",
+      "name": "Trash Bin",
+      "category": "decor",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 0.308,
+        "depth": 0.308,
+        "height": 0.38
+      },
+      "files": {
+        "glb": "03-assets-by-category/05-boards-storage-decor/trash_bin/trash_bin.glb",
+        "usdz": "03-assets-by-category/05-boards-storage-decor/trash_bin/trash_bin.usdz",
+        "obj": "03-assets-by-category/05-boards-storage-decor/trash_bin/trash_bin.obj",
+        "mtl": "03-assets-by-category/05-boards-storage-decor/trash_bin/trash_bin.mtl",
+        "stl": "03-assets-by-category/05-boards-storage-decor/trash_bin/trash_bin.stl",
+        "preview": "03-assets-by-category/05-boards-storage-decor/trash_bin/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "05-boards-storage-decor",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/trash_bin.glb",
+        "usdz": "04-by-file-format/usdz/trash_bin.usdz",
+        "obj": "04-by-file-format/obj/trash_bin.obj",
+        "mtl": "04-by-file-format/obj/trash_bin.mtl",
+        "stl": "04-by-file-format/stl/trash_bin.stl",
+        "preview": "04-by-file-format/previews/trash_bin.png"
+      }
+    },
+    {
+      "id": "cambodia_double_desk",
+      "name": "Cambodia Hardwood Double Desk & Bench",
+      "category": "tables",
+      "region": "cambodia",
+      "seats": 2,
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.2,
+        "depth": 0.831,
+        "height": 0.758
+      },
+      "files": {
+        "glb": "03-assets-by-category/01-tables-cambodia/cambodia_double_desk/cambodia_double_desk.glb",
+        "usdz": "03-assets-by-category/01-tables-cambodia/cambodia_double_desk/cambodia_double_desk.usdz",
+        "obj": "03-assets-by-category/01-tables-cambodia/cambodia_double_desk/cambodia_double_desk.obj",
+        "mtl": "03-assets-by-category/01-tables-cambodia/cambodia_double_desk/cambodia_double_desk.mtl",
+        "stl": "03-assets-by-category/01-tables-cambodia/cambodia_double_desk/cambodia_double_desk.stl",
+        "preview": "03-assets-by-category/01-tables-cambodia/cambodia_double_desk/preview.png"
+      },
+      "nameKm": "តុសិស្ស២នាក់ឈើ",
+      "pack": "classroom",
+      "categoryFolder": "01-tables-cambodia",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/cambodia_double_desk.glb",
+        "usdz": "04-by-file-format/usdz/cambodia_double_desk.usdz",
+        "obj": "04-by-file-format/obj/cambodia_double_desk.obj",
+        "mtl": "04-by-file-format/obj/cambodia_double_desk.mtl",
+        "stl": "04-by-file-format/stl/cambodia_double_desk.stl",
+        "preview": "04-by-file-format/previews/cambodia_double_desk.png"
+      }
+    },
+    {
+      "id": "cambodia_steel_double_desk",
+      "name": "Cambodia MoEYS Steel Double Desk",
+      "category": "tables",
+      "region": "cambodia",
+      "seats": 2,
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.2,
+        "depth": 0.5,
+        "height": 0.75
+      },
+      "files": {
+        "glb": "03-assets-by-category/01-tables-cambodia/cambodia_steel_double_desk/cambodia_steel_double_desk.glb",
+        "usdz": "03-assets-by-category/01-tables-cambodia/cambodia_steel_double_desk/cambodia_steel_double_desk.usdz",
+        "obj": "03-assets-by-category/01-tables-cambodia/cambodia_steel_double_desk/cambodia_steel_double_desk.obj",
+        "mtl": "03-assets-by-category/01-tables-cambodia/cambodia_steel_double_desk/cambodia_steel_double_desk.mtl",
+        "stl": "03-assets-by-category/01-tables-cambodia/cambodia_steel_double_desk/cambodia_steel_double_desk.stl",
+        "preview": "03-assets-by-category/01-tables-cambodia/cambodia_steel_double_desk/preview.png"
+      },
+      "nameKm": "តុសិស្សដែក២នាក់",
+      "pack": "classroom",
+      "categoryFolder": "01-tables-cambodia",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/cambodia_steel_double_desk.glb",
+        "usdz": "04-by-file-format/usdz/cambodia_steel_double_desk.usdz",
+        "obj": "04-by-file-format/obj/cambodia_steel_double_desk.obj",
+        "mtl": "04-by-file-format/obj/cambodia_steel_double_desk.mtl",
+        "stl": "04-by-file-format/stl/cambodia_steel_double_desk.stl",
+        "preview": "04-by-file-format/previews/cambodia_steel_double_desk.png"
+      }
+    },
+    {
+      "id": "cambodia_lecture_bench",
+      "name": "Cambodia University Lecture Bench",
+      "category": "tables",
+      "region": "cambodia",
+      "seats": 4,
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 2.0,
+        "depth": 0.52,
+        "height": 0.76
+      },
+      "files": {
+        "glb": "03-assets-by-category/01-tables-cambodia/cambodia_lecture_bench/cambodia_lecture_bench.glb",
+        "usdz": "03-assets-by-category/01-tables-cambodia/cambodia_lecture_bench/cambodia_lecture_bench.usdz",
+        "obj": "03-assets-by-category/01-tables-cambodia/cambodia_lecture_bench/cambodia_lecture_bench.obj",
+        "mtl": "03-assets-by-category/01-tables-cambodia/cambodia_lecture_bench/cambodia_lecture_bench.mtl",
+        "stl": "03-assets-by-category/01-tables-cambodia/cambodia_lecture_bench/cambodia_lecture_bench.stl",
+        "preview": "03-assets-by-category/01-tables-cambodia/cambodia_lecture_bench/preview.png"
+      },
+      "nameKm": "តុសាលប្រជុំ/សាកលវិទ្យាល័យ",
+      "pack": "classroom",
+      "categoryFolder": "01-tables-cambodia",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/cambodia_lecture_bench.glb",
+        "usdz": "04-by-file-format/usdz/cambodia_lecture_bench.usdz",
+        "obj": "04-by-file-format/obj/cambodia_lecture_bench.obj",
+        "mtl": "04-by-file-format/obj/cambodia_lecture_bench.mtl",
+        "stl": "04-by-file-format/stl/cambodia_lecture_bench.stl",
+        "preview": "04-by-file-format/previews/cambodia_lecture_bench.png"
+      }
+    },
+    {
+      "id": "cambodia_teacher_desk",
+      "name": "Cambodia Hardwood Teacher Desk",
+      "category": "tables",
+      "region": "cambodia",
+      "seats": 1,
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.4,
+        "depth": 0.7,
+        "height": 0.76
+      },
+      "files": {
+        "glb": "03-assets-by-category/01-tables-cambodia/cambodia_teacher_desk/cambodia_teacher_desk.glb",
+        "usdz": "03-assets-by-category/01-tables-cambodia/cambodia_teacher_desk/cambodia_teacher_desk.usdz",
+        "obj": "03-assets-by-category/01-tables-cambodia/cambodia_teacher_desk/cambodia_teacher_desk.obj",
+        "mtl": "03-assets-by-category/01-tables-cambodia/cambodia_teacher_desk/cambodia_teacher_desk.mtl",
+        "stl": "03-assets-by-category/01-tables-cambodia/cambodia_teacher_desk/cambodia_teacher_desk.stl",
+        "preview": "03-assets-by-category/01-tables-cambodia/cambodia_teacher_desk/preview.png"
+      },
+      "nameKm": "តុគ្រូឈើប្រណិត",
+      "pack": "classroom",
+      "categoryFolder": "01-tables-cambodia",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/cambodia_teacher_desk.glb",
+        "usdz": "04-by-file-format/usdz/cambodia_teacher_desk.usdz",
+        "obj": "04-by-file-format/obj/cambodia_teacher_desk.obj",
+        "mtl": "04-by-file-format/obj/cambodia_teacher_desk.mtl",
+        "stl": "04-by-file-format/stl/cambodia_teacher_desk.stl",
+        "preview": "04-by-file-format/previews/cambodia_teacher_desk.png"
+      }
+    },
+    {
+      "id": "cambodia_tablet_arm_chair",
+      "name": "Cambodia Tablet-Arm Lecture Chair",
+      "category": "tables",
+      "region": "cambodia",
+      "seats": 1,
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 0.635,
+        "depth": 0.657,
+        "height": 0.801
+      },
+      "files": {
+        "glb": "03-assets-by-category/01-tables-cambodia/cambodia_tablet_arm_chair/cambodia_tablet_arm_chair.glb",
+        "usdz": "03-assets-by-category/01-tables-cambodia/cambodia_tablet_arm_chair/cambodia_tablet_arm_chair.usdz",
+        "obj": "03-assets-by-category/01-tables-cambodia/cambodia_tablet_arm_chair/cambodia_tablet_arm_chair.obj",
+        "mtl": "03-assets-by-category/01-tables-cambodia/cambodia_tablet_arm_chair/cambodia_tablet_arm_chair.mtl",
+        "stl": "03-assets-by-category/01-tables-cambodia/cambodia_tablet_arm_chair/cambodia_tablet_arm_chair.stl",
+        "preview": "03-assets-by-category/01-tables-cambodia/cambodia_tablet_arm_chair/preview.png"
+      },
+      "nameKm": "កៅអីមានតុសរសេរ",
+      "pack": "classroom",
+      "categoryFolder": "01-tables-cambodia",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/cambodia_tablet_arm_chair.glb",
+        "usdz": "04-by-file-format/usdz/cambodia_tablet_arm_chair.usdz",
+        "obj": "04-by-file-format/obj/cambodia_tablet_arm_chair.obj",
+        "mtl": "04-by-file-format/obj/cambodia_tablet_arm_chair.mtl",
+        "stl": "04-by-file-format/stl/cambodia_tablet_arm_chair.stl",
+        "preview": "04-by-file-format/previews/cambodia_tablet_arm_chair.png"
+      }
+    },
+    {
+      "id": "cambodia_folding_table",
+      "name": "Cambodia Folding Study Table",
+      "category": "tables",
+      "region": "cambodia",
+      "seats": 2,
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.22,
+        "depth": 0.61,
+        "height": 0.74
+      },
+      "files": {
+        "glb": "03-assets-by-category/01-tables-cambodia/cambodia_folding_table/cambodia_folding_table.glb",
+        "usdz": "03-assets-by-category/01-tables-cambodia/cambodia_folding_table/cambodia_folding_table.usdz",
+        "obj": "03-assets-by-category/01-tables-cambodia/cambodia_folding_table/cambodia_folding_table.obj",
+        "mtl": "03-assets-by-category/01-tables-cambodia/cambodia_folding_table/cambodia_folding_table.mtl",
+        "stl": "03-assets-by-category/01-tables-cambodia/cambodia_folding_table/cambodia_folding_table.stl",
+        "preview": "03-assets-by-category/01-tables-cambodia/cambodia_folding_table/preview.png"
+      },
+      "nameKm": "តុបត់សិក្សា",
+      "pack": "classroom",
+      "categoryFolder": "01-tables-cambodia",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/cambodia_folding_table.glb",
+        "usdz": "04-by-file-format/usdz/cambodia_folding_table.usdz",
+        "obj": "04-by-file-format/obj/cambodia_folding_table.obj",
+        "mtl": "04-by-file-format/obj/cambodia_folding_table.mtl",
+        "stl": "04-by-file-format/stl/cambodia_folding_table.stl",
+        "preview": "04-by-file-format/previews/cambodia_folding_table.png"
+      }
+    },
+    {
+      "id": "single_student_desk",
+      "name": "Single Student / Exam Desk",
+      "category": "tables",
+      "region": "international",
+      "seats": 1,
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 0.7,
+        "depth": 0.5,
+        "height": 0.75
+      },
+      "files": {
+        "glb": "03-assets-by-category/02-tables-modern-and-labs/single_student_desk/single_student_desk.glb",
+        "usdz": "03-assets-by-category/02-tables-modern-and-labs/single_student_desk/single_student_desk.usdz",
+        "obj": "03-assets-by-category/02-tables-modern-and-labs/single_student_desk/single_student_desk.obj",
+        "mtl": "03-assets-by-category/02-tables-modern-and-labs/single_student_desk/single_student_desk.mtl",
+        "stl": "03-assets-by-category/02-tables-modern-and-labs/single_student_desk/single_student_desk.stl",
+        "preview": "03-assets-by-category/02-tables-modern-and-labs/single_student_desk/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "02-tables-modern-and-labs",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/single_student_desk.glb",
+        "usdz": "04-by-file-format/usdz/single_student_desk.usdz",
+        "obj": "04-by-file-format/obj/single_student_desk.obj",
+        "mtl": "04-by-file-format/obj/single_student_desk.mtl",
+        "stl": "04-by-file-format/stl/single_student_desk.stl",
+        "preview": "04-by-file-format/previews/single_student_desk.png"
+      }
+    },
+    {
+      "id": "round_group_table",
+      "name": "Round Collaborative Group Table",
+      "category": "tables",
+      "region": "international",
+      "seats": 4,
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.2,
+        "depth": 1.2,
+        "height": 0.74
+      },
+      "files": {
+        "glb": "03-assets-by-category/02-tables-modern-and-labs/round_group_table/round_group_table.glb",
+        "usdz": "03-assets-by-category/02-tables-modern-and-labs/round_group_table/round_group_table.usdz",
+        "obj": "03-assets-by-category/02-tables-modern-and-labs/round_group_table/round_group_table.obj",
+        "mtl": "03-assets-by-category/02-tables-modern-and-labs/round_group_table/round_group_table.mtl",
+        "stl": "03-assets-by-category/02-tables-modern-and-labs/round_group_table/round_group_table.stl",
+        "preview": "03-assets-by-category/02-tables-modern-and-labs/round_group_table/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "02-tables-modern-and-labs",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/round_group_table.glb",
+        "usdz": "04-by-file-format/usdz/round_group_table.usdz",
+        "obj": "04-by-file-format/obj/round_group_table.obj",
+        "mtl": "04-by-file-format/obj/round_group_table.mtl",
+        "stl": "04-by-file-format/stl/round_group_table.stl",
+        "preview": "04-by-file-format/previews/round_group_table.png"
+      }
+    },
+    {
+      "id": "trapezoid_table",
+      "name": "Modular 60° Trapezoid Table",
+      "category": "tables",
+      "region": "international",
+      "seats": 2,
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.297,
+        "depth": 0.562,
+        "height": 0.74
+      },
+      "files": {
+        "glb": "03-assets-by-category/02-tables-modern-and-labs/trapezoid_table/trapezoid_table.glb",
+        "usdz": "03-assets-by-category/02-tables-modern-and-labs/trapezoid_table/trapezoid_table.usdz",
+        "obj": "03-assets-by-category/02-tables-modern-and-labs/trapezoid_table/trapezoid_table.obj",
+        "mtl": "03-assets-by-category/02-tables-modern-and-labs/trapezoid_table/trapezoid_table.mtl",
+        "stl": "03-assets-by-category/02-tables-modern-and-labs/trapezoid_table/trapezoid_table.stl",
+        "preview": "03-assets-by-category/02-tables-modern-and-labs/trapezoid_table/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "02-tables-modern-and-labs",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/trapezoid_table.glb",
+        "usdz": "04-by-file-format/usdz/trapezoid_table.usdz",
+        "obj": "04-by-file-format/obj/trapezoid_table.obj",
+        "mtl": "04-by-file-format/obj/trapezoid_table.mtl",
+        "stl": "04-by-file-format/stl/trapezoid_table.stl",
+        "preview": "04-by-file-format/previews/trapezoid_table.png"
+      }
+    },
+    {
+      "id": "computer_lab_desk",
+      "name": "Computer / IT Lab Desk",
+      "category": "tables",
+      "region": "international",
+      "seats": 1,
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.4,
+        "depth": 0.75,
+        "height": 0.752
+      },
+      "files": {
+        "glb": "03-assets-by-category/02-tables-modern-and-labs/computer_lab_desk/computer_lab_desk.glb",
+        "usdz": "03-assets-by-category/02-tables-modern-and-labs/computer_lab_desk/computer_lab_desk.usdz",
+        "obj": "03-assets-by-category/02-tables-modern-and-labs/computer_lab_desk/computer_lab_desk.obj",
+        "mtl": "03-assets-by-category/02-tables-modern-and-labs/computer_lab_desk/computer_lab_desk.mtl",
+        "stl": "03-assets-by-category/02-tables-modern-and-labs/computer_lab_desk/computer_lab_desk.stl",
+        "preview": "03-assets-by-category/02-tables-modern-and-labs/computer_lab_desk/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "02-tables-modern-and-labs",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/computer_lab_desk.glb",
+        "usdz": "04-by-file-format/usdz/computer_lab_desk.usdz",
+        "obj": "04-by-file-format/obj/computer_lab_desk.obj",
+        "mtl": "04-by-file-format/obj/computer_lab_desk.mtl",
+        "stl": "04-by-file-format/stl/computer_lab_desk.stl",
+        "preview": "04-by-file-format/previews/computer_lab_desk.png"
+      }
+    },
+    {
+      "id": "science_lab_table",
+      "name": "Science Lab Bench (with Sink)",
+      "category": "tables",
+      "region": "international",
+      "seats": 4,
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.6,
+        "depth": 0.8,
+        "height": 1.138
+      },
+      "files": {
+        "glb": "03-assets-by-category/02-tables-modern-and-labs/science_lab_table/science_lab_table.glb",
+        "usdz": "03-assets-by-category/02-tables-modern-and-labs/science_lab_table/science_lab_table.usdz",
+        "obj": "03-assets-by-category/02-tables-modern-and-labs/science_lab_table/science_lab_table.obj",
+        "mtl": "03-assets-by-category/02-tables-modern-and-labs/science_lab_table/science_lab_table.mtl",
+        "stl": "03-assets-by-category/02-tables-modern-and-labs/science_lab_table/science_lab_table.stl",
+        "preview": "03-assets-by-category/02-tables-modern-and-labs/science_lab_table/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "02-tables-modern-and-labs",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/science_lab_table.glb",
+        "usdz": "04-by-file-format/usdz/science_lab_table.usdz",
+        "obj": "04-by-file-format/obj/science_lab_table.obj",
+        "mtl": "04-by-file-format/obj/science_lab_table.mtl",
+        "stl": "04-by-file-format/stl/science_lab_table.stl",
+        "preview": "04-by-file-format/previews/science_lab_table.png"
+      }
+    },
+    {
+      "id": "drafting_art_table",
+      "name": "Drafting / Art Studio Table",
+      "category": "tables",
+      "region": "international",
+      "seats": 1,
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.18,
+        "depth": 0.666,
+        "height": 0.89
+      },
+      "files": {
+        "glb": "03-assets-by-category/02-tables-modern-and-labs/drafting_art_table/drafting_art_table.glb",
+        "usdz": "03-assets-by-category/02-tables-modern-and-labs/drafting_art_table/drafting_art_table.usdz",
+        "obj": "03-assets-by-category/02-tables-modern-and-labs/drafting_art_table/drafting_art_table.obj",
+        "mtl": "03-assets-by-category/02-tables-modern-and-labs/drafting_art_table/drafting_art_table.mtl",
+        "stl": "03-assets-by-category/02-tables-modern-and-labs/drafting_art_table/drafting_art_table.stl",
+        "preview": "03-assets-by-category/02-tables-modern-and-labs/drafting_art_table/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "02-tables-modern-and-labs",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/drafting_art_table.glb",
+        "usdz": "04-by-file-format/usdz/drafting_art_table.usdz",
+        "obj": "04-by-file-format/obj/drafting_art_table.obj",
+        "mtl": "04-by-file-format/obj/drafting_art_table.mtl",
+        "stl": "04-by-file-format/stl/drafting_art_table.stl",
+        "preview": "04-by-file-format/previews/drafting_art_table.png"
+      }
+    },
+    {
+      "id": "cambodia_wooden_chair",
+      "name": "Cambodia Hardwood Classroom Chair",
+      "category": "chairs",
+      "region": "cambodia",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 0.42,
+        "depth": 0.423,
+        "height": 0.802
+      },
+      "files": {
+        "glb": "03-assets-by-category/03-chairs-and-benches/cambodia_wooden_chair/cambodia_wooden_chair.glb",
+        "usdz": "03-assets-by-category/03-chairs-and-benches/cambodia_wooden_chair/cambodia_wooden_chair.usdz",
+        "obj": "03-assets-by-category/03-chairs-and-benches/cambodia_wooden_chair/cambodia_wooden_chair.obj",
+        "mtl": "03-assets-by-category/03-chairs-and-benches/cambodia_wooden_chair/cambodia_wooden_chair.mtl",
+        "stl": "03-assets-by-category/03-chairs-and-benches/cambodia_wooden_chair/cambodia_wooden_chair.stl",
+        "preview": "03-assets-by-category/03-chairs-and-benches/cambodia_wooden_chair/preview.png"
+      },
+      "nameKm": "កៅអីឈើសិស្ស",
+      "seats": 1,
+      "pack": "classroom",
+      "categoryFolder": "03-chairs-and-benches",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/cambodia_wooden_chair.glb",
+        "usdz": "04-by-file-format/usdz/cambodia_wooden_chair.usdz",
+        "obj": "04-by-file-format/obj/cambodia_wooden_chair.obj",
+        "mtl": "04-by-file-format/obj/cambodia_wooden_chair.mtl",
+        "stl": "04-by-file-format/stl/cambodia_wooden_chair.stl",
+        "preview": "04-by-file-format/previews/cambodia_wooden_chair.png"
+      }
+    },
+    {
+      "id": "cambodia_wooden_bench",
+      "name": "Cambodia Hardwood Double Bench",
+      "category": "chairs",
+      "region": "cambodia",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.16,
+        "depth": 0.32,
+        "height": 0.45
+      },
+      "files": {
+        "glb": "03-assets-by-category/03-chairs-and-benches/cambodia_wooden_bench/cambodia_wooden_bench.glb",
+        "usdz": "03-assets-by-category/03-chairs-and-benches/cambodia_wooden_bench/cambodia_wooden_bench.usdz",
+        "obj": "03-assets-by-category/03-chairs-and-benches/cambodia_wooden_bench/cambodia_wooden_bench.obj",
+        "mtl": "03-assets-by-category/03-chairs-and-benches/cambodia_wooden_bench/cambodia_wooden_bench.mtl",
+        "stl": "03-assets-by-category/03-chairs-and-benches/cambodia_wooden_bench/cambodia_wooden_bench.stl",
+        "preview": "03-assets-by-category/03-chairs-and-benches/cambodia_wooden_bench/preview.png"
+      },
+      "nameKm": "បង់អង្គុយឈើ២នាក់",
+      "seats": 2,
+      "pack": "classroom",
+      "categoryFolder": "03-chairs-and-benches",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/cambodia_wooden_bench.glb",
+        "usdz": "04-by-file-format/usdz/cambodia_wooden_bench.usdz",
+        "obj": "04-by-file-format/obj/cambodia_wooden_bench.obj",
+        "mtl": "04-by-file-format/obj/cambodia_wooden_bench.mtl",
+        "stl": "04-by-file-format/stl/cambodia_wooden_bench.stl",
+        "preview": "04-by-file-format/previews/cambodia_wooden_bench.png"
+      }
+    },
+    {
+      "id": "cambodia_plastic_chair",
+      "name": "Cambodia Blue Plastic School Chair",
+      "category": "chairs",
+      "region": "cambodia",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 0.486,
+        "depth": 0.501,
+        "height": 0.811
+      },
+      "files": {
+        "glb": "03-assets-by-category/03-chairs-and-benches/cambodia_plastic_chair/cambodia_plastic_chair.glb",
+        "usdz": "03-assets-by-category/03-chairs-and-benches/cambodia_plastic_chair/cambodia_plastic_chair.usdz",
+        "obj": "03-assets-by-category/03-chairs-and-benches/cambodia_plastic_chair/cambodia_plastic_chair.obj",
+        "mtl": "03-assets-by-category/03-chairs-and-benches/cambodia_plastic_chair/cambodia_plastic_chair.mtl",
+        "stl": "03-assets-by-category/03-chairs-and-benches/cambodia_plastic_chair/cambodia_plastic_chair.stl",
+        "preview": "03-assets-by-category/03-chairs-and-benches/cambodia_plastic_chair/preview.png"
+      },
+      "nameKm": "កៅអីជ័រសាលា",
+      "seats": 1,
+      "pack": "classroom",
+      "categoryFolder": "03-chairs-and-benches",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/cambodia_plastic_chair.glb",
+        "usdz": "04-by-file-format/usdz/cambodia_plastic_chair.usdz",
+        "obj": "04-by-file-format/obj/cambodia_plastic_chair.obj",
+        "mtl": "04-by-file-format/obj/cambodia_plastic_chair.mtl",
+        "stl": "04-by-file-format/stl/cambodia_plastic_chair.stl",
+        "preview": "04-by-file-format/previews/cambodia_plastic_chair.png"
+      }
+    },
+    {
+      "id": "lab_stool",
+      "name": "Science Lab Stool",
+      "category": "chairs",
+      "region": "international",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 0.34,
+        "depth": 0.34,
+        "height": 0.64
+      },
+      "files": {
+        "glb": "03-assets-by-category/03-chairs-and-benches/lab_stool/lab_stool.glb",
+        "usdz": "03-assets-by-category/03-chairs-and-benches/lab_stool/lab_stool.usdz",
+        "obj": "03-assets-by-category/03-chairs-and-benches/lab_stool/lab_stool.obj",
+        "mtl": "03-assets-by-category/03-chairs-and-benches/lab_stool/lab_stool.mtl",
+        "stl": "03-assets-by-category/03-chairs-and-benches/lab_stool/lab_stool.stl",
+        "preview": "03-assets-by-category/03-chairs-and-benches/lab_stool/preview.png"
+      },
+      "seats": 1,
+      "pack": "classroom",
+      "categoryFolder": "03-chairs-and-benches",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/lab_stool.glb",
+        "usdz": "04-by-file-format/usdz/lab_stool.usdz",
+        "obj": "04-by-file-format/obj/lab_stool.obj",
+        "mtl": "04-by-file-format/obj/lab_stool.mtl",
+        "stl": "04-by-file-format/stl/lab_stool.stl",
+        "preview": "04-by-file-format/previews/lab_stool.png"
+      }
+    },
+    {
+      "id": "drafting_stool",
+      "name": "Rolling Drafting Stool",
+      "category": "chairs",
+      "region": "international",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 0.517,
+        "depth": 0.504,
+        "height": 0.908
+      },
+      "files": {
+        "glb": "03-assets-by-category/03-chairs-and-benches/drafting_stool/drafting_stool.glb",
+        "usdz": "03-assets-by-category/03-chairs-and-benches/drafting_stool/drafting_stool.usdz",
+        "obj": "03-assets-by-category/03-chairs-and-benches/drafting_stool/drafting_stool.obj",
+        "mtl": "03-assets-by-category/03-chairs-and-benches/drafting_stool/drafting_stool.mtl",
+        "stl": "03-assets-by-category/03-chairs-and-benches/drafting_stool/drafting_stool.stl",
+        "preview": "03-assets-by-category/03-chairs-and-benches/drafting_stool/preview.png"
+      },
+      "seats": 1,
+      "pack": "classroom",
+      "categoryFolder": "03-chairs-and-benches",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/drafting_stool.glb",
+        "usdz": "04-by-file-format/usdz/drafting_stool.usdz",
+        "obj": "04-by-file-format/obj/drafting_stool.obj",
+        "mtl": "04-by-file-format/obj/drafting_stool.mtl",
+        "stl": "04-by-file-format/stl/drafting_stool.stl",
+        "preview": "04-by-file-format/previews/drafting_stool.png"
+      }
+    },
+    {
+      "id": "folding_chair",
+      "name": "Tubular Folding Chair",
+      "category": "chairs",
+      "region": "international",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 0.451,
+        "depth": 0.447,
+        "height": 0.793
+      },
+      "files": {
+        "glb": "03-assets-by-category/03-chairs-and-benches/folding_chair/folding_chair.glb",
+        "usdz": "03-assets-by-category/03-chairs-and-benches/folding_chair/folding_chair.usdz",
+        "obj": "03-assets-by-category/03-chairs-and-benches/folding_chair/folding_chair.obj",
+        "mtl": "03-assets-by-category/03-chairs-and-benches/folding_chair/folding_chair.mtl",
+        "stl": "03-assets-by-category/03-chairs-and-benches/folding_chair/folding_chair.stl",
+        "preview": "03-assets-by-category/03-chairs-and-benches/folding_chair/preview.png"
+      },
+      "seats": 1,
+      "pack": "classroom",
+      "categoryFolder": "03-chairs-and-benches",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/folding_chair.glb",
+        "usdz": "04-by-file-format/usdz/folding_chair.usdz",
+        "obj": "04-by-file-format/obj/folding_chair.obj",
+        "mtl": "04-by-file-format/obj/folding_chair.mtl",
+        "stl": "04-by-file-format/stl/folding_chair.stl",
+        "preview": "04-by-file-format/previews/folding_chair.png"
+      }
+    },
+    {
+      "id": "stackable_modern_chair",
+      "name": "Modern Stackable Chair",
+      "category": "chairs",
+      "region": "international",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 0.484,
+        "depth": 0.497,
+        "height": 0.818
+      },
+      "files": {
+        "glb": "03-assets-by-category/03-chairs-and-benches/stackable_modern_chair/stackable_modern_chair.glb",
+        "usdz": "03-assets-by-category/03-chairs-and-benches/stackable_modern_chair/stackable_modern_chair.usdz",
+        "obj": "03-assets-by-category/03-chairs-and-benches/stackable_modern_chair/stackable_modern_chair.obj",
+        "mtl": "03-assets-by-category/03-chairs-and-benches/stackable_modern_chair/stackable_modern_chair.mtl",
+        "stl": "03-assets-by-category/03-chairs-and-benches/stackable_modern_chair/stackable_modern_chair.stl",
+        "preview": "03-assets-by-category/03-chairs-and-benches/stackable_modern_chair/preview.png"
+      },
+      "seats": 1,
+      "pack": "classroom",
+      "categoryFolder": "03-chairs-and-benches",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/stackable_modern_chair.glb",
+        "usdz": "04-by-file-format/usdz/stackable_modern_chair.usdz",
+        "obj": "04-by-file-format/obj/stackable_modern_chair.obj",
+        "mtl": "04-by-file-format/obj/stackable_modern_chair.mtl",
+        "stl": "04-by-file-format/stl/stackable_modern_chair.stl",
+        "preview": "04-by-file-format/previews/stackable_modern_chair.png"
+      }
+    },
+    {
+      "id": "reading_armchair",
+      "name": "Library Reading Armchair",
+      "category": "chairs",
+      "region": "international",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 0.682,
+        "depth": 0.626,
+        "height": 0.799
+      },
+      "files": {
+        "glb": "03-assets-by-category/03-chairs-and-benches/reading_armchair/reading_armchair.glb",
+        "usdz": "03-assets-by-category/03-chairs-and-benches/reading_armchair/reading_armchair.usdz",
+        "obj": "03-assets-by-category/03-chairs-and-benches/reading_armchair/reading_armchair.obj",
+        "mtl": "03-assets-by-category/03-chairs-and-benches/reading_armchair/reading_armchair.mtl",
+        "stl": "03-assets-by-category/03-chairs-and-benches/reading_armchair/reading_armchair.stl",
+        "preview": "03-assets-by-category/03-chairs-and-benches/reading_armchair/preview.png"
+      },
+      "seats": 1,
+      "pack": "classroom",
+      "categoryFolder": "03-chairs-and-benches",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/reading_armchair.glb",
+        "usdz": "04-by-file-format/usdz/reading_armchair.usdz",
+        "obj": "04-by-file-format/obj/reading_armchair.obj",
+        "mtl": "04-by-file-format/obj/reading_armchair.mtl",
+        "stl": "04-by-file-format/stl/reading_armchair.stl",
+        "preview": "04-by-file-format/previews/reading_armchair.png"
+      }
+    },
+    {
+      "id": "tile_khmer_pattern",
+      "name": "Khmer Heritage Pattern Tile",
+      "category": "tiles",
+      "region": "cambodia",
+      "placement": "floor_tile",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.0,
+        "depth": 1.0,
+        "height": 0.016
+      },
+      "files": {
+        "glb": "03-assets-by-category/04-tiles-doors-windows-walls/tile_khmer_pattern/tile_khmer_pattern.glb",
+        "usdz": "03-assets-by-category/04-tiles-doors-windows-walls/tile_khmer_pattern/tile_khmer_pattern.usdz",
+        "obj": "03-assets-by-category/04-tiles-doors-windows-walls/tile_khmer_pattern/tile_khmer_pattern.obj",
+        "mtl": "03-assets-by-category/04-tiles-doors-windows-walls/tile_khmer_pattern/tile_khmer_pattern.mtl",
+        "stl": "03-assets-by-category/04-tiles-doors-windows-walls/tile_khmer_pattern/tile_khmer_pattern.stl",
+        "preview": "03-assets-by-category/04-tiles-doors-windows-walls/tile_khmer_pattern/preview.png"
+      },
+      "nameKm": "ការ៉ូផ្កាខ្មែរ",
+      "pack": "classroom",
+      "categoryFolder": "04-tiles-doors-windows-walls",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/tile_khmer_pattern.glb",
+        "usdz": "04-by-file-format/usdz/tile_khmer_pattern.usdz",
+        "obj": "04-by-file-format/obj/tile_khmer_pattern.obj",
+        "mtl": "04-by-file-format/obj/tile_khmer_pattern.mtl",
+        "stl": "04-by-file-format/stl/tile_khmer_pattern.stl",
+        "preview": "04-by-file-format/previews/tile_khmer_pattern.png"
+      }
+    },
+    {
+      "id": "tile_ceramic_kh",
+      "name": "Cambodia Cream Ceramic Tile",
+      "category": "tiles",
+      "region": "cambodia",
+      "placement": "floor_tile",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.0,
+        "depth": 1.0,
+        "height": 0.016
+      },
+      "files": {
+        "glb": "03-assets-by-category/04-tiles-doors-windows-walls/tile_ceramic_kh/tile_ceramic_kh.glb",
+        "usdz": "03-assets-by-category/04-tiles-doors-windows-walls/tile_ceramic_kh/tile_ceramic_kh.usdz",
+        "obj": "03-assets-by-category/04-tiles-doors-windows-walls/tile_ceramic_kh/tile_ceramic_kh.obj",
+        "mtl": "03-assets-by-category/04-tiles-doors-windows-walls/tile_ceramic_kh/tile_ceramic_kh.mtl",
+        "stl": "03-assets-by-category/04-tiles-doors-windows-walls/tile_ceramic_kh/tile_ceramic_kh.stl",
+        "preview": "03-assets-by-category/04-tiles-doors-windows-walls/tile_ceramic_kh/preview.png"
+      },
+      "nameKm": "ការ៉ូសេរ៉ាមិចសាលា",
+      "pack": "classroom",
+      "categoryFolder": "04-tiles-doors-windows-walls",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/tile_ceramic_kh.glb",
+        "usdz": "04-by-file-format/usdz/tile_ceramic_kh.usdz",
+        "obj": "04-by-file-format/obj/tile_ceramic_kh.obj",
+        "mtl": "04-by-file-format/obj/tile_ceramic_kh.mtl",
+        "stl": "04-by-file-format/stl/tile_ceramic_kh.stl",
+        "preview": "04-by-file-format/previews/tile_ceramic_kh.png"
+      }
+    },
+    {
+      "id": "tile_terrazzo",
+      "name": "School Terrazzo Tile",
+      "category": "tiles",
+      "region": "international",
+      "placement": "floor_tile",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.0,
+        "depth": 1.0,
+        "height": 0.016
+      },
+      "files": {
+        "glb": "03-assets-by-category/04-tiles-doors-windows-walls/tile_terrazzo/tile_terrazzo.glb",
+        "usdz": "03-assets-by-category/04-tiles-doors-windows-walls/tile_terrazzo/tile_terrazzo.usdz",
+        "obj": "03-assets-by-category/04-tiles-doors-windows-walls/tile_terrazzo/tile_terrazzo.obj",
+        "mtl": "03-assets-by-category/04-tiles-doors-windows-walls/tile_terrazzo/tile_terrazzo.mtl",
+        "stl": "03-assets-by-category/04-tiles-doors-windows-walls/tile_terrazzo/tile_terrazzo.stl",
+        "preview": "03-assets-by-category/04-tiles-doors-windows-walls/tile_terrazzo/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "04-tiles-doors-windows-walls",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/tile_terrazzo.glb",
+        "usdz": "04-by-file-format/usdz/tile_terrazzo.usdz",
+        "obj": "04-by-file-format/obj/tile_terrazzo.obj",
+        "mtl": "04-by-file-format/obj/tile_terrazzo.mtl",
+        "stl": "04-by-file-format/stl/tile_terrazzo.stl",
+        "preview": "04-by-file-format/previews/tile_terrazzo.png"
+      }
+    },
+    {
+      "id": "tile_wood_plank",
+      "name": "Oak Wood Plank Floor Tile",
+      "category": "tiles",
+      "region": "international",
+      "placement": "floor_tile",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.0,
+        "depth": 1.0,
+        "height": 0.016
+      },
+      "files": {
+        "glb": "03-assets-by-category/04-tiles-doors-windows-walls/tile_wood_plank/tile_wood_plank.glb",
+        "usdz": "03-assets-by-category/04-tiles-doors-windows-walls/tile_wood_plank/tile_wood_plank.usdz",
+        "obj": "03-assets-by-category/04-tiles-doors-windows-walls/tile_wood_plank/tile_wood_plank.obj",
+        "mtl": "03-assets-by-category/04-tiles-doors-windows-walls/tile_wood_plank/tile_wood_plank.mtl",
+        "stl": "03-assets-by-category/04-tiles-doors-windows-walls/tile_wood_plank/tile_wood_plank.stl",
+        "preview": "03-assets-by-category/04-tiles-doors-windows-walls/tile_wood_plank/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "04-tiles-doors-windows-walls",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/tile_wood_plank.glb",
+        "usdz": "04-by-file-format/usdz/tile_wood_plank.usdz",
+        "obj": "04-by-file-format/obj/tile_wood_plank.obj",
+        "mtl": "04-by-file-format/obj/tile_wood_plank.mtl",
+        "stl": "04-by-file-format/stl/tile_wood_plank.stl",
+        "preview": "04-by-file-format/previews/tile_wood_plank.png"
+      }
+    },
+    {
+      "id": "tile_lab_slate",
+      "name": "Lab Slate Anti-Slip Tile",
+      "category": "tiles",
+      "region": "international",
+      "placement": "floor_tile",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.0,
+        "depth": 1.0,
+        "height": 0.016
+      },
+      "files": {
+        "glb": "03-assets-by-category/04-tiles-doors-windows-walls/tile_lab_slate/tile_lab_slate.glb",
+        "usdz": "03-assets-by-category/04-tiles-doors-windows-walls/tile_lab_slate/tile_lab_slate.usdz",
+        "obj": "03-assets-by-category/04-tiles-doors-windows-walls/tile_lab_slate/tile_lab_slate.obj",
+        "mtl": "03-assets-by-category/04-tiles-doors-windows-walls/tile_lab_slate/tile_lab_slate.mtl",
+        "stl": "03-assets-by-category/04-tiles-doors-windows-walls/tile_lab_slate/tile_lab_slate.stl",
+        "preview": "03-assets-by-category/04-tiles-doors-windows-walls/tile_lab_slate/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "04-tiles-doors-windows-walls",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/tile_lab_slate.glb",
+        "usdz": "04-by-file-format/usdz/tile_lab_slate.usdz",
+        "obj": "04-by-file-format/obj/tile_lab_slate.obj",
+        "mtl": "04-by-file-format/obj/tile_lab_slate.mtl",
+        "stl": "04-by-file-format/stl/tile_lab_slate.stl",
+        "preview": "04-by-file-format/previews/tile_lab_slate.png"
+      }
+    },
+    {
+      "id": "door_cambodia_double",
+      "name": "Cambodia Double Hardwood School Door",
+      "category": "doors",
+      "region": "cambodia",
+      "placement": "wall",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.6,
+        "depth": 0.18,
+        "height": 2.5
+      },
+      "files": {
+        "glb": "03-assets-by-category/04-tiles-doors-windows-walls/door_cambodia_double/door_cambodia_double.glb",
+        "usdz": "03-assets-by-category/04-tiles-doors-windows-walls/door_cambodia_double/door_cambodia_double.usdz",
+        "obj": "03-assets-by-category/04-tiles-doors-windows-walls/door_cambodia_double/door_cambodia_double.obj",
+        "mtl": "03-assets-by-category/04-tiles-doors-windows-walls/door_cambodia_double/door_cambodia_double.mtl",
+        "stl": "03-assets-by-category/04-tiles-doors-windows-walls/door_cambodia_double/door_cambodia_double.stl",
+        "preview": "03-assets-by-category/04-tiles-doors-windows-walls/door_cambodia_double/preview.png"
+      },
+      "nameKm": "ទ្វារឈើសាលាពីរស្លឹក",
+      "centeredInWall": true,
+      "pack": "classroom",
+      "categoryFolder": "04-tiles-doors-windows-walls",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/door_cambodia_double.glb",
+        "usdz": "04-by-file-format/usdz/door_cambodia_double.usdz",
+        "obj": "04-by-file-format/obj/door_cambodia_double.obj",
+        "mtl": "04-by-file-format/obj/door_cambodia_double.mtl",
+        "stl": "04-by-file-format/stl/door_cambodia_double.stl",
+        "preview": "04-by-file-format/previews/door_cambodia_double.png"
+      }
+    },
+    {
+      "id": "door_classroom_single",
+      "name": "Modern Classroom Single Door",
+      "category": "doors",
+      "region": "international",
+      "placement": "wall",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.0,
+        "depth": 0.18,
+        "height": 2.2
+      },
+      "files": {
+        "glb": "03-assets-by-category/04-tiles-doors-windows-walls/door_classroom_single/door_classroom_single.glb",
+        "usdz": "03-assets-by-category/04-tiles-doors-windows-walls/door_classroom_single/door_classroom_single.usdz",
+        "obj": "03-assets-by-category/04-tiles-doors-windows-walls/door_classroom_single/door_classroom_single.obj",
+        "mtl": "03-assets-by-category/04-tiles-doors-windows-walls/door_classroom_single/door_classroom_single.mtl",
+        "stl": "03-assets-by-category/04-tiles-doors-windows-walls/door_classroom_single/door_classroom_single.stl",
+        "preview": "03-assets-by-category/04-tiles-doors-windows-walls/door_classroom_single/preview.png"
+      },
+      "centeredInWall": true,
+      "pack": "classroom",
+      "categoryFolder": "04-tiles-doors-windows-walls",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/door_classroom_single.glb",
+        "usdz": "04-by-file-format/usdz/door_classroom_single.usdz",
+        "obj": "04-by-file-format/obj/door_classroom_single.obj",
+        "mtl": "04-by-file-format/obj/door_classroom_single.mtl",
+        "stl": "04-by-file-format/stl/door_classroom_single.stl",
+        "preview": "04-by-file-format/previews/door_classroom_single.png"
+      }
+    },
+    {
+      "id": "door_sliding_glass",
+      "name": "Aluminum Sliding Glass Door",
+      "category": "doors",
+      "region": "international",
+      "placement": "wall",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 1.8,
+        "depth": 0.18,
+        "height": 2.25
+      },
+      "files": {
+        "glb": "03-assets-by-category/04-tiles-doors-windows-walls/door_sliding_glass/door_sliding_glass.glb",
+        "usdz": "03-assets-by-category/04-tiles-doors-windows-walls/door_sliding_glass/door_sliding_glass.usdz",
+        "obj": "03-assets-by-category/04-tiles-doors-windows-walls/door_sliding_glass/door_sliding_glass.obj",
+        "mtl": "03-assets-by-category/04-tiles-doors-windows-walls/door_sliding_glass/door_sliding_glass.mtl",
+        "stl": "03-assets-by-category/04-tiles-doors-windows-walls/door_sliding_glass/door_sliding_glass.stl",
+        "preview": "03-assets-by-category/04-tiles-doors-windows-walls/door_sliding_glass/preview.png"
+      },
+      "centeredInWall": true,
+      "pack": "classroom",
+      "categoryFolder": "04-tiles-doors-windows-walls",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/door_sliding_glass.glb",
+        "usdz": "04-by-file-format/usdz/door_sliding_glass.usdz",
+        "obj": "04-by-file-format/obj/door_sliding_glass.obj",
+        "mtl": "04-by-file-format/obj/door_sliding_glass.mtl",
+        "stl": "04-by-file-format/stl/door_sliding_glass.stl",
+        "preview": "04-by-file-format/previews/door_sliding_glass.png"
+      }
+    },
+    {
+      "id": "window_cambodia_louver",
+      "name": "Cambodia Louvered Wooden Window",
+      "category": "windows",
+      "region": "cambodia",
+      "placement": "wall",
+      "defaultMountHeightM": 0.9,
+      "dimensionsM": {
+        "width": 1.4,
+        "depth": 0.23,
+        "height": 1.35
+      },
+      "files": {
+        "glb": "03-assets-by-category/04-tiles-doors-windows-walls/window_cambodia_louver/window_cambodia_louver.glb",
+        "usdz": "03-assets-by-category/04-tiles-doors-windows-walls/window_cambodia_louver/window_cambodia_louver.usdz",
+        "obj": "03-assets-by-category/04-tiles-doors-windows-walls/window_cambodia_louver/window_cambodia_louver.obj",
+        "mtl": "03-assets-by-category/04-tiles-doors-windows-walls/window_cambodia_louver/window_cambodia_louver.mtl",
+        "stl": "03-assets-by-category/04-tiles-doors-windows-walls/window_cambodia_louver/window_cambodia_louver.stl",
+        "preview": "03-assets-by-category/04-tiles-doors-windows-walls/window_cambodia_louver/preview.png"
+      },
+      "nameKm": "បង្អួចឈើសាលាកម្ពុជា",
+      "centeredInWall": true,
+      "pack": "classroom",
+      "categoryFolder": "04-tiles-doors-windows-walls",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/window_cambodia_louver.glb",
+        "usdz": "04-by-file-format/usdz/window_cambodia_louver.usdz",
+        "obj": "04-by-file-format/obj/window_cambodia_louver.obj",
+        "mtl": "04-by-file-format/obj/window_cambodia_louver.mtl",
+        "stl": "04-by-file-format/stl/window_cambodia_louver.stl",
+        "preview": "04-by-file-format/previews/window_cambodia_louver.png"
+      }
+    },
+    {
+      "id": "window_sliding_aluminum",
+      "name": "Aluminum Sliding Glass Window",
+      "category": "windows",
+      "region": "international",
+      "placement": "wall",
+      "defaultMountHeightM": 0.95,
+      "dimensionsM": {
+        "width": 1.6,
+        "depth": 0.21,
+        "height": 1.25
+      },
+      "files": {
+        "glb": "03-assets-by-category/04-tiles-doors-windows-walls/window_sliding_aluminum/window_sliding_aluminum.glb",
+        "usdz": "03-assets-by-category/04-tiles-doors-windows-walls/window_sliding_aluminum/window_sliding_aluminum.usdz",
+        "obj": "03-assets-by-category/04-tiles-doors-windows-walls/window_sliding_aluminum/window_sliding_aluminum.obj",
+        "mtl": "03-assets-by-category/04-tiles-doors-windows-walls/window_sliding_aluminum/window_sliding_aluminum.mtl",
+        "stl": "03-assets-by-category/04-tiles-doors-windows-walls/window_sliding_aluminum/window_sliding_aluminum.stl",
+        "preview": "03-assets-by-category/04-tiles-doors-windows-walls/window_sliding_aluminum/preview.png"
+      },
+      "centeredInWall": true,
+      "pack": "classroom",
+      "categoryFolder": "04-tiles-doors-windows-walls",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/window_sliding_aluminum.glb",
+        "usdz": "04-by-file-format/usdz/window_sliding_aluminum.usdz",
+        "obj": "04-by-file-format/obj/window_sliding_aluminum.obj",
+        "mtl": "04-by-file-format/obj/window_sliding_aluminum.mtl",
+        "stl": "04-by-file-format/stl/window_sliding_aluminum.stl",
+        "preview": "04-by-file-format/previews/window_sliding_aluminum.png"
+      }
+    },
+    {
+      "id": "window_clerestory",
+      "name": "Clerestory Transom Window",
+      "category": "windows",
+      "region": "international",
+      "placement": "wall",
+      "defaultMountHeightM": 2.35,
+      "dimensionsM": {
+        "width": 1.6,
+        "depth": 0.18,
+        "height": 0.48
+      },
+      "files": {
+        "glb": "03-assets-by-category/04-tiles-doors-windows-walls/window_clerestory/window_clerestory.glb",
+        "usdz": "03-assets-by-category/04-tiles-doors-windows-walls/window_clerestory/window_clerestory.usdz",
+        "obj": "03-assets-by-category/04-tiles-doors-windows-walls/window_clerestory/window_clerestory.obj",
+        "mtl": "03-assets-by-category/04-tiles-doors-windows-walls/window_clerestory/window_clerestory.mtl",
+        "stl": "03-assets-by-category/04-tiles-doors-windows-walls/window_clerestory/window_clerestory.stl",
+        "preview": "03-assets-by-category/04-tiles-doors-windows-walls/window_clerestory/preview.png"
+      },
+      "centeredInWall": true,
+      "pack": "classroom",
+      "categoryFolder": "04-tiles-doors-windows-walls",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/window_clerestory.glb",
+        "usdz": "04-by-file-format/usdz/window_clerestory.usdz",
+        "obj": "04-by-file-format/obj/window_clerestory.obj",
+        "mtl": "04-by-file-format/obj/window_clerestory.mtl",
+        "stl": "04-by-file-format/stl/window_clerestory.stl",
+        "preview": "04-by-file-format/previews/window_clerestory.png"
+      }
+    },
+    {
+      "id": "wall_segment_plain",
+      "name": "Classroom Wall Segment (2m)",
+      "category": "walls",
+      "region": "international",
+      "placement": "wall",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 2.0,
+        "depth": 0.176,
+        "height": 3.0
+      },
+      "files": {
+        "glb": "03-assets-by-category/04-tiles-doors-windows-walls/wall_segment_plain/wall_segment_plain.glb",
+        "usdz": "03-assets-by-category/04-tiles-doors-windows-walls/wall_segment_plain/wall_segment_plain.usdz",
+        "obj": "03-assets-by-category/04-tiles-doors-windows-walls/wall_segment_plain/wall_segment_plain.obj",
+        "mtl": "03-assets-by-category/04-tiles-doors-windows-walls/wall_segment_plain/wall_segment_plain.mtl",
+        "stl": "03-assets-by-category/04-tiles-doors-windows-walls/wall_segment_plain/wall_segment_plain.stl",
+        "preview": "03-assets-by-category/04-tiles-doors-windows-walls/wall_segment_plain/preview.png"
+      },
+      "centeredInWall": true,
+      "pack": "classroom",
+      "categoryFolder": "04-tiles-doors-windows-walls",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/wall_segment_plain.glb",
+        "usdz": "04-by-file-format/usdz/wall_segment_plain.usdz",
+        "obj": "04-by-file-format/obj/wall_segment_plain.obj",
+        "mtl": "04-by-file-format/obj/wall_segment_plain.mtl",
+        "stl": "04-by-file-format/stl/wall_segment_plain.stl",
+        "preview": "04-by-file-format/previews/wall_segment_plain.png"
+      }
+    },
+    {
+      "id": "ceiling_fan",
+      "name": "Tropical Ceiling Fan (3-Blade)",
+      "category": "equipment",
+      "region": "cambodia",
+      "placement": "ceiling",
+      "defaultMountHeightM": 3.0,
+      "dimensionsM": {
+        "width": 1.069,
+        "depth": 1.234,
+        "height": 0.42
+      },
+      "files": {
+        "glb": "03-assets-by-category/06-equipment-and-props/ceiling_fan/ceiling_fan.glb",
+        "usdz": "03-assets-by-category/06-equipment-and-props/ceiling_fan/ceiling_fan.usdz",
+        "obj": "03-assets-by-category/06-equipment-and-props/ceiling_fan/ceiling_fan.obj",
+        "mtl": "03-assets-by-category/06-equipment-and-props/ceiling_fan/ceiling_fan.mtl",
+        "stl": "03-assets-by-category/06-equipment-and-props/ceiling_fan/ceiling_fan.stl",
+        "preview": "03-assets-by-category/06-equipment-and-props/ceiling_fan/preview.png"
+      },
+      "nameKm": "កង្ហារពិដាន",
+      "pack": "classroom",
+      "categoryFolder": "06-equipment-and-props",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/ceiling_fan.glb",
+        "usdz": "04-by-file-format/usdz/ceiling_fan.usdz",
+        "obj": "04-by-file-format/obj/ceiling_fan.obj",
+        "mtl": "04-by-file-format/obj/ceiling_fan.mtl",
+        "stl": "04-by-file-format/stl/ceiling_fan.stl",
+        "preview": "04-by-file-format/previews/ceiling_fan.png"
+      }
+    },
+    {
+      "id": "wall_fan",
+      "name": "Oscillating Wall Fan",
+      "category": "equipment",
+      "region": "cambodia",
+      "placement": "wall",
+      "defaultMountHeightM": 2.05,
+      "dimensionsM": {
+        "width": 0.449,
+        "depth": 0.359,
+        "height": 0.544
+      },
+      "files": {
+        "glb": "03-assets-by-category/06-equipment-and-props/wall_fan/wall_fan.glb",
+        "usdz": "03-assets-by-category/06-equipment-and-props/wall_fan/wall_fan.usdz",
+        "obj": "03-assets-by-category/06-equipment-and-props/wall_fan/wall_fan.obj",
+        "mtl": "03-assets-by-category/06-equipment-and-props/wall_fan/wall_fan.mtl",
+        "stl": "03-assets-by-category/06-equipment-and-props/wall_fan/wall_fan.stl",
+        "preview": "03-assets-by-category/06-equipment-and-props/wall_fan/preview.png"
+      },
+      "nameKm": "កង្ហារជញ្ជាំង",
+      "pack": "classroom",
+      "categoryFolder": "06-equipment-and-props",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/wall_fan.glb",
+        "usdz": "04-by-file-format/usdz/wall_fan.usdz",
+        "obj": "04-by-file-format/obj/wall_fan.obj",
+        "mtl": "04-by-file-format/obj/wall_fan.mtl",
+        "stl": "04-by-file-format/stl/wall_fan.stl",
+        "preview": "04-by-file-format/previews/wall_fan.png"
+      }
+    },
+    {
+      "id": "ac_split_unit",
+      "name": "Split Air Conditioner (Indoor Unit)",
+      "category": "equipment",
+      "region": "international",
+      "placement": "wall",
+      "defaultMountHeightM": 2.5,
+      "dimensionsM": {
+        "width": 0.96,
+        "depth": 0.244,
+        "height": 0.301
+      },
+      "files": {
+        "glb": "03-assets-by-category/06-equipment-and-props/ac_split_unit/ac_split_unit.glb",
+        "usdz": "03-assets-by-category/06-equipment-and-props/ac_split_unit/ac_split_unit.usdz",
+        "obj": "03-assets-by-category/06-equipment-and-props/ac_split_unit/ac_split_unit.obj",
+        "mtl": "03-assets-by-category/06-equipment-and-props/ac_split_unit/ac_split_unit.mtl",
+        "stl": "03-assets-by-category/06-equipment-and-props/ac_split_unit/ac_split_unit.stl",
+        "preview": "03-assets-by-category/06-equipment-and-props/ac_split_unit/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "06-equipment-and-props",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/ac_split_unit.glb",
+        "usdz": "04-by-file-format/usdz/ac_split_unit.usdz",
+        "obj": "04-by-file-format/obj/ac_split_unit.obj",
+        "mtl": "04-by-file-format/obj/ac_split_unit.mtl",
+        "stl": "04-by-file-format/stl/ac_split_unit.stl",
+        "preview": "04-by-file-format/previews/ac_split_unit.png"
+      }
+    },
+    {
+      "id": "ceiling_projector",
+      "name": "Ceiling Classroom Projector",
+      "category": "equipment",
+      "region": "international",
+      "placement": "ceiling",
+      "defaultMountHeightM": 3.0,
+      "dimensionsM": {
+        "width": 0.346,
+        "depth": 0.3,
+        "height": 0.46
+      },
+      "files": {
+        "glb": "03-assets-by-category/06-equipment-and-props/ceiling_projector/ceiling_projector.glb",
+        "usdz": "03-assets-by-category/06-equipment-and-props/ceiling_projector/ceiling_projector.usdz",
+        "obj": "03-assets-by-category/06-equipment-and-props/ceiling_projector/ceiling_projector.obj",
+        "mtl": "03-assets-by-category/06-equipment-and-props/ceiling_projector/ceiling_projector.mtl",
+        "stl": "03-assets-by-category/06-equipment-and-props/ceiling_projector/ceiling_projector.stl",
+        "preview": "03-assets-by-category/06-equipment-and-props/ceiling_projector/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "06-equipment-and-props",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/ceiling_projector.glb",
+        "usdz": "04-by-file-format/usdz/ceiling_projector.usdz",
+        "obj": "04-by-file-format/obj/ceiling_projector.obj",
+        "mtl": "04-by-file-format/obj/ceiling_projector.mtl",
+        "stl": "04-by-file-format/stl/ceiling_projector.stl",
+        "preview": "04-by-file-format/previews/ceiling_projector.png"
+      }
+    },
+    {
+      "id": "projector_screen",
+      "name": "Pull-Down Projector Screen",
+      "category": "equipment",
+      "region": "international",
+      "placement": "wall",
+      "defaultMountHeightM": 1.25,
+      "dimensionsM": {
+        "width": 2.2,
+        "depth": 0.1,
+        "height": 1.5
+      },
+      "files": {
+        "glb": "03-assets-by-category/06-equipment-and-props/projector_screen/projector_screen.glb",
+        "usdz": "03-assets-by-category/06-equipment-and-props/projector_screen/projector_screen.usdz",
+        "obj": "03-assets-by-category/06-equipment-and-props/projector_screen/projector_screen.obj",
+        "mtl": "03-assets-by-category/06-equipment-and-props/projector_screen/projector_screen.mtl",
+        "stl": "03-assets-by-category/06-equipment-and-props/projector_screen/projector_screen.stl",
+        "preview": "03-assets-by-category/06-equipment-and-props/projector_screen/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "06-equipment-and-props",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/projector_screen.glb",
+        "usdz": "04-by-file-format/usdz/projector_screen.usdz",
+        "obj": "04-by-file-format/obj/projector_screen.obj",
+        "mtl": "04-by-file-format/obj/projector_screen.mtl",
+        "stl": "04-by-file-format/stl/projector_screen.stl",
+        "preview": "04-by-file-format/previews/projector_screen.png"
+      }
+    },
+    {
+      "id": "ceiling_light_led",
+      "name": "Twin-Tube LED Ceiling Light",
+      "category": "equipment",
+      "region": "international",
+      "placement": "ceiling",
+      "defaultMountHeightM": 3.0,
+      "dimensionsM": {
+        "width": 1.24,
+        "depth": 0.14,
+        "height": 0.065
+      },
+      "files": {
+        "glb": "03-assets-by-category/06-equipment-and-props/ceiling_light_led/ceiling_light_led.glb",
+        "usdz": "03-assets-by-category/06-equipment-and-props/ceiling_light_led/ceiling_light_led.usdz",
+        "obj": "03-assets-by-category/06-equipment-and-props/ceiling_light_led/ceiling_light_led.obj",
+        "mtl": "03-assets-by-category/06-equipment-and-props/ceiling_light_led/ceiling_light_led.mtl",
+        "stl": "03-assets-by-category/06-equipment-and-props/ceiling_light_led/ceiling_light_led.stl",
+        "preview": "03-assets-by-category/06-equipment-and-props/ceiling_light_led/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "06-equipment-and-props",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/ceiling_light_led.glb",
+        "usdz": "04-by-file-format/usdz/ceiling_light_led.usdz",
+        "obj": "04-by-file-format/obj/ceiling_light_led.obj",
+        "mtl": "04-by-file-format/obj/ceiling_light_led.mtl",
+        "stl": "04-by-file-format/stl/ceiling_light_led.stl",
+        "preview": "04-by-file-format/previews/ceiling_light_led.png"
+      }
+    },
+    {
+      "id": "water_dispenser",
+      "name": "Standing Water Dispenser (20L Jug)",
+      "category": "equipment",
+      "region": "cambodia",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 0.33,
+        "depth": 0.357,
+        "height": 1.32
+      },
+      "files": {
+        "glb": "03-assets-by-category/06-equipment-and-props/water_dispenser/water_dispenser.glb",
+        "usdz": "03-assets-by-category/06-equipment-and-props/water_dispenser/water_dispenser.usdz",
+        "obj": "03-assets-by-category/06-equipment-and-props/water_dispenser/water_dispenser.obj",
+        "mtl": "03-assets-by-category/06-equipment-and-props/water_dispenser/water_dispenser.mtl",
+        "stl": "03-assets-by-category/06-equipment-and-props/water_dispenser/water_dispenser.stl",
+        "preview": "03-assets-by-category/06-equipment-and-props/water_dispenser/preview.png"
+      },
+      "nameKm": "ទូទឹកត្រជាក់សាលា",
+      "pack": "classroom",
+      "categoryFolder": "06-equipment-and-props",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/water_dispenser.glb",
+        "usdz": "04-by-file-format/usdz/water_dispenser.usdz",
+        "obj": "04-by-file-format/obj/water_dispenser.obj",
+        "mtl": "04-by-file-format/obj/water_dispenser.mtl",
+        "stl": "04-by-file-format/stl/water_dispenser.stl",
+        "preview": "04-by-file-format/previews/water_dispenser.png"
+      }
+    },
+    {
+      "id": "desktop_computer",
+      "name": "Desktop Computer Set",
+      "category": "props",
+      "region": "international",
+      "placement": "tabletop",
+      "defaultMountHeightM": 0.75,
+      "dimensionsM": {
+        "width": 0.78,
+        "depth": 0.458,
+        "height": 0.44
+      },
+      "files": {
+        "glb": "03-assets-by-category/06-equipment-and-props/desktop_computer/desktop_computer.glb",
+        "usdz": "03-assets-by-category/06-equipment-and-props/desktop_computer/desktop_computer.usdz",
+        "obj": "03-assets-by-category/06-equipment-and-props/desktop_computer/desktop_computer.obj",
+        "mtl": "03-assets-by-category/06-equipment-and-props/desktop_computer/desktop_computer.mtl",
+        "stl": "03-assets-by-category/06-equipment-and-props/desktop_computer/desktop_computer.stl",
+        "preview": "03-assets-by-category/06-equipment-and-props/desktop_computer/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "06-equipment-and-props",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/desktop_computer.glb",
+        "usdz": "04-by-file-format/usdz/desktop_computer.usdz",
+        "obj": "04-by-file-format/obj/desktop_computer.obj",
+        "mtl": "04-by-file-format/obj/desktop_computer.mtl",
+        "stl": "04-by-file-format/stl/desktop_computer.stl",
+        "preview": "04-by-file-format/previews/desktop_computer.png"
+      }
+    },
+    {
+      "id": "avatar_student_kh",
+      "name": "Cambodian Student Avatar",
+      "nameKm": "សិស្សកម្ពុជា",
+      "category": "avatars",
+      "region": "cambodia",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 0.48,
+        "depth": 0.28,
+        "height": 1.64
+      },
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit_Down",
+          "frames": 25,
+          "fps": 24,
+          "loop": false
+        },
+        {
+          "name": "Sitting_Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sitting_Write",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Stand_Up",
+          "frames": 25,
+          "fps": 24,
+          "loop": false
+        }
+      ],
+      "files": {
+        "glb": "03-assets-by-category/07-avatars-rigged/avatar_student_kh/avatar_student_kh.glb",
+        "usdz": "03-assets-by-category/07-avatars-rigged/avatar_student_kh/avatar_student_kh.usdz",
+        "obj": "03-assets-by-category/07-avatars-rigged/avatar_student_kh/avatar_student_kh.obj",
+        "mtl": "03-assets-by-category/07-avatars-rigged/avatar_student_kh/avatar_student_kh.mtl",
+        "stl": "03-assets-by-category/07-avatars-rigged/avatar_student_kh/avatar_student_kh.stl",
+        "preview": "03-assets-by-category/07-avatars-rigged/avatar_student_kh/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "07-avatars-rigged",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/avatar_student_kh.glb",
+        "usdz": "04-by-file-format/usdz/avatar_student_kh.usdz",
+        "obj": "04-by-file-format/obj/avatar_student_kh.obj",
+        "mtl": "04-by-file-format/obj/avatar_student_kh.mtl",
+        "stl": "04-by-file-format/stl/avatar_student_kh.stl",
+        "preview": "04-by-file-format/previews/avatar_student_kh.png"
+      }
+    },
+    {
+      "id": "avatar_teacher_kh",
+      "name": "Cambodian Teacher Avatar",
+      "nameKm": "គ្រូបង្រៀន",
+      "category": "avatars",
+      "region": "cambodia",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "dimensionsM": {
+        "width": 0.48,
+        "depth": 0.28,
+        "height": 1.72
+      },
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit_Down",
+          "frames": 25,
+          "fps": 24,
+          "loop": false
+        },
+        {
+          "name": "Sitting_Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sitting_Write",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Stand_Up",
+          "frames": 25,
+          "fps": 24,
+          "loop": false
+        }
+      ],
+      "files": {
+        "glb": "03-assets-by-category/07-avatars-rigged/avatar_teacher_kh/avatar_teacher_kh.glb",
+        "usdz": "03-assets-by-category/07-avatars-rigged/avatar_teacher_kh/avatar_teacher_kh.usdz",
+        "obj": "03-assets-by-category/07-avatars-rigged/avatar_teacher_kh/avatar_teacher_kh.obj",
+        "mtl": "03-assets-by-category/07-avatars-rigged/avatar_teacher_kh/avatar_teacher_kh.mtl",
+        "stl": "03-assets-by-category/07-avatars-rigged/avatar_teacher_kh/avatar_teacher_kh.stl",
+        "preview": "03-assets-by-category/07-avatars-rigged/avatar_teacher_kh/preview.png"
+      },
+      "pack": "classroom",
+      "categoryFolder": "07-avatars-rigged",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/avatar_teacher_kh.glb",
+        "usdz": "04-by-file-format/usdz/avatar_teacher_kh.usdz",
+        "obj": "04-by-file-format/obj/avatar_teacher_kh.obj",
+        "mtl": "04-by-file-format/obj/avatar_teacher_kh.mtl",
+        "stl": "04-by-file-format/stl/avatar_teacher_kh.stl",
+        "preview": "04-by-file-format/previews/avatar_teacher_kh.png"
+      }
+    },
+    {
+      "id": "anime_cat",
+      "name": "Cute Anime Kitten",
+      "category": "pets",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.316,
+        "depth": 0.499,
+        "height": 0.444
+      },
+      "files": {
+        "glb": "03-assets-by-category/08-anime-animals-rigged/anime_cat/anime_cat.glb",
+        "usdz": "03-assets-by-category/08-anime-animals-rigged/anime_cat/anime_cat.usdz",
+        "obj": "03-assets-by-category/08-anime-animals-rigged/anime_cat/anime_cat.obj",
+        "mtl": "03-assets-by-category/08-anime-animals-rigged/anime_cat/anime_cat.mtl",
+        "stl": "03-assets-by-category/08-anime-animals-rigged/anime_cat/anime_cat.stl",
+        "preview": "03-assets-by-category/08-anime-animals-rigged/anime_cat/preview.png"
+      },
+      "nameKm": "ឆ្មាតូច",
+      "pack": "animals",
+      "categoryFolder": "08-anime-animals-rigged",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/anime_cat.glb",
+        "usdz": "04-by-file-format/usdz/anime_cat.usdz",
+        "obj": "04-by-file-format/obj/anime_cat.obj",
+        "mtl": "04-by-file-format/obj/anime_cat.mtl",
+        "stl": "04-by-file-format/stl/anime_cat.stl",
+        "preview": "04-by-file-format/previews/anime_cat.png"
+      }
+    },
+    {
+      "id": "anime_shiba",
+      "name": "Cute Anime Shiba Puppy",
+      "category": "pets",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.305,
+        "depth": 0.51,
+        "height": 0.475
+      },
+      "files": {
+        "glb": "03-assets-by-category/08-anime-animals-rigged/anime_shiba/anime_shiba.glb",
+        "usdz": "03-assets-by-category/08-anime-animals-rigged/anime_shiba/anime_shiba.usdz",
+        "obj": "03-assets-by-category/08-anime-animals-rigged/anime_shiba/anime_shiba.obj",
+        "mtl": "03-assets-by-category/08-anime-animals-rigged/anime_shiba/anime_shiba.mtl",
+        "stl": "03-assets-by-category/08-anime-animals-rigged/anime_shiba/anime_shiba.stl",
+        "preview": "03-assets-by-category/08-anime-animals-rigged/anime_shiba/preview.png"
+      },
+      "nameKm": "ឆ្កែស៊ីបា",
+      "pack": "animals",
+      "categoryFolder": "08-anime-animals-rigged",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/anime_shiba.glb",
+        "usdz": "04-by-file-format/usdz/anime_shiba.usdz",
+        "obj": "04-by-file-format/obj/anime_shiba.obj",
+        "mtl": "04-by-file-format/obj/anime_shiba.mtl",
+        "stl": "04-by-file-format/stl/anime_shiba.stl",
+        "preview": "04-by-file-format/previews/anime_shiba.png"
+      }
+    },
+    {
+      "id": "anime_bunny",
+      "name": "Cute Anime Chibi Bunny",
+      "category": "pets",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.28,
+        "depth": 0.337,
+        "height": 0.567
+      },
+      "files": {
+        "glb": "03-assets-by-category/08-anime-animals-rigged/anime_bunny/anime_bunny.glb",
+        "usdz": "03-assets-by-category/08-anime-animals-rigged/anime_bunny/anime_bunny.usdz",
+        "obj": "03-assets-by-category/08-anime-animals-rigged/anime_bunny/anime_bunny.obj",
+        "mtl": "03-assets-by-category/08-anime-animals-rigged/anime_bunny/anime_bunny.mtl",
+        "stl": "03-assets-by-category/08-anime-animals-rigged/anime_bunny/anime_bunny.stl",
+        "preview": "03-assets-by-category/08-anime-animals-rigged/anime_bunny/preview.png"
+      },
+      "nameKm": "ទន្សាយតូច",
+      "pack": "animals",
+      "categoryFolder": "08-anime-animals-rigged",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/anime_bunny.glb",
+        "usdz": "04-by-file-format/usdz/anime_bunny.usdz",
+        "obj": "04-by-file-format/obj/anime_bunny.obj",
+        "mtl": "04-by-file-format/obj/anime_bunny.mtl",
+        "stl": "04-by-file-format/stl/anime_bunny.stl",
+        "preview": "04-by-file-format/previews/anime_bunny.png"
+      }
+    },
+    {
+      "id": "anime_panda",
+      "name": "Cute Anime Baby Panda",
+      "category": "kawaii",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.306,
+        "depth": 0.328,
+        "height": 0.476
+      },
+      "files": {
+        "glb": "03-assets-by-category/08-anime-animals-rigged/anime_panda/anime_panda.glb",
+        "usdz": "03-assets-by-category/08-anime-animals-rigged/anime_panda/anime_panda.usdz",
+        "obj": "03-assets-by-category/08-anime-animals-rigged/anime_panda/anime_panda.obj",
+        "mtl": "03-assets-by-category/08-anime-animals-rigged/anime_panda/anime_panda.mtl",
+        "stl": "03-assets-by-category/08-anime-animals-rigged/anime_panda/anime_panda.stl",
+        "preview": "03-assets-by-category/08-anime-animals-rigged/anime_panda/preview.png"
+      },
+      "nameKm": "ខ្លាឃ្មុំផេនដា",
+      "pack": "animals",
+      "categoryFolder": "08-anime-animals-rigged",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/anime_panda.glb",
+        "usdz": "04-by-file-format/usdz/anime_panda.usdz",
+        "obj": "04-by-file-format/obj/anime_panda.obj",
+        "mtl": "04-by-file-format/obj/anime_panda.mtl",
+        "stl": "04-by-file-format/stl/anime_panda.stl",
+        "preview": "04-by-file-format/previews/anime_panda.png"
+      }
+    },
+    {
+      "id": "anime_fox",
+      "name": "Cute Anime Kitsune Fox",
+      "category": "kawaii",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.349,
+        "depth": 0.669,
+        "height": 0.489
+      },
+      "files": {
+        "glb": "03-assets-by-category/08-anime-animals-rigged/anime_fox/anime_fox.glb",
+        "usdz": "03-assets-by-category/08-anime-animals-rigged/anime_fox/anime_fox.usdz",
+        "obj": "03-assets-by-category/08-anime-animals-rigged/anime_fox/anime_fox.obj",
+        "mtl": "03-assets-by-category/08-anime-animals-rigged/anime_fox/anime_fox.mtl",
+        "stl": "03-assets-by-category/08-anime-animals-rigged/anime_fox/anime_fox.stl",
+        "preview": "03-assets-by-category/08-anime-animals-rigged/anime_fox/preview.png"
+      },
+      "nameKm": "កញ្ជ្រោងតូច",
+      "pack": "animals",
+      "categoryFolder": "08-anime-animals-rigged",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/anime_fox.glb",
+        "usdz": "04-by-file-format/usdz/anime_fox.usdz",
+        "obj": "04-by-file-format/obj/anime_fox.obj",
+        "mtl": "04-by-file-format/obj/anime_fox.mtl",
+        "stl": "04-by-file-format/stl/anime_fox.stl",
+        "preview": "04-by-file-format/previews/anime_fox.png"
+      }
+    },
+    {
+      "id": "anime_capybara",
+      "name": "Cute Anime Capybara (with Yuzu)",
+      "category": "kawaii",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.251,
+        "depth": 0.475,
+        "height": 0.467
+      },
+      "files": {
+        "glb": "03-assets-by-category/08-anime-animals-rigged/anime_capybara/anime_capybara.glb",
+        "usdz": "03-assets-by-category/08-anime-animals-rigged/anime_capybara/anime_capybara.usdz",
+        "obj": "03-assets-by-category/08-anime-animals-rigged/anime_capybara/anime_capybara.obj",
+        "mtl": "03-assets-by-category/08-anime-animals-rigged/anime_capybara/anime_capybara.mtl",
+        "stl": "03-assets-by-category/08-anime-animals-rigged/anime_capybara/anime_capybara.stl",
+        "preview": "03-assets-by-category/08-anime-animals-rigged/anime_capybara/preview.png"
+      },
+      "nameKm": "កាពីបារ៉ា",
+      "pack": "animals",
+      "categoryFolder": "08-anime-animals-rigged",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/anime_capybara.glb",
+        "usdz": "04-by-file-format/usdz/anime_capybara.usdz",
+        "obj": "04-by-file-format/obj/anime_capybara.obj",
+        "mtl": "04-by-file-format/obj/anime_capybara.mtl",
+        "stl": "04-by-file-format/stl/anime_capybara.stl",
+        "preview": "04-by-file-format/previews/anime_capybara.png"
+      }
+    },
+    {
+      "id": "anime_penguin",
+      "name": "Cute Anime Baby Penguin",
+      "category": "birds",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.327,
+        "depth": 0.366,
+        "height": 0.467
+      },
+      "files": {
+        "glb": "03-assets-by-category/08-anime-animals-rigged/anime_penguin/anime_penguin.glb",
+        "usdz": "03-assets-by-category/08-anime-animals-rigged/anime_penguin/anime_penguin.usdz",
+        "obj": "03-assets-by-category/08-anime-animals-rigged/anime_penguin/anime_penguin.obj",
+        "mtl": "03-assets-by-category/08-anime-animals-rigged/anime_penguin/anime_penguin.mtl",
+        "stl": "03-assets-by-category/08-anime-animals-rigged/anime_penguin/anime_penguin.stl",
+        "preview": "03-assets-by-category/08-anime-animals-rigged/anime_penguin/preview.png"
+      },
+      "nameKm": "ភេនឃ្វីនតូច",
+      "pack": "animals",
+      "categoryFolder": "08-anime-animals-rigged",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/anime_penguin.glb",
+        "usdz": "04-by-file-format/usdz/anime_penguin.usdz",
+        "obj": "04-by-file-format/obj/anime_penguin.obj",
+        "mtl": "04-by-file-format/obj/anime_penguin.mtl",
+        "stl": "04-by-file-format/stl/anime_penguin.stl",
+        "preview": "04-by-file-format/previews/anime_penguin.png"
+      }
+    },
+    {
+      "id": "anime_duck",
+      "name": "Cute Anime Yellow Duckling",
+      "category": "birds",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.308,
+        "depth": 0.382,
+        "height": 0.425
+      },
+      "files": {
+        "glb": "03-assets-by-category/08-anime-animals-rigged/anime_duck/anime_duck.glb",
+        "usdz": "03-assets-by-category/08-anime-animals-rigged/anime_duck/anime_duck.usdz",
+        "obj": "03-assets-by-category/08-anime-animals-rigged/anime_duck/anime_duck.obj",
+        "mtl": "03-assets-by-category/08-anime-animals-rigged/anime_duck/anime_duck.mtl",
+        "stl": "03-assets-by-category/08-anime-animals-rigged/anime_duck/anime_duck.stl",
+        "preview": "03-assets-by-category/08-anime-animals-rigged/anime_duck/preview.png"
+      },
+      "nameKm": "ទាតូច",
+      "pack": "animals",
+      "categoryFolder": "08-anime-animals-rigged",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/anime_duck.glb",
+        "usdz": "04-by-file-format/usdz/anime_duck.usdz",
+        "obj": "04-by-file-format/obj/anime_duck.obj",
+        "mtl": "04-by-file-format/obj/anime_duck.mtl",
+        "stl": "04-by-file-format/stl/anime_duck.stl",
+        "preview": "04-by-file-format/previews/anime_duck.png"
+      }
+    },
+    {
+      "id": "anime_owl",
+      "name": "Cute Anime Forest Owl",
+      "category": "birds",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.344,
+        "depth": 0.36,
+        "height": 0.475
+      },
+      "files": {
+        "glb": "03-assets-by-category/08-anime-animals-rigged/anime_owl/anime_owl.glb",
+        "usdz": "03-assets-by-category/08-anime-animals-rigged/anime_owl/anime_owl.usdz",
+        "obj": "03-assets-by-category/08-anime-animals-rigged/anime_owl/anime_owl.obj",
+        "mtl": "03-assets-by-category/08-anime-animals-rigged/anime_owl/anime_owl.mtl",
+        "stl": "03-assets-by-category/08-anime-animals-rigged/anime_owl/anime_owl.stl",
+        "preview": "03-assets-by-category/08-anime-animals-rigged/anime_owl/preview.png"
+      },
+      "nameKm": "ទីទុយតូច",
+      "pack": "animals",
+      "categoryFolder": "08-anime-animals-rigged",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/anime_owl.glb",
+        "usdz": "04-by-file-format/usdz/anime_owl.usdz",
+        "obj": "04-by-file-format/obj/anime_owl.obj",
+        "mtl": "04-by-file-format/obj/anime_owl.mtl",
+        "stl": "04-by-file-format/stl/anime_owl.stl",
+        "preview": "04-by-file-format/previews/anime_owl.png"
+      }
+    },
+    {
+      "id": "anime_elephant",
+      "name": "Cute Cambodian Baby Elephant",
+      "category": "wild",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.644,
+        "depth": 0.697,
+        "height": 0.528
+      },
+      "files": {
+        "glb": "03-assets-by-category/08-anime-animals-rigged/anime_elephant/anime_elephant.glb",
+        "usdz": "03-assets-by-category/08-anime-animals-rigged/anime_elephant/anime_elephant.usdz",
+        "obj": "03-assets-by-category/08-anime-animals-rigged/anime_elephant/anime_elephant.obj",
+        "mtl": "03-assets-by-category/08-anime-animals-rigged/anime_elephant/anime_elephant.mtl",
+        "stl": "03-assets-by-category/08-anime-animals-rigged/anime_elephant/anime_elephant.stl",
+        "preview": "03-assets-by-category/08-anime-animals-rigged/anime_elephant/preview.png"
+      },
+      "nameKm": "ដំរីតូចកម្ពុជា",
+      "pack": "animals",
+      "categoryFolder": "08-anime-animals-rigged",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/anime_elephant.glb",
+        "usdz": "04-by-file-format/usdz/anime_elephant.usdz",
+        "obj": "04-by-file-format/obj/anime_elephant.obj",
+        "mtl": "04-by-file-format/obj/anime_elephant.mtl",
+        "stl": "04-by-file-format/stl/anime_elephant.stl",
+        "preview": "04-by-file-format/previews/anime_elephant.png"
+      }
+    },
+    {
+      "id": "anime_bear",
+      "name": "Cute Anime Teddy Bear",
+      "category": "wild",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.328,
+        "depth": 0.335,
+        "height": 0.511
+      },
+      "files": {
+        "glb": "03-assets-by-category/08-anime-animals-rigged/anime_bear/anime_bear.glb",
+        "usdz": "03-assets-by-category/08-anime-animals-rigged/anime_bear/anime_bear.usdz",
+        "obj": "03-assets-by-category/08-anime-animals-rigged/anime_bear/anime_bear.obj",
+        "mtl": "03-assets-by-category/08-anime-animals-rigged/anime_bear/anime_bear.mtl",
+        "stl": "03-assets-by-category/08-anime-animals-rigged/anime_bear/anime_bear.stl",
+        "preview": "03-assets-by-category/08-anime-animals-rigged/anime_bear/preview.png"
+      },
+      "nameKm": "ខ្លាឃ្មុំតូច",
+      "pack": "animals",
+      "categoryFolder": "08-anime-animals-rigged",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/anime_bear.glb",
+        "usdz": "04-by-file-format/usdz/anime_bear.usdz",
+        "obj": "04-by-file-format/obj/anime_bear.obj",
+        "mtl": "04-by-file-format/obj/anime_bear.mtl",
+        "stl": "04-by-file-format/stl/anime_bear.stl",
+        "preview": "04-by-file-format/previews/anime_bear.png"
+      }
+    },
+    {
+      "id": "anime_frog",
+      "name": "Cute Anime Matcha Frog",
+      "category": "wild",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.329,
+        "depth": 0.25,
+        "height": 0.378
+      },
+      "files": {
+        "glb": "03-assets-by-category/08-anime-animals-rigged/anime_frog/anime_frog.glb",
+        "usdz": "03-assets-by-category/08-anime-animals-rigged/anime_frog/anime_frog.usdz",
+        "obj": "03-assets-by-category/08-anime-animals-rigged/anime_frog/anime_frog.obj",
+        "mtl": "03-assets-by-category/08-anime-animals-rigged/anime_frog/anime_frog.mtl",
+        "stl": "03-assets-by-category/08-anime-animals-rigged/anime_frog/anime_frog.stl",
+        "preview": "03-assets-by-category/08-anime-animals-rigged/anime_frog/preview.png"
+      },
+      "nameKm": "កង្កែបតូច",
+      "pack": "animals",
+      "categoryFolder": "08-anime-animals-rigged",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/anime_frog.glb",
+        "usdz": "04-by-file-format/usdz/anime_frog.usdz",
+        "obj": "04-by-file-format/obj/anime_frog.obj",
+        "mtl": "04-by-file-format/obj/anime_frog.mtl",
+        "stl": "04-by-file-format/stl/anime_frog.stl",
+        "preview": "04-by-file-format/previews/anime_frog.png"
+      }
+    },
+    {
+      "id": "kahoot_cat",
+      "name": "Kahoot Street Cat",
+      "category": "kahoot_mascots",
+      "group": "land",
+      "style": "kahoot-anime-normal-eyes",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.445,
+        "depth": 0.43,
+        "height": 0.448
+      },
+      "files": {
+        "glb": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_cat/kahoot_cat.glb",
+        "usdz": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_cat/kahoot_cat.usdz",
+        "obj": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_cat/kahoot_cat.obj",
+        "mtl": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_cat/kahoot_cat.mtl",
+        "stl": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_cat/kahoot_cat.stl",
+        "preview": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_cat/preview.png",
+        "svg2d": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_cat/kahoot_cat.svg"
+      },
+      "pack": "kahoot",
+      "categoryFolder": "09-kahoot-anime-mascots-2d-and-3d",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/kahoot_cat.glb",
+        "usdz": "04-by-file-format/usdz/kahoot_cat.usdz",
+        "obj": "04-by-file-format/obj/kahoot_cat.obj",
+        "mtl": "04-by-file-format/obj/kahoot_cat.mtl",
+        "stl": "04-by-file-format/stl/kahoot_cat.stl",
+        "preview": "04-by-file-format/previews/kahoot_cat.png",
+        "svg2d": "04-by-file-format/2d-art-svg/kahoot_cat.svg"
+      }
+    },
+    {
+      "id": "kahoot_shiba",
+      "name": "Kahoot Shiba Mascot",
+      "category": "kahoot_mascots",
+      "group": "land",
+      "style": "kahoot-anime-normal-eyes",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.459,
+        "depth": 0.438,
+        "height": 0.45
+      },
+      "files": {
+        "glb": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_shiba/kahoot_shiba.glb",
+        "usdz": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_shiba/kahoot_shiba.usdz",
+        "obj": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_shiba/kahoot_shiba.obj",
+        "mtl": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_shiba/kahoot_shiba.mtl",
+        "stl": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_shiba/kahoot_shiba.stl",
+        "preview": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_shiba/preview.png",
+        "svg2d": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_shiba/kahoot_shiba.svg"
+      },
+      "pack": "kahoot",
+      "categoryFolder": "09-kahoot-anime-mascots-2d-and-3d",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/kahoot_shiba.glb",
+        "usdz": "04-by-file-format/usdz/kahoot_shiba.usdz",
+        "obj": "04-by-file-format/obj/kahoot_shiba.obj",
+        "mtl": "04-by-file-format/obj/kahoot_shiba.mtl",
+        "stl": "04-by-file-format/stl/kahoot_shiba.stl",
+        "preview": "04-by-file-format/previews/kahoot_shiba.png",
+        "svg2d": "04-by-file-format/2d-art-svg/kahoot_shiba.svg"
+      }
+    },
+    {
+      "id": "kahoot_fox",
+      "name": "Kahoot Kitsune Fox",
+      "category": "kahoot_mascots",
+      "group": "land",
+      "style": "kahoot-anime-normal-eyes",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.435,
+        "depth": 0.525,
+        "height": 0.471
+      },
+      "files": {
+        "glb": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_fox/kahoot_fox.glb",
+        "usdz": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_fox/kahoot_fox.usdz",
+        "obj": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_fox/kahoot_fox.obj",
+        "mtl": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_fox/kahoot_fox.mtl",
+        "stl": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_fox/kahoot_fox.stl",
+        "preview": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_fox/preview.png",
+        "svg2d": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_fox/kahoot_fox.svg"
+      },
+      "pack": "kahoot",
+      "categoryFolder": "09-kahoot-anime-mascots-2d-and-3d",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/kahoot_fox.glb",
+        "usdz": "04-by-file-format/usdz/kahoot_fox.usdz",
+        "obj": "04-by-file-format/obj/kahoot_fox.obj",
+        "mtl": "04-by-file-format/obj/kahoot_fox.mtl",
+        "stl": "04-by-file-format/stl/kahoot_fox.stl",
+        "preview": "04-by-file-format/previews/kahoot_fox.png",
+        "svg2d": "04-by-file-format/2d-art-svg/kahoot_fox.svg"
+      }
+    },
+    {
+      "id": "kahoot_panda",
+      "name": "Kahoot Vinyl Panda",
+      "category": "kahoot_mascots",
+      "group": "land",
+      "style": "kahoot-anime-normal-eyes",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.46,
+        "depth": 0.337,
+        "height": 0.458
+      },
+      "files": {
+        "glb": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_panda/kahoot_panda.glb",
+        "usdz": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_panda/kahoot_panda.usdz",
+        "obj": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_panda/kahoot_panda.obj",
+        "mtl": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_panda/kahoot_panda.mtl",
+        "stl": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_panda/kahoot_panda.stl",
+        "preview": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_panda/preview.png",
+        "svg2d": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_panda/kahoot_panda.svg"
+      },
+      "pack": "kahoot",
+      "categoryFolder": "09-kahoot-anime-mascots-2d-and-3d",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/kahoot_panda.glb",
+        "usdz": "04-by-file-format/usdz/kahoot_panda.usdz",
+        "obj": "04-by-file-format/obj/kahoot_panda.obj",
+        "mtl": "04-by-file-format/obj/kahoot_panda.mtl",
+        "stl": "04-by-file-format/stl/kahoot_panda.stl",
+        "preview": "04-by-file-format/previews/kahoot_panda.png",
+        "svg2d": "04-by-file-format/2d-art-svg/kahoot_panda.svg"
+      }
+    },
+    {
+      "id": "kahoot_penguin",
+      "name": "Kahoot Cool Penguin",
+      "category": "kahoot_mascots",
+      "group": "friends",
+      "style": "kahoot-anime-normal-eyes",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.367,
+        "depth": 0.389,
+        "height": 0.45
+      },
+      "files": {
+        "glb": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_penguin/kahoot_penguin.glb",
+        "usdz": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_penguin/kahoot_penguin.usdz",
+        "obj": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_penguin/kahoot_penguin.obj",
+        "mtl": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_penguin/kahoot_penguin.mtl",
+        "stl": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_penguin/kahoot_penguin.stl",
+        "preview": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_penguin/preview.png",
+        "svg2d": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_penguin/kahoot_penguin.svg"
+      },
+      "pack": "kahoot",
+      "categoryFolder": "09-kahoot-anime-mascots-2d-and-3d",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/kahoot_penguin.glb",
+        "usdz": "04-by-file-format/usdz/kahoot_penguin.usdz",
+        "obj": "04-by-file-format/obj/kahoot_penguin.obj",
+        "mtl": "04-by-file-format/obj/kahoot_penguin.mtl",
+        "stl": "04-by-file-format/stl/kahoot_penguin.stl",
+        "preview": "04-by-file-format/previews/kahoot_penguin.png",
+        "svg2d": "04-by-file-format/2d-art-svg/kahoot_penguin.svg"
+      }
+    },
+    {
+      "id": "kahoot_duck",
+      "name": "Kahoot Mascot Duck",
+      "category": "kahoot_mascots",
+      "group": "friends",
+      "style": "kahoot-anime-normal-eyes",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.368,
+        "depth": 0.426,
+        "height": 0.454
+      },
+      "files": {
+        "glb": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_duck/kahoot_duck.glb",
+        "usdz": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_duck/kahoot_duck.usdz",
+        "obj": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_duck/kahoot_duck.obj",
+        "mtl": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_duck/kahoot_duck.mtl",
+        "stl": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_duck/kahoot_duck.stl",
+        "preview": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_duck/preview.png",
+        "svg2d": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_duck/kahoot_duck.svg"
+      },
+      "pack": "kahoot",
+      "categoryFolder": "09-kahoot-anime-mascots-2d-and-3d",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/kahoot_duck.glb",
+        "usdz": "04-by-file-format/usdz/kahoot_duck.usdz",
+        "obj": "04-by-file-format/obj/kahoot_duck.obj",
+        "mtl": "04-by-file-format/obj/kahoot_duck.mtl",
+        "stl": "04-by-file-format/stl/kahoot_duck.stl",
+        "preview": "04-by-file-format/previews/kahoot_duck.png",
+        "svg2d": "04-by-file-format/2d-art-svg/kahoot_duck.svg"
+      }
+    },
+    {
+      "id": "kahoot_frog",
+      "name": "Kahoot Chill Frog",
+      "category": "kahoot_mascots",
+      "group": "friends",
+      "style": "kahoot-anime-normal-eyes",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.406,
+        "depth": 0.3,
+        "height": 0.429
+      },
+      "files": {
+        "glb": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_frog/kahoot_frog.glb",
+        "usdz": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_frog/kahoot_frog.usdz",
+        "obj": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_frog/kahoot_frog.obj",
+        "mtl": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_frog/kahoot_frog.mtl",
+        "stl": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_frog/kahoot_frog.stl",
+        "preview": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_frog/preview.png",
+        "svg2d": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_frog/kahoot_frog.svg"
+      },
+      "pack": "kahoot",
+      "categoryFolder": "09-kahoot-anime-mascots-2d-and-3d",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/kahoot_frog.glb",
+        "usdz": "04-by-file-format/usdz/kahoot_frog.usdz",
+        "obj": "04-by-file-format/obj/kahoot_frog.obj",
+        "mtl": "04-by-file-format/obj/kahoot_frog.mtl",
+        "stl": "04-by-file-format/stl/kahoot_frog.stl",
+        "preview": "04-by-file-format/previews/kahoot_frog.png",
+        "svg2d": "04-by-file-format/2d-art-svg/kahoot_frog.svg"
+      }
+    },
+    {
+      "id": "kahoot_elephant",
+      "name": "Kahoot Baby Elephant (Cambodia)",
+      "category": "kahoot_mascots",
+      "group": "friends",
+      "style": "kahoot-anime-normal-eyes",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.53,
+        "depth": 0.519,
+        "height": 0.47
+      },
+      "files": {
+        "glb": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_elephant/kahoot_elephant.glb",
+        "usdz": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_elephant/kahoot_elephant.usdz",
+        "obj": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_elephant/kahoot_elephant.obj",
+        "mtl": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_elephant/kahoot_elephant.mtl",
+        "stl": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_elephant/kahoot_elephant.stl",
+        "preview": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_elephant/preview.png",
+        "svg2d": "03-assets-by-category/09-kahoot-anime-mascots-2d-and-3d/kahoot_elephant/kahoot_elephant.svg"
+      },
+      "nameKm": "ដំរីតូច",
+      "pack": "kahoot",
+      "categoryFolder": "09-kahoot-anime-mascots-2d-and-3d",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/kahoot_elephant.glb",
+        "usdz": "04-by-file-format/usdz/kahoot_elephant.usdz",
+        "obj": "04-by-file-format/obj/kahoot_elephant.obj",
+        "mtl": "04-by-file-format/obj/kahoot_elephant.mtl",
+        "stl": "04-by-file-format/stl/kahoot_elephant.stl",
+        "preview": "04-by-file-format/previews/kahoot_elephant.png",
+        "svg2d": "04-by-file-format/2d-art-svg/kahoot_elephant.svg"
+      }
+    },
+    {
+      "id": "kahoot_human_student_boy_kh",
+      "name": "Cambodian Schoolboy",
+      "category": "kahoot_humans",
+      "group": "cambodia",
+      "style": "kahoot-chibi-bean-human",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit_Write",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.313,
+        "depth": 0.267,
+        "height": 0.492
+      },
+      "files": {
+        "glb": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_student_boy_kh/kahoot_human_student_boy_kh.glb",
+        "usdz": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_student_boy_kh/kahoot_human_student_boy_kh.usdz",
+        "obj": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_student_boy_kh/kahoot_human_student_boy_kh.obj",
+        "mtl": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_student_boy_kh/kahoot_human_student_boy_kh.mtl",
+        "stl": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_student_boy_kh/kahoot_human_student_boy_kh.stl",
+        "preview": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_student_boy_kh/preview.png",
+        "svg2d": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_student_boy_kh/kahoot_human_student_boy_kh.svg"
+      },
+      "nameKm": "សិស្សប្រុស",
+      "pack": "kahoot_humans",
+      "categoryFolder": "10-kahoot-humans-2d-and-3d",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/kahoot_human_student_boy_kh.glb",
+        "usdz": "04-by-file-format/usdz/kahoot_human_student_boy_kh.usdz",
+        "obj": "04-by-file-format/obj/kahoot_human_student_boy_kh.obj",
+        "mtl": "04-by-file-format/obj/kahoot_human_student_boy_kh.mtl",
+        "stl": "04-by-file-format/stl/kahoot_human_student_boy_kh.stl",
+        "preview": "04-by-file-format/previews/kahoot_human_student_boy_kh.png",
+        "svg2d": "04-by-file-format/2d-art-svg/kahoot_human_student_boy_kh.svg"
+      }
+    },
+    {
+      "id": "kahoot_human_student_girl_kh",
+      "name": "Cambodian Schoolgirl",
+      "category": "kahoot_humans",
+      "group": "cambodia",
+      "style": "kahoot-chibi-bean-human",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit_Write",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.329,
+        "depth": 0.286,
+        "height": 0.482
+      },
+      "files": {
+        "glb": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_student_girl_kh/kahoot_human_student_girl_kh.glb",
+        "usdz": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_student_girl_kh/kahoot_human_student_girl_kh.usdz",
+        "obj": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_student_girl_kh/kahoot_human_student_girl_kh.obj",
+        "mtl": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_student_girl_kh/kahoot_human_student_girl_kh.mtl",
+        "stl": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_student_girl_kh/kahoot_human_student_girl_kh.stl",
+        "preview": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_student_girl_kh/preview.png",
+        "svg2d": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_student_girl_kh/kahoot_human_student_girl_kh.svg"
+      },
+      "nameKm": "សិស្សស្រី",
+      "pack": "kahoot_humans",
+      "categoryFolder": "10-kahoot-humans-2d-and-3d",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/kahoot_human_student_girl_kh.glb",
+        "usdz": "04-by-file-format/usdz/kahoot_human_student_girl_kh.usdz",
+        "obj": "04-by-file-format/obj/kahoot_human_student_girl_kh.obj",
+        "mtl": "04-by-file-format/obj/kahoot_human_student_girl_kh.mtl",
+        "stl": "04-by-file-format/stl/kahoot_human_student_girl_kh.stl",
+        "preview": "04-by-file-format/previews/kahoot_human_student_girl_kh.png",
+        "svg2d": "04-by-file-format/2d-art-svg/kahoot_human_student_girl_kh.svg"
+      }
+    },
+    {
+      "id": "kahoot_human_teacher_man_kh",
+      "name": "Cambodian Male Teacher",
+      "category": "kahoot_humans",
+      "group": "cambodia",
+      "style": "kahoot-chibi-bean-human",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit_Write",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.313,
+        "depth": 0.274,
+        "height": 0.482
+      },
+      "files": {
+        "glb": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_teacher_man_kh/kahoot_human_teacher_man_kh.glb",
+        "usdz": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_teacher_man_kh/kahoot_human_teacher_man_kh.usdz",
+        "obj": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_teacher_man_kh/kahoot_human_teacher_man_kh.obj",
+        "mtl": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_teacher_man_kh/kahoot_human_teacher_man_kh.mtl",
+        "stl": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_teacher_man_kh/kahoot_human_teacher_man_kh.stl",
+        "preview": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_teacher_man_kh/preview.png",
+        "svg2d": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_teacher_man_kh/kahoot_human_teacher_man_kh.svg"
+      },
+      "nameKm": "គ្រូប្រុស",
+      "pack": "kahoot_humans",
+      "categoryFolder": "10-kahoot-humans-2d-and-3d",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/kahoot_human_teacher_man_kh.glb",
+        "usdz": "04-by-file-format/usdz/kahoot_human_teacher_man_kh.usdz",
+        "obj": "04-by-file-format/obj/kahoot_human_teacher_man_kh.obj",
+        "mtl": "04-by-file-format/obj/kahoot_human_teacher_man_kh.mtl",
+        "stl": "04-by-file-format/stl/kahoot_human_teacher_man_kh.stl",
+        "preview": "04-by-file-format/previews/kahoot_human_teacher_man_kh.png",
+        "svg2d": "04-by-file-format/2d-art-svg/kahoot_human_teacher_man_kh.svg"
+      }
+    },
+    {
+      "id": "kahoot_human_teacher_woman_kh",
+      "name": "Cambodian Female Teacher",
+      "category": "kahoot_humans",
+      "group": "cambodia",
+      "style": "kahoot-chibi-bean-human",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit_Write",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.313,
+        "depth": 0.332,
+        "height": 0.482
+      },
+      "files": {
+        "glb": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_teacher_woman_kh/kahoot_human_teacher_woman_kh.glb",
+        "usdz": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_teacher_woman_kh/kahoot_human_teacher_woman_kh.usdz",
+        "obj": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_teacher_woman_kh/kahoot_human_teacher_woman_kh.obj",
+        "mtl": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_teacher_woman_kh/kahoot_human_teacher_woman_kh.mtl",
+        "stl": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_teacher_woman_kh/kahoot_human_teacher_woman_kh.stl",
+        "preview": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_teacher_woman_kh/preview.png",
+        "svg2d": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_teacher_woman_kh/kahoot_human_teacher_woman_kh.svg"
+      },
+      "nameKm": "គ្រូស្រី",
+      "pack": "kahoot_humans",
+      "categoryFolder": "10-kahoot-humans-2d-and-3d",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/kahoot_human_teacher_woman_kh.glb",
+        "usdz": "04-by-file-format/usdz/kahoot_human_teacher_woman_kh.usdz",
+        "obj": "04-by-file-format/obj/kahoot_human_teacher_woman_kh.obj",
+        "mtl": "04-by-file-format/obj/kahoot_human_teacher_woman_kh.mtl",
+        "stl": "04-by-file-format/stl/kahoot_human_teacher_woman_kh.stl",
+        "preview": "04-by-file-format/previews/kahoot_human_teacher_woman_kh.png",
+        "svg2d": "04-by-file-format/2d-art-svg/kahoot_human_teacher_woman_kh.svg"
+      }
+    },
+    {
+      "id": "kahoot_human_hoodie_boy",
+      "name": "Kahoot Hoodie Student",
+      "category": "kahoot_humans",
+      "group": "modern",
+      "style": "kahoot-chibi-bean-human",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit_Write",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.313,
+        "depth": 0.267,
+        "height": 0.497
+      },
+      "files": {
+        "glb": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_hoodie_boy/kahoot_human_hoodie_boy.glb",
+        "usdz": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_hoodie_boy/kahoot_human_hoodie_boy.usdz",
+        "obj": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_hoodie_boy/kahoot_human_hoodie_boy.obj",
+        "mtl": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_hoodie_boy/kahoot_human_hoodie_boy.mtl",
+        "stl": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_hoodie_boy/kahoot_human_hoodie_boy.stl",
+        "preview": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_hoodie_boy/preview.png",
+        "svg2d": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_hoodie_boy/kahoot_human_hoodie_boy.svg"
+      },
+      "pack": "kahoot_humans",
+      "categoryFolder": "10-kahoot-humans-2d-and-3d",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/kahoot_human_hoodie_boy.glb",
+        "usdz": "04-by-file-format/usdz/kahoot_human_hoodie_boy.usdz",
+        "obj": "04-by-file-format/obj/kahoot_human_hoodie_boy.obj",
+        "mtl": "04-by-file-format/obj/kahoot_human_hoodie_boy.mtl",
+        "stl": "04-by-file-format/stl/kahoot_human_hoodie_boy.stl",
+        "preview": "04-by-file-format/previews/kahoot_human_hoodie_boy.png",
+        "svg2d": "04-by-file-format/2d-art-svg/kahoot_human_hoodie_boy.svg"
+      }
+    },
+    {
+      "id": "kahoot_human_sporty_girl",
+      "name": "Sporty Cap Student",
+      "category": "kahoot_humans",
+      "group": "modern",
+      "style": "kahoot-chibi-bean-human",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit_Write",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.313,
+        "depth": 0.402,
+        "height": 0.495
+      },
+      "files": {
+        "glb": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_sporty_girl/kahoot_human_sporty_girl.glb",
+        "usdz": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_sporty_girl/kahoot_human_sporty_girl.usdz",
+        "obj": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_sporty_girl/kahoot_human_sporty_girl.obj",
+        "mtl": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_sporty_girl/kahoot_human_sporty_girl.mtl",
+        "stl": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_sporty_girl/kahoot_human_sporty_girl.stl",
+        "preview": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_sporty_girl/preview.png",
+        "svg2d": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_sporty_girl/kahoot_human_sporty_girl.svg"
+      },
+      "pack": "kahoot_humans",
+      "categoryFolder": "10-kahoot-humans-2d-and-3d",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/kahoot_human_sporty_girl.glb",
+        "usdz": "04-by-file-format/usdz/kahoot_human_sporty_girl.usdz",
+        "obj": "04-by-file-format/obj/kahoot_human_sporty_girl.obj",
+        "mtl": "04-by-file-format/obj/kahoot_human_sporty_girl.mtl",
+        "stl": "04-by-file-format/stl/kahoot_human_sporty_girl.stl",
+        "preview": "04-by-file-format/previews/kahoot_human_sporty_girl.png",
+        "svg2d": "04-by-file-format/2d-art-svg/kahoot_human_sporty_girl.svg"
+      }
+    },
+    {
+      "id": "kahoot_human_stem_student",
+      "name": "STEM Glasses Student",
+      "category": "kahoot_humans",
+      "group": "modern",
+      "style": "kahoot-chibi-bean-human",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit_Write",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.313,
+        "depth": 0.275,
+        "height": 0.501
+      },
+      "files": {
+        "glb": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_stem_student/kahoot_human_stem_student.glb",
+        "usdz": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_stem_student/kahoot_human_stem_student.usdz",
+        "obj": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_stem_student/kahoot_human_stem_student.obj",
+        "mtl": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_stem_student/kahoot_human_stem_student.mtl",
+        "stl": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_stem_student/kahoot_human_stem_student.stl",
+        "preview": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_stem_student/preview.png",
+        "svg2d": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_stem_student/kahoot_human_stem_student.svg"
+      },
+      "pack": "kahoot_humans",
+      "categoryFolder": "10-kahoot-humans-2d-and-3d",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/kahoot_human_stem_student.glb",
+        "usdz": "04-by-file-format/usdz/kahoot_human_stem_student.usdz",
+        "obj": "04-by-file-format/obj/kahoot_human_stem_student.obj",
+        "mtl": "04-by-file-format/obj/kahoot_human_stem_student.mtl",
+        "stl": "04-by-file-format/stl/kahoot_human_stem_student.stl",
+        "preview": "04-by-file-format/previews/kahoot_human_stem_student.png",
+        "svg2d": "04-by-file-format/2d-art-svg/kahoot_human_stem_student.svg"
+      }
+    },
+    {
+      "id": "kahoot_human_art_student",
+      "name": "Art Beret Student",
+      "category": "kahoot_humans",
+      "group": "modern",
+      "style": "kahoot-chibi-bean-human",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit_Write",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.313,
+        "depth": 0.268,
+        "height": 0.512
+      },
+      "files": {
+        "glb": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_art_student/kahoot_human_art_student.glb",
+        "usdz": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_art_student/kahoot_human_art_student.usdz",
+        "obj": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_art_student/kahoot_human_art_student.obj",
+        "mtl": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_art_student/kahoot_human_art_student.mtl",
+        "stl": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_art_student/kahoot_human_art_student.stl",
+        "preview": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_art_student/preview.png",
+        "svg2d": "03-assets-by-category/10-kahoot-humans-2d-and-3d/kahoot_human_art_student/kahoot_human_art_student.svg"
+      },
+      "pack": "kahoot_humans",
+      "categoryFolder": "10-kahoot-humans-2d-and-3d",
+      "formatMirror": {
+        "glb": "04-by-file-format/glb/kahoot_human_art_student.glb",
+        "usdz": "04-by-file-format/usdz/kahoot_human_art_student.usdz",
+        "obj": "04-by-file-format/obj/kahoot_human_art_student.obj",
+        "mtl": "04-by-file-format/obj/kahoot_human_art_student.mtl",
+        "stl": "04-by-file-format/stl/kahoot_human_art_student.stl",
+        "preview": "04-by-file-format/previews/kahoot_human_art_student.png",
+        "svg2d": "04-by-file-format/2d-art-svg/kahoot_human_art_student.svg"
+      }
+    }
+  ]
+}

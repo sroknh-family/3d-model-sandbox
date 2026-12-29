@@ -1,0 +1,459 @@
+{
+  "name": "Kahoot-Style Clean Anime 2D + 3D Mascot Pack",
+  "version": "1.0.0",
+  "style": "Bold rounded Kahoot/vinyl-toy silhouettes with normal calm anime eyes (no blush, no giant sparkles).",
+  "units": "meters",
+  "animations": [
+    {
+      "name": "Idle",
+      "frames": 49,
+      "fps": 24,
+      "loop": true
+    },
+    {
+      "name": "Walk",
+      "frames": 25,
+      "fps": 24,
+      "loop": true
+    },
+    {
+      "name": "Sit",
+      "frames": 49,
+      "fps": 24,
+      "loop": true
+    },
+    {
+      "name": "Emote",
+      "frames": 33,
+      "fps": 24,
+      "loop": true
+    }
+  ],
+  "art2d": {
+    "castSheet": "2d-art/cast_concept_2d.png",
+    "actionSheet": "2d-art/actions_turnaround_2d.png",
+    "svgs": [
+      "2d-art/svg/kahoot_cat.svg",
+      "2d-art/svg/kahoot_shiba.svg",
+      "2d-art/svg/kahoot_fox.svg",
+      "2d-art/svg/kahoot_panda.svg",
+      "2d-art/svg/kahoot_penguin.svg",
+      "2d-art/svg/kahoot_duck.svg",
+      "2d-art/svg/kahoot_frog.svg",
+      "2d-art/svg/kahoot_elephant.svg"
+    ]
+  },
+  "assets": [
+    {
+      "id": "kahoot_cat",
+      "name": "Kahoot Street Cat",
+      "category": "kahoot_mascots",
+      "group": "land",
+      "style": "kahoot-anime-normal-eyes",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.445,
+        "depth": 0.43,
+        "height": 0.448
+      },
+      "files": {
+        "glb": "assets/kahoot_cat/kahoot_cat.glb",
+        "usdz": "assets/kahoot_cat/kahoot_cat.usdz",
+        "obj": "assets/kahoot_cat/kahoot_cat.obj",
+        "mtl": "assets/kahoot_cat/kahoot_cat.mtl",
+        "stl": "assets/kahoot_cat/kahoot_cat.stl",
+        "preview": "assets/kahoot_cat/preview.png",
+        "svg2d": "2d-art/svg/kahoot_cat.svg"
+      }
+    },
+    {
+      "id": "kahoot_shiba",
+      "name": "Kahoot Shiba Mascot",
+      "category": "kahoot_mascots",
+      "group": "land",
+      "style": "kahoot-anime-normal-eyes",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.459,
+        "depth": 0.438,
+        "height": 0.45
+      },
+      "files": {
+        "glb": "assets/kahoot_shiba/kahoot_shiba.glb",
+        "usdz": "assets/kahoot_shiba/kahoot_shiba.usdz",
+        "obj": "assets/kahoot_shiba/kahoot_shiba.obj",
+        "mtl": "assets/kahoot_shiba/kahoot_shiba.mtl",
+        "stl": "assets/kahoot_shiba/kahoot_shiba.stl",
+        "preview": "assets/kahoot_shiba/preview.png",
+        "svg2d": "2d-art/svg/kahoot_shiba.svg"
+      }
+    },
+    {
+      "id": "kahoot_fox",
+      "name": "Kahoot Kitsune Fox",
+      "category": "kahoot_mascots",
+      "group": "land",
+      "style": "kahoot-anime-normal-eyes",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.435,
+        "depth": 0.525,
+        "height": 0.471
+      },
+      "files": {
+        "glb": "assets/kahoot_fox/kahoot_fox.glb",
+        "usdz": "assets/kahoot_fox/kahoot_fox.usdz",
+        "obj": "assets/kahoot_fox/kahoot_fox.obj",
+        "mtl": "assets/kahoot_fox/kahoot_fox.mtl",
+        "stl": "assets/kahoot_fox/kahoot_fox.stl",
+        "preview": "assets/kahoot_fox/preview.png",
+        "svg2d": "2d-art/svg/kahoot_fox.svg"
+      }
+    },
+    {
+      "id": "kahoot_panda",
+      "name": "Kahoot Vinyl Panda",
+      "category": "kahoot_mascots",
+      "group": "land",
+      "style": "kahoot-anime-normal-eyes",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.46,
+        "depth": 0.337,
+        "height": 0.458
+      },
+      "files": {
+        "glb": "assets/kahoot_panda/kahoot_panda.glb",
+        "usdz": "assets/kahoot_panda/kahoot_panda.usdz",
+        "obj": "assets/kahoot_panda/kahoot_panda.obj",
+        "mtl": "assets/kahoot_panda/kahoot_panda.mtl",
+        "stl": "assets/kahoot_panda/kahoot_panda.stl",
+        "preview": "assets/kahoot_panda/preview.png",
+        "svg2d": "2d-art/svg/kahoot_panda.svg"
+      }
+    },
+    {
+      "id": "kahoot_penguin",
+      "name": "Kahoot Cool Penguin",
+      "category": "kahoot_mascots",
+      "group": "friends",
+      "style": "kahoot-anime-normal-eyes",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.367,
+        "depth": 0.389,
+        "height": 0.45
+      },
+      "files": {
+        "glb": "assets/kahoot_penguin/kahoot_penguin.glb",
+        "usdz": "assets/kahoot_penguin/kahoot_penguin.usdz",
+        "obj": "assets/kahoot_penguin/kahoot_penguin.obj",
+        "mtl": "assets/kahoot_penguin/kahoot_penguin.mtl",
+        "stl": "assets/kahoot_penguin/kahoot_penguin.stl",
+        "preview": "assets/kahoot_penguin/preview.png",
+        "svg2d": "2d-art/svg/kahoot_penguin.svg"
+      }
+    },
+    {
+      "id": "kahoot_duck",
+      "name": "Kahoot Mascot Duck",
+      "category": "kahoot_mascots",
+      "group": "friends",
+      "style": "kahoot-anime-normal-eyes",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.368,
+        "depth": 0.426,
+        "height": 0.454
+      },
+      "files": {
+        "glb": "assets/kahoot_duck/kahoot_duck.glb",
+        "usdz": "assets/kahoot_duck/kahoot_duck.usdz",
+        "obj": "assets/kahoot_duck/kahoot_duck.obj",
+        "mtl": "assets/kahoot_duck/kahoot_duck.mtl",
+        "stl": "assets/kahoot_duck/kahoot_duck.stl",
+        "preview": "assets/kahoot_duck/preview.png",
+        "svg2d": "2d-art/svg/kahoot_duck.svg"
+      }
+    },
+    {
+      "id": "kahoot_frog",
+      "name": "Kahoot Chill Frog",
+      "category": "kahoot_mascots",
+      "group": "friends",
+      "style": "kahoot-anime-normal-eyes",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.406,
+        "depth": 0.3,
+        "height": 0.429
+      },
+      "files": {
+        "glb": "assets/kahoot_frog/kahoot_frog.glb",
+        "usdz": "assets/kahoot_frog/kahoot_frog.usdz",
+        "obj": "assets/kahoot_frog/kahoot_frog.obj",
+        "mtl": "assets/kahoot_frog/kahoot_frog.mtl",
+        "stl": "assets/kahoot_frog/kahoot_frog.stl",
+        "preview": "assets/kahoot_frog/preview.png",
+        "svg2d": "2d-art/svg/kahoot_frog.svg"
+      }
+    },
+    {
+      "id": "kahoot_elephant",
+      "name": "Kahoot Baby Elephant (Cambodia)",
+      "category": "kahoot_mascots",
+      "group": "friends",
+      "style": "kahoot-anime-normal-eyes",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.53,
+        "depth": 0.519,
+        "height": 0.47
+      },
+      "files": {
+        "glb": "assets/kahoot_elephant/kahoot_elephant.glb",
+        "usdz": "assets/kahoot_elephant/kahoot_elephant.usdz",
+        "obj": "assets/kahoot_elephant/kahoot_elephant.obj",
+        "mtl": "assets/kahoot_elephant/kahoot_elephant.mtl",
+        "stl": "assets/kahoot_elephant/kahoot_elephant.stl",
+        "preview": "assets/kahoot_elephant/preview.png",
+        "svg2d": "2d-art/svg/kahoot_elephant.svg"
+      },
+      "nameKm": "ដំរីតូច"
+    }
+  ],
+  "showcase": {
+    "blend": "kahoot_showcase.blend",
+    "glb": "kahoot_showcase.glb",
+    "usdz": "kahoot_showcase.usdz",
+    "renders": [
+      "renders/kahoot_3d_catalog.png",
+      "renders/kahoot_3d_showcase.png",
+      "renders/kahoot_animations_proof.png"
+    ]
+  }
+}

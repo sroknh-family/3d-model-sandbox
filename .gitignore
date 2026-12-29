@@ -1,0 +1,31 @@
+# macOS / OS metadata
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Node & Vite build artifacts
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+**/.vite/
+*.tsbuildinfo
+
+# Python & Blender backups / caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.blend1
+*.blend2
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
+
+# Upstream Blender Studio CC0 Human Base Meshes bundle (~48 MB zip + ~47 MB blend)
+# Re-download from Blender Studio if rebuilding Form 1 bases from scratch;
+# the calibrated `studio_form1_master.blend` and `studio_landmarks.json` are tracked.
+avatar-sandbox-app/blender/sources/human-base-meshes-bundle-v1.4.1.zip
+avatar-sandbox-app/blender/sources/human-base-meshes-v1.4.1/

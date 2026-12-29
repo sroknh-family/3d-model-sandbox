@@ -1,0 +1,516 @@
+{
+  "name": "Kahoot!-Style Human Classroom Avatars Pack (2D + 3D)",
+  "version": "1.0.0",
+  "style": "Unified upright Kahoot! chibi-bean humans with clean dark oval eyes + 1 tiny glint dot.",
+  "units": "meters",
+  "animations": [
+    {
+      "name": "Idle",
+      "frames": 49,
+      "fps": 24,
+      "loop": true
+    },
+    {
+      "name": "Walk",
+      "frames": 25,
+      "fps": 24,
+      "loop": true
+    },
+    {
+      "name": "Sit",
+      "frames": 49,
+      "fps": 24,
+      "loop": true
+    },
+    {
+      "name": "Sit_Write",
+      "frames": 49,
+      "fps": 24,
+      "loop": true
+    },
+    {
+      "name": "Emote",
+      "frames": 33,
+      "fps": 24,
+      "loop": true
+    }
+  ],
+  "art2d": {
+    "castSheet": "2d-art/humans_cast_2d.png",
+    "actionSheet": "2d-art/humans_actions_2d.png",
+    "svgs": [
+      "2d-art/svg/kahoot_human_student_boy_kh.svg",
+      "2d-art/svg/kahoot_human_student_girl_kh.svg",
+      "2d-art/svg/kahoot_human_teacher_man_kh.svg",
+      "2d-art/svg/kahoot_human_teacher_woman_kh.svg",
+      "2d-art/svg/kahoot_human_hoodie_boy.svg",
+      "2d-art/svg/kahoot_human_sporty_girl.svg",
+      "2d-art/svg/kahoot_human_stem_student.svg",
+      "2d-art/svg/kahoot_human_art_student.svg"
+    ]
+  },
+  "assets": [
+    {
+      "id": "kahoot_human_student_boy_kh",
+      "name": "Cambodian Schoolboy",
+      "category": "kahoot_humans",
+      "group": "cambodia",
+      "style": "kahoot-chibi-bean-human",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit_Write",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.313,
+        "depth": 0.267,
+        "height": 0.492
+      },
+      "files": {
+        "glb": "assets/kahoot_human_student_boy_kh/kahoot_human_student_boy_kh.glb",
+        "usdz": "assets/kahoot_human_student_boy_kh/kahoot_human_student_boy_kh.usdz",
+        "obj": "assets/kahoot_human_student_boy_kh/kahoot_human_student_boy_kh.obj",
+        "mtl": "assets/kahoot_human_student_boy_kh/kahoot_human_student_boy_kh.mtl",
+        "stl": "assets/kahoot_human_student_boy_kh/kahoot_human_student_boy_kh.stl",
+        "preview": "assets/kahoot_human_student_boy_kh/preview.png",
+        "svg2d": "2d-art/svg/kahoot_human_student_boy_kh.svg"
+      },
+      "nameKm": "សិស្សប្រុស"
+    },
+    {
+      "id": "kahoot_human_student_girl_kh",
+      "name": "Cambodian Schoolgirl",
+      "category": "kahoot_humans",
+      "group": "cambodia",
+      "style": "kahoot-chibi-bean-human",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit_Write",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.329,
+        "depth": 0.286,
+        "height": 0.482
+      },
+      "files": {
+        "glb": "assets/kahoot_human_student_girl_kh/kahoot_human_student_girl_kh.glb",
+        "usdz": "assets/kahoot_human_student_girl_kh/kahoot_human_student_girl_kh.usdz",
+        "obj": "assets/kahoot_human_student_girl_kh/kahoot_human_student_girl_kh.obj",
+        "mtl": "assets/kahoot_human_student_girl_kh/kahoot_human_student_girl_kh.mtl",
+        "stl": "assets/kahoot_human_student_girl_kh/kahoot_human_student_girl_kh.stl",
+        "preview": "assets/kahoot_human_student_girl_kh/preview.png",
+        "svg2d": "2d-art/svg/kahoot_human_student_girl_kh.svg"
+      },
+      "nameKm": "សិស្សស្រី"
+    },
+    {
+      "id": "kahoot_human_teacher_man_kh",
+      "name": "Cambodian Male Teacher",
+      "category": "kahoot_humans",
+      "group": "cambodia",
+      "style": "kahoot-chibi-bean-human",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit_Write",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.313,
+        "depth": 0.274,
+        "height": 0.482
+      },
+      "files": {
+        "glb": "assets/kahoot_human_teacher_man_kh/kahoot_human_teacher_man_kh.glb",
+        "usdz": "assets/kahoot_human_teacher_man_kh/kahoot_human_teacher_man_kh.usdz",
+        "obj": "assets/kahoot_human_teacher_man_kh/kahoot_human_teacher_man_kh.obj",
+        "mtl": "assets/kahoot_human_teacher_man_kh/kahoot_human_teacher_man_kh.mtl",
+        "stl": "assets/kahoot_human_teacher_man_kh/kahoot_human_teacher_man_kh.stl",
+        "preview": "assets/kahoot_human_teacher_man_kh/preview.png",
+        "svg2d": "2d-art/svg/kahoot_human_teacher_man_kh.svg"
+      },
+      "nameKm": "គ្រូប្រុស"
+    },
+    {
+      "id": "kahoot_human_teacher_woman_kh",
+      "name": "Cambodian Female Teacher",
+      "category": "kahoot_humans",
+      "group": "cambodia",
+      "style": "kahoot-chibi-bean-human",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit_Write",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.313,
+        "depth": 0.332,
+        "height": 0.482
+      },
+      "files": {
+        "glb": "assets/kahoot_human_teacher_woman_kh/kahoot_human_teacher_woman_kh.glb",
+        "usdz": "assets/kahoot_human_teacher_woman_kh/kahoot_human_teacher_woman_kh.usdz",
+        "obj": "assets/kahoot_human_teacher_woman_kh/kahoot_human_teacher_woman_kh.obj",
+        "mtl": "assets/kahoot_human_teacher_woman_kh/kahoot_human_teacher_woman_kh.mtl",
+        "stl": "assets/kahoot_human_teacher_woman_kh/kahoot_human_teacher_woman_kh.stl",
+        "preview": "assets/kahoot_human_teacher_woman_kh/preview.png",
+        "svg2d": "2d-art/svg/kahoot_human_teacher_woman_kh.svg"
+      },
+      "nameKm": "គ្រូស្រី"
+    },
+    {
+      "id": "kahoot_human_hoodie_boy",
+      "name": "Kahoot Hoodie Student",
+      "category": "kahoot_humans",
+      "group": "modern",
+      "style": "kahoot-chibi-bean-human",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit_Write",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.313,
+        "depth": 0.267,
+        "height": 0.497
+      },
+      "files": {
+        "glb": "assets/kahoot_human_hoodie_boy/kahoot_human_hoodie_boy.glb",
+        "usdz": "assets/kahoot_human_hoodie_boy/kahoot_human_hoodie_boy.usdz",
+        "obj": "assets/kahoot_human_hoodie_boy/kahoot_human_hoodie_boy.obj",
+        "mtl": "assets/kahoot_human_hoodie_boy/kahoot_human_hoodie_boy.mtl",
+        "stl": "assets/kahoot_human_hoodie_boy/kahoot_human_hoodie_boy.stl",
+        "preview": "assets/kahoot_human_hoodie_boy/preview.png",
+        "svg2d": "2d-art/svg/kahoot_human_hoodie_boy.svg"
+      }
+    },
+    {
+      "id": "kahoot_human_sporty_girl",
+      "name": "Sporty Cap Student",
+      "category": "kahoot_humans",
+      "group": "modern",
+      "style": "kahoot-chibi-bean-human",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit_Write",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.313,
+        "depth": 0.402,
+        "height": 0.495
+      },
+      "files": {
+        "glb": "assets/kahoot_human_sporty_girl/kahoot_human_sporty_girl.glb",
+        "usdz": "assets/kahoot_human_sporty_girl/kahoot_human_sporty_girl.usdz",
+        "obj": "assets/kahoot_human_sporty_girl/kahoot_human_sporty_girl.obj",
+        "mtl": "assets/kahoot_human_sporty_girl/kahoot_human_sporty_girl.mtl",
+        "stl": "assets/kahoot_human_sporty_girl/kahoot_human_sporty_girl.stl",
+        "preview": "assets/kahoot_human_sporty_girl/preview.png",
+        "svg2d": "2d-art/svg/kahoot_human_sporty_girl.svg"
+      }
+    },
+    {
+      "id": "kahoot_human_stem_student",
+      "name": "STEM Glasses Student",
+      "category": "kahoot_humans",
+      "group": "modern",
+      "style": "kahoot-chibi-bean-human",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit_Write",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.313,
+        "depth": 0.275,
+        "height": 0.501
+      },
+      "files": {
+        "glb": "assets/kahoot_human_stem_student/kahoot_human_stem_student.glb",
+        "usdz": "assets/kahoot_human_stem_student/kahoot_human_stem_student.usdz",
+        "obj": "assets/kahoot_human_stem_student/kahoot_human_stem_student.obj",
+        "mtl": "assets/kahoot_human_stem_student/kahoot_human_stem_student.mtl",
+        "stl": "assets/kahoot_human_stem_student/kahoot_human_stem_student.stl",
+        "preview": "assets/kahoot_human_stem_student/preview.png",
+        "svg2d": "2d-art/svg/kahoot_human_stem_student.svg"
+      }
+    },
+    {
+      "id": "kahoot_human_art_student",
+      "name": "Art Beret Student",
+      "category": "kahoot_humans",
+      "group": "modern",
+      "style": "kahoot-chibi-bean-human",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit_Write",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Emote",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.313,
+        "depth": 0.268,
+        "height": 0.512
+      },
+      "files": {
+        "glb": "assets/kahoot_human_art_student/kahoot_human_art_student.glb",
+        "usdz": "assets/kahoot_human_art_student/kahoot_human_art_student.usdz",
+        "obj": "assets/kahoot_human_art_student/kahoot_human_art_student.obj",
+        "mtl": "assets/kahoot_human_art_student/kahoot_human_art_student.mtl",
+        "stl": "assets/kahoot_human_art_student/kahoot_human_art_student.stl",
+        "preview": "assets/kahoot_human_art_student/preview.png",
+        "svg2d": "2d-art/svg/kahoot_human_art_student.svg"
+      }
+    }
+  ],
+  "showcase": {
+    "blend": "kahoot_humans_showcase.blend",
+    "glb": "kahoot_humans_showcase.glb",
+    "usdz": "kahoot_humans_showcase.usdz",
+    "renders": [
+      "renders/kahoot_humans_3d_catalog.png",
+      "renders/kahoot_humans_3d_showcase.png",
+      "renders/kahoot_humans_animations_proof.png"
+    ]
+  }
+}

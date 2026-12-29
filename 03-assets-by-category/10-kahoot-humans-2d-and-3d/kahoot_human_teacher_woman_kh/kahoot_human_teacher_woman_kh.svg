@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="badge-twoman"><circle cx="128" cy="128" r="110"/></clipPath>
+    <clipPath id="head-twoman"><ellipse cx="128" cy="108" rx="48" ry="44"/></clipPath>
+    <clipPath id="torso-twoman"><rect x="93" y="148" width="70" height="30" rx="14"/></clipPath>
+  </defs>
+
+  <!-- Pastel circular badge -->
+  <circle cx="128" cy="128" r="110" fill="#FBF0D9"/>
+  <circle cx="128" cy="128" r="98" fill="none" stroke="#F1DEB8" stroke-width="4"/>
+
+  <g clip-path="url(#badge-twoman)">
+    <!-- Soft ground shadow -->
+    <ellipse cx="128" cy="222" rx="48" ry="8" fill="#E8D2A9"/>
+
+    <!-- Sleek low hair bun & gold hairpin peeking cleanly behind head crown -->
+    <line x1="108" y1="122" x2="177" y2="78" stroke="#F2B705" stroke-width="5.2" stroke-linecap="round"/>
+    <circle cx="180" cy="76" r="6.8" fill="#FCF6E8" stroke="#1D202A" stroke-width="3.6"/>
+    <circle cx="128" cy="134" r="24" fill="#171A24" stroke="#1D202A" stroke-width="5.5"/>
+
+    <!-- Legs & dark shoes -->
+    <rect x="104" y="192" width="16" height="20" rx="7" fill="#E5B38A" stroke="#1D202A" stroke-width="5.5"/>
+    <rect x="136" y="192" width="16" height="20" rx="7" fill="#D49C72" stroke="#1D202A" stroke-width="5.5"/>
+    <ellipse cx="111" cy="214" rx="15" ry="9" fill="#1E222D" stroke="#1D202A" stroke-width="5.5"/>
+    <ellipse cx="145" cy="214" rx="15" ry="9" fill="#1E222D" stroke="#1D202A" stroke-width="5.5"/>
+
+    <!-- Traditional maroon sampot skirt with subtle gold hem trim -->
+    <path d="M97 170 H159 L170 202 Q128 209 86 202 Z" fill="#7A1D35" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M134 170 H159 L170 202 Q152 205 138 205 Z" fill="#5B1427" opacity="0.58"/>
+    <path d="M89 196 Q128 203 167 196" fill="none" stroke="#F2B705" stroke-width="5.2" stroke-linecap="round"/>
+
+    <!-- Arms & hands -->
+    <g>
+      <path d="M96 158 C82 162 76 172 78 184" fill="none" stroke="#1D202A" stroke-width="22" stroke-linecap="round"/>
+      <path d="M96 158 C82 162 76 172 78 184" fill="none" stroke="#F6E9CE" stroke-width="11.5" stroke-linecap="round"/>
+      <circle cx="78" cy="186" r="9.2" fill="#E5B38A" stroke="#1D202A" stroke-width="5.5"/>
+    </g>
+    <g>
+      <path d="M160 158 C174 162 180 172 178 184" fill="none" stroke="#1D202A" stroke-width="22" stroke-linecap="round"/>
+      <path d="M160 158 C174 162 180 172 178 184" fill="none" stroke="#F6E9CE" stroke-width="11.5" stroke-linecap="round"/>
+      <circle cx="178" cy="186" r="9.2" fill="#E5B38A" stroke="#1D202A" stroke-width="5.5"/>
+    </g>
+
+    <!-- Warm gold-cream Khmer blouse torso -->
+    <rect x="93" y="148" width="70" height="28" rx="14" fill="#F6E9CE"/>
+    <path d="M135 148 H163 V176 H135 C142 169 142 155 135 148 Z" fill="#E5D2AE" clip-path="url(#torso-twoman)"/>
+    <rect x="93" y="148" width="70" height="28" rx="14" fill="none" stroke="#1D202A" stroke-width="5.5"/>
+
+    <!-- Gold waist sash trim & clasp -->
+    <rect x="95" y="168" width="66" height="8" rx="4" fill="#F2B705" stroke="#1D202A" stroke-width="3.2"/>
+    <rect x="120" y="167.5" width="16" height="9" rx="3" fill="#FFD13B" stroke="#1D202A" stroke-width="2.6"/>
+
+    <!-- Mandarin collar + delicate gold neckline trim & brooch -->
+    <path d="M112 147 H144 Q143 157 128 159 Q113 157 112 147 Z" fill="#F6E9CE" stroke="#1D202A" stroke-width="3.6" stroke-linejoin="round"/>
+    <path d="M114 155 Q128 161 142 155" fill="none" stroke="#F2B705" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="128" cy="158" r="3.6" fill="#F2B705" stroke="#1D202A" stroke-width="2"/>
+
+    <!-- Neck -->
+    <rect x="116" y="138" width="24" height="14" rx="6" fill="#E5B38A"/>
+
+    <!-- Ears & tiny refined gold stud earrings -->
+    <ellipse cx="81" cy="112" rx="9" ry="12" fill="#E5B38A" stroke="#1D202A" stroke-width="5.5"/>
+    <circle cx="80" cy="119" r="3.2" fill="#F2B705" stroke="#1D202A" stroke-width="2"/>
+    <ellipse cx="175" cy="112" rx="9" ry="12" fill="#D49C72" stroke="#1D202A" stroke-width="5.5"/>
+    <circle cx="176" cy="119" r="3.2" fill="#F2B705" stroke="#1D202A" stroke-width="2"/>
+
+    <!-- Head with 2-tone cel shading -->
+    <ellipse cx="128" cy="108" rx="48" ry="44" fill="#E5B38A"/>
+    <path d="M150 64 A48 44 0 0 1 176 108 A48 44 0 0 1 118 152 C144 144 162 126 160 100 C159 83 155 72 150 64 Z" fill="#D49C72" clip-path="url(#head-twoman)"/>
+    <ellipse cx="128" cy="108" rx="48" ry="44" fill="none" stroke="#1D202A" stroke-width="5.5"/>
+
+    <!-- Smooth center-parted glossy black hair updo strictly ABOVE forehead/eyes -->
+    <path d="M79 102 C77 69 98 52 128 52 C158 52 179 69 177 102 C173 91 167 85 159 82 C147 77 137 74 128 69 C119 74 109 77 97 82 C89 85 83 91 79 102 Z" fill="#1C1F2A" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <!-- Subtle center part & crisp gloss sheen -->
+    <path d="M128 53 L128 69" fill="none" stroke="#0F1219" stroke-width="3" stroke-linecap="round"/>
+    <path d="M98 67 C107 60 116 58 122 59" fill="none" stroke="#3F455C" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M134 59 C142 59 150 62 157 67" fill="none" stroke="#3F455C" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Clean Kahoot! face: glossy dark oval eyes + 1 tiny glint dot, subtle nose, gentle smile -->
+    <ellipse cx="110" cy="109" rx="7.2" ry="9.2" fill="#151822"/>
+    <circle cx="107.6" cy="105.4" r="2.5" fill="#FFFFFF"/>
+
+    <ellipse cx="146" cy="109" rx="7.2" ry="9.2" fill="#151822"/>
+    <circle cx="143.6" cy="105.4" r="2.5" fill="#FFFFFF"/>
+
+    <ellipse cx="128" cy="117" rx="3.2" ry="2.3" fill="#CE956B"/>
+    <path d="M120 125 Q128 132 136 125" fill="none" stroke="#261F24" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+</svg>

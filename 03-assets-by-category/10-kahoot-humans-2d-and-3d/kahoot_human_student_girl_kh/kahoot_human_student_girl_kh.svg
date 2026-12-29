@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="badge-girl"><circle cx="128" cy="128" r="110"/></clipPath>
+    <clipPath id="head-girl"><ellipse cx="128" cy="108" rx="48" ry="44"/></clipPath>
+    <clipPath id="torso-girl"><rect x="93" y="148" width="70" height="32" rx="15"/></clipPath>
+  </defs>
+
+  <!-- Pastel circular badge -->
+  <circle cx="128" cy="128" r="110" fill="#F6E2EE"/>
+  <circle cx="128" cy="128" r="98" fill="none" stroke="#EACCE0" stroke-width="4"/>
+
+  <g clip-path="url(#badge-girl)">
+    <!-- Soft ground shadow -->
+    <ellipse cx="128" cy="222" rx="48" ry="8" fill="#E3C1D5"/>
+
+    <!-- Bob back hair silhouette -->
+    <path d="M74 114 C72 78 92 52 128 52 C164 52 184 78 182 114 C182 136 177 148 164 150 H92 C79 148 74 136 74 114 Z" fill="#141720" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+    <!-- Legs, cute white ankle socks & dark shoes -->
+    <rect x="104" y="190" width="16" height="22" rx="7" fill="#F2C9A4" stroke="#1D202A" stroke-width="5.5"/>
+    <rect x="136" y="190" width="16" height="22" rx="7" fill="#E3B38B" stroke="#1D202A" stroke-width="5.5"/>
+    <rect x="104" y="200" width="16" height="10" rx="3" fill="#F6F7FA" stroke="#1D202A" stroke-width="3.6"/>
+    <rect x="136" y="200" width="16" height="10" rx="3" fill="#E3E8F2" stroke="#1D202A" stroke-width="3.6"/>
+    <ellipse cx="111" cy="214" rx="15" ry="9" fill="#1E222D" stroke="#1D202A" stroke-width="5.5"/>
+    <ellipse cx="145" cy="214" rx="15" ry="9" fill="#1E222D" stroke="#1D202A" stroke-width="5.5"/>
+
+    <!-- Pleated navy A-line skirt -->
+    <path d="M97 170 H159 L170 201 Q128 208 86 201 Z" fill="#1E3056" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M134 170 H159 L170 201 Q152 204 138 204 Z" fill="#152340" opacity="0.55"/>
+    <path d="M108 175 L102 200 M122 175 L119 202 M136 175 L138 202 M148 175 L155 200" fill="none" stroke="#121E38" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Arms & hands -->
+    <g>
+      <path d="M96 158 C82 162 76 172 78 184" fill="none" stroke="#1D202A" stroke-width="22" stroke-linecap="round"/>
+      <path d="M96 158 C82 162 76 172 78 184" fill="none" stroke="#F6F7FA" stroke-width="11.5" stroke-linecap="round"/>
+      <circle cx="78" cy="186" r="9.2" fill="#F2C9A4" stroke="#1D202A" stroke-width="5.5"/>
+    </g>
+    <g>
+      <path d="M160 158 C174 162 180 172 178 184" fill="none" stroke="#1D202A" stroke-width="22" stroke-linecap="round"/>
+      <path d="M160 158 C174 162 180 172 178 184" fill="none" stroke="#F6F7FA" stroke-width="11.5" stroke-linecap="round"/>
+      <circle cx="178" cy="186" r="9.2" fill="#F2C9A4" stroke="#1D202A" stroke-width="5.5"/>
+    </g>
+
+    <!-- White shirt torso -->
+    <rect x="93" y="148" width="70" height="28" rx="14" fill="#F6F7FA"/>
+    <path d="M135 148 H163 V176 H135 C142 169 142 155 135 148 Z" fill="#DDE3EE" clip-path="url(#torso-girl)"/>
+    <rect x="93" y="148" width="70" height="28" rx="14" fill="none" stroke="#1D202A" stroke-width="5.5"/>
+
+    <!-- Skirt waistband -->
+    <rect x="95" y="168" width="66" height="8" rx="4" fill="#1E3056" stroke="#1D202A" stroke-width="3.6"/>
+
+    <!-- Folded shirt collar -->
+    <path d="M112 148 L128 158 L119 166 L104 152 Z" fill="#FFFFFF" stroke="#1D202A" stroke-width="3.8" stroke-linejoin="round"/>
+    <path d="M144 148 L128 158 L137 166 L152 152 Z" fill="#E4E9F2" stroke="#1D202A" stroke-width="3.8" stroke-linejoin="round"/>
+
+    <!-- Tiny navy sailor bow tie on chest -->
+    <path d="M128 160 L118 155 L119 165 Z" fill="#1E3056" stroke="#1D202A" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M128 160 L138 155 L137 165 Z" fill="#1E3056" stroke="#1D202A" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M126 162 L122 171 M130 162 L134 171" fill="none" stroke="#1E3056" stroke-width="4.2" stroke-linecap="round"/>
+    <circle cx="128" cy="160" r="3.8" fill="#1E3056" stroke="#1D202A" stroke-width="2.2"/>
+
+    <!-- Neck -->
+    <rect x="116" y="138" width="24" height="14" rx="6" fill="#F2C9A4"/>
+
+    <!-- Head with 2-tone cel shading -->
+    <ellipse cx="128" cy="108" rx="48" ry="44" fill="#F2C9A4"/>
+    <path d="M150 64 A48 44 0 0 1 176 108 A48 44 0 0 1 118 152 C144 144 162 126 160 100 C159 83 155 72 150 64 Z" fill="#E3B38B" clip-path="url(#head-girl)"/>
+    <ellipse cx="128" cy="108" rx="48" ry="44" fill="none" stroke="#1D202A" stroke-width="5.5"/>
+
+    <!-- Smooth glossy black bob front framing cheeks cleanly outside eyes -->
+    <path d="M77 110 C75 72 96 52 128 52 C160 52 181 72 179 110 C179 131 174 144 164 146 C168 128 168 108 163 92 C156 80 144 76 128 76 C112 76 100 80 93 92 C88 108 88 128 92 146 C82 144 77 131 77 110 Z" fill="#1C1F2A" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <!-- Crisp bob gloss sheen -->
+    <path d="M98 68 C113 59 137 59 152 66" fill="none" stroke="#3F455C" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Cute navy hair ribbon bow on upper-right (character's left crown) -->
+    <g transform="translate(154,67) rotate(24)">
+      <path d="M-2 3 L-7 16 M2 3 L7 16" fill="none" stroke="#1E3056" stroke-width="5" stroke-linecap="round"/>
+      <ellipse cx="-12" cy="0" rx="11" ry="7.5" fill="#1E3056" stroke="#1D202A" stroke-width="4"/>
+      <ellipse cx="12" cy="0" rx="11" ry="7.5" fill="#2A4273" stroke="#1D202A" stroke-width="4"/>
+      <circle cx="0" cy="0" r="6" fill="#1E3056" stroke="#1D202A" stroke-width="3.6"/>
+    </g>
+
+    <!-- Clean Kahoot! face: glossy dark oval eyes + 1 tiny glint dot, subtle nose, gentle smile -->
+    <ellipse cx="110" cy="109" rx="7.3" ry="9.4" fill="#151822"/>
+    <circle cx="107.6" cy="105.4" r="2.5" fill="#FFFFFF"/>
+
+    <ellipse cx="146" cy="109" rx="7.3" ry="9.4" fill="#151822"/>
+    <circle cx="143.6" cy="105.4" r="2.5" fill="#FFFFFF"/>
+
+    <ellipse cx="128" cy="117" rx="3.2" ry="2.3" fill="#DCAA82"/>
+    <path d="M120 125 Q128 132 136 125" fill="none" stroke="#261F24" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+</svg>

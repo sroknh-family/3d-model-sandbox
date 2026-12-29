@@ -1,0 +1,598 @@
+{
+  "version": "1.0.0",
+  "coordinateFrame": {
+    "frame": "gltf",
+    "up": "+Y",
+    "front": "+Z",
+    "right": "-X",
+    "yawConvention": "yaw = Math.atan2(dx, dz); yaw = 0 faces +Z, yaw = PI faces -Z",
+    "blenderToGltf": "blender(x, y, z) -> gltf(x, z, -y)"
+  },
+  "parameters": {
+    "arrivalEpsilon": 0.08,
+    "approachArrivalEpsilon": 0.1,
+    "sitDistance": 0.38,
+    "baseWalkSpeed": 1.4,
+    "minTimeScale": 0.6,
+    "maxTimeScale": 1.5,
+    "maxDeltaTime": 0.1,
+    "nearbyDeskMaxDist": 0.85,
+    "turnSpeedRadPerSec": 8.0,
+    "avatarRadius": 0.25,
+    "sitDurationSec": 1.0,
+    "standDurationSec": 1.0
+  },
+  "states": {
+    "IDLE": {
+      "animation": "Idle",
+      "isSeated": false,
+      "isLocomoting": false,
+      "isTransitioning": false,
+      "canInterrupt": true,
+      "description": "Standing still, awaiting movement or seating commands."
+    },
+    "WALKING": {
+      "animation": "Walk",
+      "isSeated": false,
+      "isLocomoting": true,
+      "isTransitioning": false,
+      "canInterrupt": true,
+      "description": "Walking toward a target floor coordinate with bounds clamping and obstacle avoidance."
+    },
+    "APPROACHING_SEAT": {
+      "animation": "Walk",
+      "isSeated": false,
+      "isLocomoting": true,
+      "isTransitioning": false,
+      "canInterrupt": true,
+      "description": "Walking toward a reserved seat approach point before sitting down."
+    },
+    "SITTING_DOWN": {
+      "animation": "Sit_Down",
+      "isSeated": true,
+      "isLocomoting": false,
+      "isTransitioning": true,
+      "canInterrupt": false,
+      "description": "One-shot transition lowering avatar hips onto the reserved seat."
+    },
+    "SITTING_IDLE": {
+      "animation": "Sitting_Idle",
+      "isSeated": true,
+      "isLocomoting": false,
+      "isTransitioning": false,
+      "canInterrupt": true,
+      "description": "Seated at rest on a reserved seat; may write if a desk is available or stand up."
+    },
+    "SITTING_WRITING": {
+      "animation": "Sitting_Write",
+      "isSeated": true,
+      "isLocomoting": false,
+      "isTransitioning": false,
+      "canInterrupt": true,
+      "description": "Seated and leaning forward writing at a nearby or built-in desk surface."
+    },
+    "STANDING_UP": {
+      "animation": "Stand_Up",
+      "isSeated": true,
+      "isLocomoting": false,
+      "isTransitioning": true,
+      "canInterrupt": false,
+      "description": "One-shot transition rising from a seat; releases reservation and dispatches queued command on exit."
+    }
+  },
+  "animations": {
+    "Idle": {
+      "states": ["IDLE"],
+      "loop": true,
+      "durationSec": 2.0,
+      "blendSec": 0.2,
+      "frames": 49,
+      "fps": 24,
+      "speedScaled": false
+    },
+    "Walk": {
+      "states": ["WALKING", "APPROACHING_SEAT"],
+      "loop": true,
+      "durationSec": 1.0,
+      "blendSec": 0.15,
+      "frames": 25,
+      "fps": 24,
+      "speedScaled": true
+    },
+    "Sit_Down": {
+      "states": ["SITTING_DOWN"],
+      "loop": false,
+      "durationSec": 1.0,
+      "blendSec": 0.18,
+      "frames": 25,
+      "fps": 24,
+      "speedScaled": false
+    },
+    "Sitting_Idle": {
+      "states": ["SITTING_IDLE"],
+      "loop": true,
+      "durationSec": 2.0,
+      "blendSec": 0.25,
+      "frames": 49,
+      "fps": 24,
+      "speedScaled": false
+    },
+    "Sitting_Write": {
+      "states": ["SITTING_WRITING"],
+      "loop": true,
+      "durationSec": 2.0,
+      "blendSec": 0.22,
+      "frames": 49,
+      "fps": 24,
+      "speedScaled": false
+    },
+    "Stand_Up": {
+      "states": ["STANDING_UP"],
+      "loop": false,
+      "durationSec": 1.0,
+      "blendSec": 0.18,
+      "frames": 25,
+      "fps": 24,
+      "speedScaled": false
+    }
+  },
+  "transitions": [
+    {
+      "id": "idle_to_walking",
+      "from": "IDLE",
+      "to": "WALKING",
+      "event": "moveTo(targetPos)",
+      "conditions": [
+        "targetPos is finite",
+        "distanceXZ(position, clampAndAvoid(targetPos)) > arrivalEpsilon"
+      ],
+      "statement": "When standing IDLE and given a target farther than arrivalEpsilon (0.08 m), clamp to roomBounds, push out of obstacles, and begin WALKING.",
+      "animation": "Walk"
+    },
+    {
+      "id": "walking_retarget",
+      "from": "WALKING",
+      "to": "WALKING",
+      "event": "moveTo(targetPos)",
+      "conditions": [
+        "targetPos is finite",
+        "distanceXZ(position, clampAndAvoid(targetPos)) > arrivalEpsilon"
+      ],
+      "statement": "When already WALKING and given a new distant target, update targetPos and remain WALKING.",
+      "animation": "Walk"
+    },
+    {
+      "id": "walking_to_idle_arrived",
+      "from": "WALKING",
+      "to": "IDLE",
+      "event": "update(dt)",
+      "conditions": [
+        "distanceXZ(position, targetPos) <= arrivalEpsilon"
+      ],
+      "statement": "When WALKING reaches within arrivalEpsilon (0.08 m) of targetPos, snap to targetPos and transition to IDLE.",
+      "animation": "Idle"
+    },
+    {
+      "id": "walking_to_idle_stop",
+      "from": "WALKING",
+      "to": "IDLE",
+      "event": "stop()",
+      "conditions": [
+        "state === WALKING"
+      ],
+      "statement": "When stop() is called while WALKING, clear targetPos and return to IDLE.",
+      "animation": "Idle"
+    },
+    {
+      "id": "idle_to_approaching_seat",
+      "from": "IDLE",
+      "to": "APPROACHING_SEAT",
+      "event": "sitOn(seatId)",
+      "conditions": [
+        "seat exists",
+        "seat.occupiedBy === null || seat.occupiedBy === avatarId",
+        "distanceXZ(position, seat.approachPoint) > sitDistance"
+      ],
+      "statement": "When IDLE and told to sit on an available seat farther than sitDistance (0.38 m), reserve the seat and walk toward its approachPoint.",
+      "animation": "Walk"
+    },
+    {
+      "id": "walking_to_approaching_seat",
+      "from": "WALKING",
+      "to": "APPROACHING_SEAT",
+      "event": "sitOn(seatId)",
+      "conditions": [
+        "seat exists",
+        "seat.occupiedBy === null || seat.occupiedBy === avatarId",
+        "distanceXZ(position, seat.approachPoint) > sitDistance"
+      ],
+      "statement": "When WALKING and told to sit on a distant available seat, reserve the seat and switch to APPROACHING_SEAT.",
+      "animation": "Walk"
+    },
+    {
+      "id": "approaching_to_walking",
+      "from": "APPROACHING_SEAT",
+      "to": "WALKING",
+      "event": "moveTo(targetPos)",
+      "conditions": [
+        "targetPos is finite",
+        "distanceXZ(position, clampAndAvoid(targetPos)) > arrivalEpsilon"
+      ],
+      "statement": "When APPROACHING_SEAT and given a floor moveTo target, release the un-sat seat reservation and transition to WALKING.",
+      "animation": "Walk"
+    },
+    {
+      "id": "approaching_to_idle_stop",
+      "from": "APPROACHING_SEAT",
+      "to": "IDLE",
+      "event": "stop()",
+      "conditions": [
+        "state === APPROACHING_SEAT"
+      ],
+      "statement": "When stop() is called while APPROACHING_SEAT, release the reserved seat immediately and return to IDLE.",
+      "animation": "Idle"
+    },
+    {
+      "id": "approaching_to_sitting_down",
+      "from": "APPROACHING_SEAT",
+      "to": "SITTING_DOWN",
+      "event": "update(dt)",
+      "conditions": [
+        "distanceXZ(position, seat.approachPoint) <= approachArrivalEpsilon"
+      ],
+      "statement": "When APPROACHING_SEAT arrives within 0.10 m of seat.approachPoint, snap to seat anchor and facingYaw and play Sit_Down.",
+      "animation": "Sit_Down"
+    },
+    {
+      "id": "idle_to_sitting_down",
+      "from": "IDLE",
+      "to": "SITTING_DOWN",
+      "event": "sitOn(seatId)",
+      "conditions": [
+        "seat exists",
+        "seat.occupiedBy === null || seat.occupiedBy === avatarId",
+        "distanceXZ(position, seat.approachPoint) <= sitDistance"
+      ],
+      "statement": "When IDLE and already within sitDistance (0.38 m) of an available seat, reserve it, snap to seat anchor and facingYaw, and start SITTING_DOWN.",
+      "animation": "Sit_Down"
+    },
+    {
+      "id": "walking_to_sitting_down",
+      "from": "WALKING",
+      "to": "SITTING_DOWN",
+      "event": "sitOn(seatId)",
+      "conditions": [
+        "seat exists",
+        "seat.occupiedBy === null || seat.occupiedBy === avatarId",
+        "distanceXZ(position, seat.approachPoint) <= sitDistance"
+      ],
+      "statement": "When WALKING and already within sitDistance (0.38 m) of an available seat, reserve it, snap to seat anchor and facingYaw, and start SITTING_DOWN.",
+      "animation": "Sit_Down"
+    },
+    {
+      "id": "sitting_down_to_sitting_idle",
+      "from": "SITTING_DOWN",
+      "to": "SITTING_IDLE",
+      "event": "update(dt)",
+      "conditions": [
+        "transitionElapsed >= sitDurationSec"
+      ],
+      "statement": "When Sit_Down completes (1.0 s), transition to SITTING_IDLE and crossfade to Sitting_Idle (0.25 s, loop); if a command was queued, initiate standing up.",
+      "animation": "Sitting_Idle"
+    },
+    {
+      "id": "sitting_idle_to_sitting_writing",
+      "from": "SITTING_IDLE",
+      "to": "SITTING_WRITING",
+      "event": "startWriting()",
+      "conditions": [
+        "state === SITTING_IDLE",
+        "seatRegistry.hasNearbyDesk(currentSeatId) === true"
+      ],
+      "statement": "When SITTING_IDLE on a seat with a built-in desk or a registered desk within 0.85 m, transition to SITTING_WRITING.",
+      "animation": "Sitting_Write"
+    },
+    {
+      "id": "sitting_writing_to_sitting_idle",
+      "from": "SITTING_WRITING",
+      "to": "SITTING_IDLE",
+      "event": "stopWriting()",
+      "conditions": [
+        "state === SITTING_WRITING"
+      ],
+      "statement": "When stopWriting() is called while SITTING_WRITING, return to SITTING_IDLE.",
+      "animation": "Sitting_Idle"
+    },
+    {
+      "id": "sitting_idle_to_standing_up",
+      "from": "SITTING_IDLE",
+      "to": "STANDING_UP",
+      "event": "standUp() | moveTo(targetPos) | sitOn(otherSeatId)",
+      "conditions": [
+        "state === SITTING_IDLE"
+      ],
+      "statement": "When standUp() is called, or moveTo()/sitOn(differentSeat) is requested while SITTING_IDLE, queue any follow-up command and play Stand_Up.",
+      "animation": "Stand_Up"
+    },
+    {
+      "id": "sitting_writing_to_standing_up",
+      "from": "SITTING_WRITING",
+      "to": "STANDING_UP",
+      "event": "standUp() | moveTo(targetPos) | sitOn(otherSeatId)",
+      "conditions": [
+        "state === SITTING_WRITING"
+      ],
+      "statement": "When standUp() is called, or moveTo()/sitOn(differentSeat) is requested while SITTING_WRITING, queue any follow-up command and play Stand_Up.",
+      "animation": "Stand_Up"
+    },
+    {
+      "id": "standing_up_to_idle",
+      "from": "STANDING_UP",
+      "to": "IDLE",
+      "event": "update(dt)",
+      "conditions": [
+        "transitionElapsed >= standDurationSec"
+      ],
+      "statement": "When Stand_Up completes (1.0 s), snap to standExitPoint, release seat reservation, transition to IDLE, and immediately execute any queued pendingCommand.",
+      "animation": "Idle"
+    },
+    {
+      "id": "standing_up_dispatch_move",
+      "from": "IDLE",
+      "to": "WALKING",
+      "event": "pendingCommand(MOVE_TO)",
+      "conditions": [
+        "dispatched immediately after STANDING_UP completion",
+        "distanceXZ(position, clampAndAvoid(targetPos)) > arrivalEpsilon"
+      ],
+      "statement": "If a MOVE_TO command was queued while seated, immediately transition from IDLE to WALKING after Stand_Up finishes.",
+      "animation": "Walk"
+    },
+    {
+      "id": "standing_up_dispatch_sit_far",
+      "from": "IDLE",
+      "to": "APPROACHING_SEAT",
+      "event": "pendingCommand(SIT_ON)",
+      "conditions": [
+        "dispatched immediately after STANDING_UP completion",
+        "target seat available",
+        "distanceXZ(position, targetSeat.approachPoint) > sitDistance"
+      ],
+      "statement": "If a SIT_ON command for a distant seat was queued while seated, immediately reserve it and enter APPROACHING_SEAT after Stand_Up finishes.",
+      "animation": "Walk"
+    },
+    {
+      "id": "standing_up_dispatch_sit_near",
+      "from": "IDLE",
+      "to": "SITTING_DOWN",
+      "event": "pendingCommand(SIT_ON)",
+      "conditions": [
+        "dispatched immediately after STANDING_UP completion",
+        "target seat available",
+        "distanceXZ(position, targetSeat.approachPoint) <= sitDistance"
+      ],
+      "statement": "If a SIT_ON command for a nearby seat was queued while seated, immediately reserve it and enter SITTING_DOWN after Stand_Up finishes.",
+      "animation": "Sit_Down"
+    }
+  ],
+  "seatAnchors": {
+    "student_chair": {
+      "frame": "gltf",
+      "seatCount": 1,
+      "seatHeightM": 0.45,
+      "pairedDesk": "student_table",
+      "hasBuiltInDesk": false,
+      "slots": [
+        {
+          "slotIndex": 0,
+          "localSeatOffset": [0.0, 0.45, 0.0],
+          "localApproachOffset": [0.0, 0.0, 0.42],
+          "localExitOffset": [0.0, 0.0, 0.48],
+          "localFacingYawRad": 0.0
+        }
+      ],
+      "notes": "Standard single student chair facing glTF +Z (Blender -Y)."
+    },
+    "teacher_chair": {
+      "frame": "gltf",
+      "seatCount": 1,
+      "seatHeightM": 0.47,
+      "pairedDesk": "teacher_desk",
+      "hasBuiltInDesk": false,
+      "slots": [
+        {
+          "slotIndex": 0,
+          "localSeatOffset": [0.0, 0.47, 0.0],
+          "localApproachOffset": [0.0, 0.0, 0.48],
+          "localExitOffset": [0.0, 0.0, 0.54],
+          "localFacingYawRad": 0.0
+        }
+      ],
+      "notes": "Teacher swivel chair with slightly higher cushion (0.47 m) facing glTF +Z."
+    },
+    "cambodia_wooden_chair": {
+      "frame": "gltf",
+      "seatCount": 1,
+      "seatHeightM": 0.45,
+      "pairedDesk": "cambodia_teacher_desk",
+      "hasBuiltInDesk": false,
+      "slots": [
+        {
+          "slotIndex": 0,
+          "localSeatOffset": [0.0, 0.45, 0.0],
+          "localApproachOffset": [0.0, 0.0, 0.42],
+          "localExitOffset": [0.0, 0.0, 0.48],
+          "localFacingYawRad": 0.0
+        }
+      ],
+      "notes": "Traditional hardwood chair paired with cambodia_teacher_desk."
+    },
+    "cambodia_plastic_chair": {
+      "frame": "gltf",
+      "seatCount": 1,
+      "seatHeightM": 0.45,
+      "pairedDesk": null,
+      "hasBuiltInDesk": false,
+      "slots": [
+        {
+          "slotIndex": 0,
+          "localSeatOffset": [0.0, 0.45, 0.0],
+          "localApproachOffset": [0.0, 0.0, 0.44],
+          "localExitOffset": [0.0, 0.0, 0.5],
+          "localFacingYawRad": 0.0
+        }
+      ],
+      "notes": "Standalone molded plastic chair; writing requires a separately registered nearby desk."
+    },
+    "cambodia_wooden_bench": {
+      "frame": "gltf",
+      "seatCount": 2,
+      "seatHeightM": 0.45,
+      "pairedDesk": "cambodia_steel_double_desk",
+      "hasBuiltInDesk": false,
+      "slots": [
+        {
+          "slotIndex": 0,
+          "localSeatOffset": [-0.3, 0.45, 0.0],
+          "localApproachOffset": [-0.3, 0.0, 0.4],
+          "localExitOffset": [-0.3, 0.0, 0.48],
+          "localFacingYawRad": 0.0
+        },
+        {
+          "slotIndex": 1,
+          "localSeatOffset": [0.3, 0.45, 0.0],
+          "localApproachOffset": [0.3, 0.0, 0.4],
+          "localExitOffset": [0.3, 0.0, 0.48],
+          "localFacingYawRad": 0.0
+        }
+      ],
+      "notes": "Two-seat wooden bench (x = ±0.30 m) paired with cambodia_steel_double_desk."
+    },
+    "cambodia_double_desk": {
+      "frame": "gltf",
+      "seatCount": 2,
+      "seatHeightM": 0.45,
+      "pairedDesk": null,
+      "hasBuiltInDesk": true,
+      "slots": [
+        {
+          "slotIndex": 0,
+          "localSeatOffset": [-0.3, 0.45, 0.22],
+          "localApproachOffset": [-0.72, 0.0, 0.22],
+          "localExitOffset": [-0.78, 0.0, 0.22],
+          "localFacingYawRad": 3.141592653589793
+        },
+        {
+          "slotIndex": 1,
+          "localSeatOffset": [0.3, 0.45, 0.22],
+          "localApproachOffset": [0.72, 0.0, 0.22],
+          "localExitOffset": [0.78, 0.0, 0.22],
+          "localFacingYawRad": 3.141592653589793
+        }
+      ],
+      "notes": "Integrated double desk + bench in glTF frame (+Y up, +Z front). In Blender local space the bench sits at y = -0.22 and the desk top at y = +0.06..+0.39; after glTF conversion (x, z, -y), the built-in bench is at z = +0.22 and the student faces -Z (yaw = PI) toward the desk surface. Side approach/exit offsets avoid the fixed desk and backrest."
+    },
+    "cambodia_tablet_arm_chair": {
+      "frame": "gltf",
+      "seatCount": 1,
+      "seatHeightM": 0.45,
+      "pairedDesk": null,
+      "hasBuiltInDesk": true,
+      "slots": [
+        {
+          "slotIndex": 0,
+          "localSeatOffset": [0.0, 0.45, 0.0],
+          "localApproachOffset": [-0.48, 0.0, 0.28],
+          "localExitOffset": [-0.54, 0.0, 0.3],
+          "localFacingYawRad": 0.0
+        }
+      ],
+      "notes": "Built-in seat with attached writing tablet arm (hasBuiltInDesk: true). Approach/exit clears the tablet side."
+    },
+    "lab_stool": {
+      "frame": "gltf",
+      "seatCount": 1,
+      "seatHeightM": 0.62,
+      "pairedDesk": "science_lab_table",
+      "hasBuiltInDesk": false,
+      "slots": [
+        {
+          "slotIndex": 0,
+          "localSeatOffset": [0.0, 0.62, 0.0],
+          "localApproachOffset": [0.0, 0.0, 0.38],
+          "localExitOffset": [0.0, 0.0, 0.44],
+          "localFacingYawRad": 0.0
+        }
+      ],
+      "notes": "Tall science lab stool (0.62 m seat height) paired with science_lab_table."
+    },
+    "drafting_stool": {
+      "frame": "gltf",
+      "seatCount": 1,
+      "seatHeightM": 0.62,
+      "pairedDesk": "drafting_art_table",
+      "hasBuiltInDesk": false,
+      "slots": [
+        {
+          "slotIndex": 0,
+          "localSeatOffset": [0.0, 0.62, 0.0],
+          "localApproachOffset": [0.0, 0.0, 0.44],
+          "localExitOffset": [0.0, 0.0, 0.5],
+          "localFacingYawRad": 0.0
+        }
+      ],
+      "notes": "Tall drafting stool (0.62 m seat height) paired with drafting_art_table."
+    },
+    "folding_chair": {
+      "frame": "gltf",
+      "seatCount": 1,
+      "seatHeightM": 0.45,
+      "pairedDesk": null,
+      "hasBuiltInDesk": false,
+      "slots": [
+        {
+          "slotIndex": 0,
+          "localSeatOffset": [0.0, 0.45, 0.0],
+          "localApproachOffset": [0.0, 0.0, 0.42],
+          "localExitOffset": [0.0, 0.0, 0.48],
+          "localFacingYawRad": 0.0
+        }
+      ],
+      "notes": "Lightweight folding chair; standalone unless placed near a registered desk."
+    },
+    "stackable_modern_chair": {
+      "frame": "gltf",
+      "seatCount": 1,
+      "seatHeightM": 0.45,
+      "pairedDesk": null,
+      "hasBuiltInDesk": false,
+      "slots": [
+        {
+          "slotIndex": 0,
+          "localSeatOffset": [0.0, 0.45, 0.0],
+          "localApproachOffset": [0.0, 0.0, 0.44],
+          "localExitOffset": [0.0, 0.0, 0.5],
+          "localFacingYawRad": 0.0
+        }
+      ],
+      "notes": "Modern stackable classroom chair facing glTF +Z."
+    },
+    "reading_armchair": {
+      "frame": "gltf",
+      "seatCount": 1,
+      "seatHeightM": 0.43,
+      "pairedDesk": null,
+      "hasBuiltInDesk": false,
+      "slots": [
+        {
+          "slotIndex": 0,
+          "localSeatOffset": [0.0, 0.43, 0.0],
+          "localApproachOffset": [0.0, 0.0, 0.52],
+          "localExitOffset": [0.0, 0.0, 0.58],
+          "localFacingYawRad": 0.0
+        }
+      ],
+      "notes": "Low lounge armchair (0.43 m seat height) for reading corners."
+    }
+  }
+}

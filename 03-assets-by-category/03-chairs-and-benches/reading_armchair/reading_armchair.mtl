@@ -1,0 +1,32 @@
+# Blender 5.1.2 MTL File: 'None'
+# www.blender.org
+
+newmtl Fabric_WarmSlate
+Ns 10.000005
+Ka 1.000000 1.000000 1.000000
+Kd 0.180000 0.210000 0.250000
+Ks 0.150000 0.150000 0.150000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Rubber_Pad
+Ns 32.400002
+Ka 1.000000 1.000000 1.000000
+Kd 0.030000 0.030000 0.035000
+Ks 0.250000 0.250000 0.250000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Wood_Oak
+Ka 1.000000 1.000000 1.000000
+Ks 0.350000 0.350000 0.350000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd /Users/asuna/.gemini/antigravity/scratch/classroom-sandbox-3d/textures/oak_albedo.png
+map_Ns /Users/asuna/.gemini/antigravity/scratch/classroom-sandbox-3d/textures/oak_roughness.png

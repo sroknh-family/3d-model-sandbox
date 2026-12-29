@@ -1,0 +1,629 @@
+{
+  "name": "Cute Anime 3D Animals Pack (Rigged & Animated)",
+  "version": "1.0.0",
+  "units": "meters",
+  "coordinateSystem": {
+    "blender": {
+      "up": "+Z",
+      "front": "-Y"
+    },
+    "gltf": {
+      "up": "+Y",
+      "front": "+Z"
+    }
+  },
+  "animations": [
+    {
+      "name": "Idle",
+      "frames": 49,
+      "fps": 24,
+      "loop": true
+    },
+    {
+      "name": "Walk",
+      "frames": 25,
+      "fps": 24,
+      "loop": true
+    },
+    {
+      "name": "Sit",
+      "frames": 49,
+      "fps": 24,
+      "loop": true
+    },
+    {
+      "name": "Happy",
+      "frames": 33,
+      "fps": 24,
+      "loop": true
+    }
+  ],
+  "assets": [
+    {
+      "id": "anime_cat",
+      "name": "Cute Anime Kitten",
+      "category": "pets",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.316,
+        "depth": 0.499,
+        "height": 0.444
+      },
+      "files": {
+        "glb": "assets/anime_cat/anime_cat.glb",
+        "usdz": "assets/anime_cat/anime_cat.usdz",
+        "obj": "assets/anime_cat/anime_cat.obj",
+        "mtl": "assets/anime_cat/anime_cat.mtl",
+        "stl": "assets/anime_cat/anime_cat.stl",
+        "preview": "assets/anime_cat/preview.png"
+      },
+      "nameKm": "ឆ្មាតូច"
+    },
+    {
+      "id": "anime_shiba",
+      "name": "Cute Anime Shiba Puppy",
+      "category": "pets",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.305,
+        "depth": 0.51,
+        "height": 0.475
+      },
+      "files": {
+        "glb": "assets/anime_shiba/anime_shiba.glb",
+        "usdz": "assets/anime_shiba/anime_shiba.usdz",
+        "obj": "assets/anime_shiba/anime_shiba.obj",
+        "mtl": "assets/anime_shiba/anime_shiba.mtl",
+        "stl": "assets/anime_shiba/anime_shiba.stl",
+        "preview": "assets/anime_shiba/preview.png"
+      },
+      "nameKm": "ឆ្កែស៊ីបា"
+    },
+    {
+      "id": "anime_bunny",
+      "name": "Cute Anime Chibi Bunny",
+      "category": "pets",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.28,
+        "depth": 0.337,
+        "height": 0.567
+      },
+      "files": {
+        "glb": "assets/anime_bunny/anime_bunny.glb",
+        "usdz": "assets/anime_bunny/anime_bunny.usdz",
+        "obj": "assets/anime_bunny/anime_bunny.obj",
+        "mtl": "assets/anime_bunny/anime_bunny.mtl",
+        "stl": "assets/anime_bunny/anime_bunny.stl",
+        "preview": "assets/anime_bunny/preview.png"
+      },
+      "nameKm": "ទន្សាយតូច"
+    },
+    {
+      "id": "anime_panda",
+      "name": "Cute Anime Baby Panda",
+      "category": "kawaii",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.306,
+        "depth": 0.328,
+        "height": 0.476
+      },
+      "files": {
+        "glb": "assets/anime_panda/anime_panda.glb",
+        "usdz": "assets/anime_panda/anime_panda.usdz",
+        "obj": "assets/anime_panda/anime_panda.obj",
+        "mtl": "assets/anime_panda/anime_panda.mtl",
+        "stl": "assets/anime_panda/anime_panda.stl",
+        "preview": "assets/anime_panda/preview.png"
+      },
+      "nameKm": "ខ្លាឃ្មុំផេនដា"
+    },
+    {
+      "id": "anime_fox",
+      "name": "Cute Anime Kitsune Fox",
+      "category": "kawaii",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.349,
+        "depth": 0.669,
+        "height": 0.489
+      },
+      "files": {
+        "glb": "assets/anime_fox/anime_fox.glb",
+        "usdz": "assets/anime_fox/anime_fox.usdz",
+        "obj": "assets/anime_fox/anime_fox.obj",
+        "mtl": "assets/anime_fox/anime_fox.mtl",
+        "stl": "assets/anime_fox/anime_fox.stl",
+        "preview": "assets/anime_fox/preview.png"
+      },
+      "nameKm": "កញ្ជ្រោងតូច"
+    },
+    {
+      "id": "anime_capybara",
+      "name": "Cute Anime Capybara (with Yuzu)",
+      "category": "kawaii",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.251,
+        "depth": 0.475,
+        "height": 0.467
+      },
+      "files": {
+        "glb": "assets/anime_capybara/anime_capybara.glb",
+        "usdz": "assets/anime_capybara/anime_capybara.usdz",
+        "obj": "assets/anime_capybara/anime_capybara.obj",
+        "mtl": "assets/anime_capybara/anime_capybara.mtl",
+        "stl": "assets/anime_capybara/anime_capybara.stl",
+        "preview": "assets/anime_capybara/preview.png"
+      },
+      "nameKm": "កាពីបារ៉ា"
+    },
+    {
+      "id": "anime_penguin",
+      "name": "Cute Anime Baby Penguin",
+      "category": "birds",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.327,
+        "depth": 0.366,
+        "height": 0.467
+      },
+      "files": {
+        "glb": "assets/anime_penguin/anime_penguin.glb",
+        "usdz": "assets/anime_penguin/anime_penguin.usdz",
+        "obj": "assets/anime_penguin/anime_penguin.obj",
+        "mtl": "assets/anime_penguin/anime_penguin.mtl",
+        "stl": "assets/anime_penguin/anime_penguin.stl",
+        "preview": "assets/anime_penguin/preview.png"
+      },
+      "nameKm": "ភេនឃ្វីនតូច"
+    },
+    {
+      "id": "anime_duck",
+      "name": "Cute Anime Yellow Duckling",
+      "category": "birds",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.308,
+        "depth": 0.382,
+        "height": 0.425
+      },
+      "files": {
+        "glb": "assets/anime_duck/anime_duck.glb",
+        "usdz": "assets/anime_duck/anime_duck.usdz",
+        "obj": "assets/anime_duck/anime_duck.obj",
+        "mtl": "assets/anime_duck/anime_duck.mtl",
+        "stl": "assets/anime_duck/anime_duck.stl",
+        "preview": "assets/anime_duck/preview.png"
+      },
+      "nameKm": "ទាតូច"
+    },
+    {
+      "id": "anime_owl",
+      "name": "Cute Anime Forest Owl",
+      "category": "birds",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.344,
+        "depth": 0.36,
+        "height": 0.475
+      },
+      "files": {
+        "glb": "assets/anime_owl/anime_owl.glb",
+        "usdz": "assets/anime_owl/anime_owl.usdz",
+        "obj": "assets/anime_owl/anime_owl.obj",
+        "mtl": "assets/anime_owl/anime_owl.mtl",
+        "stl": "assets/anime_owl/anime_owl.stl",
+        "preview": "assets/anime_owl/preview.png"
+      },
+      "nameKm": "ទីទុយតូច"
+    },
+    {
+      "id": "anime_elephant",
+      "name": "Cute Cambodian Baby Elephant",
+      "category": "wild",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.644,
+        "depth": 0.697,
+        "height": 0.528
+      },
+      "files": {
+        "glb": "assets/anime_elephant/anime_elephant.glb",
+        "usdz": "assets/anime_elephant/anime_elephant.usdz",
+        "obj": "assets/anime_elephant/anime_elephant.obj",
+        "mtl": "assets/anime_elephant/anime_elephant.mtl",
+        "stl": "assets/anime_elephant/anime_elephant.stl",
+        "preview": "assets/anime_elephant/preview.png"
+      },
+      "nameKm": "ដំរីតូចកម្ពុជា"
+    },
+    {
+      "id": "anime_bear",
+      "name": "Cute Anime Teddy Bear",
+      "category": "wild",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.328,
+        "depth": 0.335,
+        "height": 0.511
+      },
+      "files": {
+        "glb": "assets/anime_bear/anime_bear.glb",
+        "usdz": "assets/anime_bear/anime_bear.usdz",
+        "obj": "assets/anime_bear/anime_bear.obj",
+        "mtl": "assets/anime_bear/anime_bear.mtl",
+        "stl": "assets/anime_bear/anime_bear.stl",
+        "preview": "assets/anime_bear/preview.png"
+      },
+      "nameKm": "ខ្លាឃ្មុំតូច"
+    },
+    {
+      "id": "anime_frog",
+      "name": "Cute Anime Matcha Frog",
+      "category": "wild",
+      "placement": "floor",
+      "defaultMountHeightM": 0.0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Idle",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Walk",
+          "frames": 25,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Sit",
+          "frames": 49,
+          "fps": 24,
+          "loop": true
+        },
+        {
+          "name": "Happy",
+          "frames": 33,
+          "fps": 24,
+          "loop": true
+        }
+      ],
+      "dimensionsM": {
+        "width": 0.329,
+        "depth": 0.25,
+        "height": 0.378
+      },
+      "files": {
+        "glb": "assets/anime_frog/anime_frog.glb",
+        "usdz": "assets/anime_frog/anime_frog.usdz",
+        "obj": "assets/anime_frog/anime_frog.obj",
+        "mtl": "assets/anime_frog/anime_frog.mtl",
+        "stl": "assets/anime_frog/anime_frog.stl",
+        "preview": "assets/anime_frog/preview.png"
+      },
+      "nameKm": "កង្កែបតូច"
+    }
+  ],
+  "showcases": {
+    "blend": "animals_showcase.blend",
+    "glb": "animals_showcase.glb",
+    "usdz": "animals_showcase.usdz",
+    "renders": [
+      "renders/animals_catalog.png",
+      "renders/animals_showcase.png",
+      "renders/animals_animations_proof.png"
+    ]
+  }
+}

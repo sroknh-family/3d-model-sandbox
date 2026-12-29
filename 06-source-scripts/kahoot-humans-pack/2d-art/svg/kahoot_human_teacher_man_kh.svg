@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="badge-tman"><circle cx="128" cy="128" r="110"/></clipPath>
+    <clipPath id="head-tman"><ellipse cx="128" cy="108" rx="48" ry="44"/></clipPath>
+    <clipPath id="torso-tman"><rect x="92" y="148" width="72" height="34" rx="16"/></clipPath>
+  </defs>
+
+  <!-- Pastel circular badge -->
+  <circle cx="128" cy="128" r="110" fill="#DCF2F0"/>
+  <circle cx="128" cy="128" r="98" fill="none" stroke="#C0E5E1" stroke-width="4"/>
+
+  <g clip-path="url(#badge-tman)">
+    <!-- Soft ground shadow -->
+    <ellipse cx="128" cy="222" rx="46" ry="8" fill="#B5DAD6"/>
+
+    <!-- Legs & dark shoes -->
+    <rect x="103" y="186" width="20" height="26" rx="9" fill="#2A2F3D" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <rect x="133" y="186" width="20" height="26" rx="9" fill="#2A2F3D" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <ellipse cx="112" cy="214" rx="16" ry="9.5" fill="#1E222D" stroke="#1D202A" stroke-width="5.5"/>
+    <ellipse cx="144" cy="214" rx="16" ry="9.5" fill="#1E222D" stroke="#1D202A" stroke-width="5.5"/>
+
+    <!-- Charcoal pants hips -->
+    <path d="M95 174 H161 C163 189 156 196 142 196 H114 C100 196 93 189 95 174 Z" fill="#2A2F3D" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M132 175 H160 C161 188 155 194 143 194 H132 Z" fill="#1E222E" opacity="0.55"/>
+
+    <!-- Arms & hands -->
+    <g>
+      <path d="M96 158 C82 162 76 172 78 184" fill="none" stroke="#1D202A" stroke-width="23" stroke-linecap="round"/>
+      <path d="M96 158 C82 162 76 172 78 184" fill="none" stroke="#7FB8E8" stroke-width="12" stroke-linecap="round"/>
+      <circle cx="78" cy="186" r="9.5" fill="#E5B38A" stroke="#1D202A" stroke-width="5.5"/>
+    </g>
+    <g>
+      <path d="M160 158 C174 162 180 172 178 184" fill="none" stroke="#1D202A" stroke-width="23" stroke-linecap="round"/>
+      <path d="M160 158 C174 162 180 172 178 184" fill="none" stroke="#7FB8E8" stroke-width="12" stroke-linecap="round"/>
+      <circle cx="178" cy="186" r="9.5" fill="#E5B38A" stroke="#1D202A" stroke-width="5.5"/>
+    </g>
+
+    <!-- Sky-blue collared shirt torso -->
+    <rect x="92" y="148" width="72" height="34" rx="16" fill="#7FB8E8"/>
+    <path d="M136 148 H164 V182 H136 C143 173 143 157 136 148 Z" fill="#63A0D4" clip-path="url(#torso-tman)"/>
+    <rect x="92" y="148" width="72" height="34" rx="16" fill="none" stroke="#1D202A" stroke-width="5.5"/>
+
+    <!-- Dark belt & gold buckle -->
+    <rect x="94" y="174" width="68" height="8" rx="3.5" fill="#1E222D" stroke="#1D202A" stroke-width="3.2"/>
+    <rect x="120" y="173.5" width="16" height="9.5" rx="3" fill="#F2B705" stroke="#1D202A" stroke-width="3"/>
+
+    <!-- Shirt pocket + gold pen & badge (viewer right = character left) -->
+    <rect x="141" y="160" width="13" height="11" rx="2.5" fill="#6CA9DC" stroke="#1D202A" stroke-width="2.4"/>
+    <line x1="150" y1="162" x2="150" y2="153" stroke="#F2B705" stroke-width="3.8" stroke-linecap="round"/>
+    <circle cx="145.5" cy="164" r="2.2" fill="#F2B705"/>
+
+    <!-- Neat Kahoot blue tie -->
+    <path d="M123 155 H133 L135 178 L128 184 L121 178 Z" fill="#1368CE" stroke="#1D202A" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="123" y="152" width="10" height="7" rx="3" fill="#1368CE" stroke="#1D202A" stroke-width="2.8"/>
+
+    <!-- Folded shirt collar -->
+    <path d="M112 148 L128 158 L119 166 L104 152 Z" fill="#8DC3EE" stroke="#1D202A" stroke-width="3.8" stroke-linejoin="round"/>
+    <path d="M144 148 L128 158 L137 166 L152 152 Z" fill="#6CA9DC" stroke="#1D202A" stroke-width="3.8" stroke-linejoin="round"/>
+
+    <!-- Neck -->
+    <rect x="116" y="138" width="24" height="14" rx="6" fill="#E5B38A"/>
+
+    <!-- Ears -->
+    <ellipse cx="81" cy="112" rx="9" ry="12" fill="#E5B38A" stroke="#1D202A" stroke-width="5.5"/>
+    <ellipse cx="175" cy="112" rx="9" ry="12" fill="#D49C72" stroke="#1D202A" stroke-width="5.5"/>
+
+    <!-- Head with 2-tone cel shading -->
+    <ellipse cx="128" cy="108" rx="48" ry="44" fill="#E5B38A"/>
+    <path d="M150 64 A48 44 0 0 1 176 108 A48 44 0 0 1 118 152 C144 144 162 126 160 100 C159 83 155 72 150 64 Z" fill="#D49C72" clip-path="url(#head-tman)"/>
+    <ellipse cx="128" cy="108" rx="48" ry="44" fill="none" stroke="#1D202A" stroke-width="5.5"/>
+
+    <!-- Neat side-part glossy black hair strictly ABOVE forehead -->
+    <path d="M79 102 C77 69 98 52 128 52 C158 52 179 69 177 102 C173 89 167 82 159 79 C145 73 125 72 108 77 C97 80 87 82 82 87 C80 92 79 97 79 102 Z" fill="#1C1F2A" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <!-- Clean side-part line & upper wave -->
+    <path d="M148 56 C130 50 105 55 96 68" fill="none" stroke="#3E445A" stroke-width="4.8" stroke-linecap="round"/>
+    <path d="M142 58 L149 74" fill="none" stroke="#0F1219" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Clean Kahoot! face: glossy dark oval eyes + 1 tiny glint dot, subtle nose, gentle smile -->
+    <ellipse cx="110" cy="109" rx="7.0" ry="8.9" fill="#151822"/>
+    <circle cx="107.7" cy="105.5" r="2.4" fill="#FFFFFF"/>
+
+    <ellipse cx="146" cy="109" rx="7.0" ry="8.9" fill="#151822"/>
+    <circle cx="143.7" cy="105.5" r="2.4" fill="#FFFFFF"/>
+
+    <!-- Sleek slim rectangular wireframe glasses framing eyes cleanly -->
+    <rect x="95" y="96" width="29" height="24" rx="6" fill="none" stroke="#202430" stroke-width="3.6"/>
+    <rect x="132" y="96" width="29" height="24" rx="6" fill="none" stroke="#202430" stroke-width="3.6"/>
+    <path d="M124 106 Q128 103 132 106" fill="none" stroke="#202430" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M84 103 L95 104 M161 104 L172 103" fill="none" stroke="#202430" stroke-width="3.2" stroke-linecap="round"/>
+
+    <ellipse cx="128" cy="118" rx="3.3" ry="2.3" fill="#CE956B"/>
+    <path d="M119 126 Q128 132 137 126" fill="none" stroke="#261F24" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+</svg>

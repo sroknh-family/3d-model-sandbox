@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="sg-badge">
+      <circle cx="128" cy="128" r="112"/>
+    </clipPath>
+    <clipPath id="sg-head">
+      <ellipse cx="128" cy="110" rx="51" ry="47"/>
+    </clipPath>
+    <clipPath id="sg-torso">
+      <rect x="86" y="154" width="84" height="56" rx="28"/>
+    </clipPath>
+    <clipPath id="sg-cap">
+      <path d="M77,94 C77,64 99,48 128,48 C157,48 179,64 179,94 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Pastel circular badge -->
+  <circle cx="128" cy="128" r="112" fill="#DFF6F5"/>
+  <g clip-path="url(#sg-badge)">
+    <circle cx="128" cy="128" r="102" fill="none" stroke="#C5ECEA" stroke-width="5"/>
+    <ellipse cx="128" cy="233" rx="46" ry="9" fill="#AEDDDD" opacity="0.72"/>
+  </g>
+
+  <!-- Cute curved sporty ponytail peeking behind right/side of cap -->
+  <path d="M170,86 C192,86 205,104 199,130 C196,143 189,150 183,152 C185,137 183,121 174,108 Z" fill="#1C1F2A" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <ellipse cx="174" cy="96" rx="7" ry="9" fill="#FFA602" stroke="#1D202A" stroke-width="4.5" transform="rotate(-18 174 96)"/>
+
+  <!-- Legs (navy shorts/pants) -->
+  <rect x="97" y="196" width="24" height="26" rx="10" fill="#1E3056" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <rect x="135" y="196" width="24" height="26" rx="10" fill="#1E3056" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+  <!-- White sneakers with teal sporty toe accents -->
+  <g>
+    <path d="M87,225 C87,216 97,213 111,213 C121,213 125,219 125,225 C125,230 121,233 111,233 L95,233 C89,233 87,230 87,225 Z" fill="#F4F5F8" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M87,226 C87,221 91,217 98,216 C100,221 101,227 101,232 L95,232 C89,232 87,230 87,226 Z" fill="#0FA3A3"/>
+    <path d="M131,225 C131,216 141,213 155,213 C165,213 169,219 169,225 C169,230 165,233 155,233 L139,233 C133,233 131,230 131,225 Z" fill="#F4F5F8" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M158,216 C165,217 169,221 169,226 C169,230 166,232 160,232 L155,232 C155,227 156,221 158,216 Z" fill="#0FA3A3"/>
+  </g>
+
+  <!-- Teal arms with white sporty sleeve stripe bands + tan hands -->
+  <g>
+    <path d="M90,164 C78,169 72,181 71,194 C71,200 76,204 82,204 C88,204 92,199 93,192 L98,176 Z" fill="#0FA3A3" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M72,186 L93,190" fill="none" stroke="#F6F7FA" stroke-width="6.5"/>
+    <circle cx="79" cy="202" r="10" fill="#D8A27A" stroke="#1D202A" stroke-width="5.5"/>
+
+    <path d="M166,164 C178,169 184,181 185,194 C185,200 180,204 174,204 C168,204 164,199 163,192 L158,176 Z" fill="#0C8484" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M184,186 L163,190" fill="none" stroke="#E7ECF2" stroke-width="6.5"/>
+    <circle cx="177" cy="202" r="10" fill="#C69069" stroke="#1D202A" stroke-width="5.5"/>
+  </g>
+
+  <!-- Teal sporty torso (2-tone cel shaded) -->
+  <rect x="86" y="154" width="84" height="56" rx="28" fill="#0FA3A3"/>
+  <g clip-path="url(#sg-torso)">
+    <path d="M142,150 L176,150 L176,214 L134,214 C146,196 149,172 142,150 Z" fill="#0C8484"/>
+    <rect x="86" y="198" width="84" height="14" fill="#1E3056" opacity="0.25"/>
+  </g>
+  <rect x="86" y="154" width="84" height="56" rx="28" fill="none" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+  <!-- White crew collar -->
+  <path d="M106,154 C112,168 144,168 150,154" fill="#F6F7FA" stroke="#1D202A" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Ears -->
+  <ellipse cx="77" cy="114" rx="9" ry="12" fill="#D8A27A" stroke="#1D202A" stroke-width="5.5"/>
+  <ellipse cx="179" cy="114" rx="9" ry="12" fill="#C69069" stroke="#1D202A" stroke-width="5.5"/>
+
+  <!-- Head (2-tone cel shaded) -->
+  <ellipse cx="128" cy="110" rx="51" ry="47" fill="#D8A27A"/>
+  <g clip-path="url(#sg-head)">
+    <path d="M148,60 L186,60 L186,164 L134,164 C154,144 162,104 148,60 Z" fill="#C69069"/>
+  </g>
+  <ellipse cx="128" cy="110" rx="51" ry="47" fill="none" stroke="#1D202A" stroke-width="5.5"/>
+
+  <!-- Sleek black hair peeking cleanly under the cap above eyes -->
+  <path d="M77,104 C77,94 82,86 90,82 L166,82 C174,86 179,94 179,104 C172,94 159,90 144,90 C134,90 122,90 112,90 C97,90 84,94 77,104 Z" fill="#1C1F2A" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+  <!-- Vibrant yellow baseball cap dome + top button dot -->
+  <ellipse cx="128" cy="46" rx="8" ry="5.5" fill="#FFA602" stroke="#1D202A" stroke-width="5"/>
+  <path d="M77,94 C77,64 99,48 128,48 C157,48 179,64 179,94 Z" fill="#FFA602"/>
+  <g clip-path="url(#sg-cap)">
+    <path d="M142,42 L185,42 L185,98 L134,98 C146,82 150,62 142,42 Z" fill="#E68A00"/>
+    <path d="M94,68 C106,56 122,54 136,56" fill="none" stroke="#FFC445" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <path d="M77,94 C77,64 99,48 128,48 C157,48 179,64 179,94 Z" fill="none" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+
+  <!-- Curved forward visor brim tilted cleanly above forehead & eyes -->
+  <path d="M73,90 C94,76 162,76 183,90 C180,97 162,92 128,92 C94,92 76,97 73,90 Z" fill="#E68A00" stroke="#1D202A" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M88,83 C106,78 148,78 166,83" fill="none" stroke="#FFC445" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Clean Kahoot! face: solid glossy dark oval eyes + 1 tiny glint dot, subtle nose, gentle smile -->
+  <ellipse cx="109" cy="114" rx="6.6" ry="8.4" fill="#151822"/>
+  <circle cx="107.2" cy="111" r="2.0" fill="#FFFFFF"/>
+  <ellipse cx="147" cy="114" rx="6.6" ry="8.4" fill="#151822"/>
+  <circle cx="145.2" cy="111" r="2.0" fill="#FFFFFF"/>
+  <ellipse cx="128" cy="124" rx="4.2" ry="3.2" fill="#C48E67"/>
+  <path d="M119,134 Q128,141 137,134" fill="none" stroke="#261F24" stroke-width="3.6" stroke-linecap="round"/>
+</svg>

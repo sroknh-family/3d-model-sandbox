@@ -1,0 +1,12 @@
+# Blender 5.1.2 MTL File: 'None'
+# www.blender.org
+
+newmtl Tile_Terrazzo
+Ns 462.399994
+Ka 1.000000 1.000000 1.000000
+Ks 0.460000 0.460000 0.460000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd /Users/asuna/.gemini/antigravity/scratch/classroom-sandbox-3d/textures/tile_terrazzo.png
